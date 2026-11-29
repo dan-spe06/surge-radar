@@ -46677,7 +46677,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 1.7248537063370282,
-   "mae": 0.5203469281687635
+   "mae": 0.7130680126756772
   }
  },
  {
@@ -46856,8 +46856,181 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.28070628008032705,
+   "mfe": 0.5914882330263902,
    "mae": 0.4511350929862409
+  }
+ },
+ {
+  "uid": "ARB-LONG-1795963335539",
+  "id": "ARB",
+  "name": "Arbitrum",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 68,
+  "at": 1795963335539,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 28% of 5 days)",
+   "Volume 2.6x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0012010473482692962,
+   "rsi": 61.18497122887658,
+   "rvol": 2.636323904983223,
+   "bbPct": 0.2807017543859649,
+   "funding": 0.0000514454754917,
+   "oiChg6h": 0.00625944659878655
+  },
+  "plan": {
+   "entry": 0.11341,
+   "stop": 0.11160842897759606,
+   "takeProfit": 0.11791392755600985,
+   "stopDist": 0.0018015710224039442,
+   "tpDist": 0.004503927556009861,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4163.033211975346,
+   "unit": "ARB",
+   "notional": 472.12959657012397,
+   "note": "Spot OK",
+   "timeStop": "2026-11-30T02:42:15.539Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.04440568759440188,
+   "mae": 0.6494331810681487
+  }
+ },
+ {
+  "uid": "TAO-LONG-1795963334511",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1795963334511,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 30% of 5 days)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.844714558921284,
+   "rsi": 60.00601243405427,
+   "rvol": 0.7003773538989181,
+   "bbPct": 0.2982456140350877,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 184.02,
+   "stop": 181.2529281616181,
+   "takeProfit": 190.93767959595482,
+   "stopDist": 2.767071838381926,
+   "tpDist": 6.917679595954816,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.710446435097147,
+   "unit": "TAO",
+   "notional": 498.776352986577,
+   "note": "Spot OK",
+   "timeStop": "2026-11-30T02:42:14.511Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.6252096443624151
+  }
+ },
+ {
+  "uid": "BTC-LONG-1795963333539",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 58,
+  "at": 1795963333539,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (53th percentile)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 439.1862608786688,
+   "rsi": 62.677992585951806,
+   "rvol": 1.4910075701052519,
+   "bbPct": 0.5263157894736842,
+   "funding": 0.0000424310334757,
+   "oiChg6h": -0.008053091108207214
+  },
+  "plan": {
+   "entry": 60133.4,
+   "stop": 59474.620608681995,
+   "takeProfit": 61780.34847829501,
+   "stopDist": 658.7793913180033,
+   "tpDist": 1646.948478295008,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.01138469129247492,
+   "unit": "BTC",
+   "notional": 684.6001953669114,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-11-30T02:42:13.539Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08925597973299675,
+   "mae": 0.7932852892596503
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1795963333869",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 58,
+  "at": 1795963333869,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (46th percentile)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0005303232452453013,
+   "rsi": 68.023639254516,
+   "rvol": 1.4825882486292903,
+   "bbPct": 0.45614035087719296,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.05795,
+   "stop": 0.05715451513213205,
+   "takeProfit": 0.05993871216966988,
+   "stopDist": 0.0007954848678679519,
+   "tpDist": 0.00198871216966988,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9428.212028849022,
+   "unit": "DOGE",
+   "notional": 546.3648870718008,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-11-30T02:42:13.869Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.02514189874359637,
+   "mae": 0.7919698104233162
   }
  }
 ]
