@@ -45708,8 +45708,10 @@
    "timeStop": "2026-11-29T00:50:34.185Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.02,
+   "closedAt": 1795913434185,
+   "exit": 718.18,
    "mfe": 0.4220917109537112,
    "mae": 0.5762875758408618
   }
@@ -45838,7 +45840,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.19814648697330373,
+   "mfe": 0.2146586942210838,
    "mae": 0.809098155140972
   }
  },
@@ -46016,6 +46018,51 @@
    "r": null,
    "mfe": 0.028015303662505826,
    "mae": 0.25213773296261216
+  }
+ },
+ {
+  "uid": "MORPHO-SHORT-1795913474670",
+  "id": "MORPHO",
+  "name": "Morpho",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 66,
+  "at": 1795913474670,
+  "factors": [
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 3.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.011229049480309648,
+   "rsi": 33.689050827187856,
+   "rvol": 3.055414018719377,
+   "bbPct": 0.017857142857142856,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.5808,
+   "stop": 1.598722904948031,
+   "takeProfit": 1.5359927376299227,
+   "stopDist": 0.01792290494803089,
+   "tpDist": 0.044807262370077226,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 418.4589508088638,
+   "unit": "MORPHO",
+   "notional": 661.4999094386519,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-11-29T12:51:14.670Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.3068698972598368,
+   "mae": 0.15622467496863768
   }
  }
 ]
