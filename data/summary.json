@@ -1,21 +1,21 @@
 {
- "generated": "2026-11-29T21:22:39.850Z",
+ "generated": "2026-11-29T21:32:39.664Z",
  "total": 1039,
- "open": 7,
- "closed": 1032,
+ "open": 3,
+ "closed": 1036,
  "wins": 145,
- "losses": 532,
+ "losses": 536,
  "timeouts": 355,
- "winRate": 0.141,
- "netR": 16.58,
- "avgR": 0.016,
+ "winRate": 0.14,
+ "netR": 12.58,
+ "avgR": 0.012,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1032,
+   "n": 1036,
    "wins": 145,
-   "R": 16.58,
-   "winRate": 0.141
+   "R": 12.58,
+   "winRate": 0.14
   }
  },
  "bySymbol": {
@@ -56,10 +56,10 @@
    "winRate": 0.256
   },
   "BTC": {
-   "n": 47,
+   "n": 48,
    "wins": 8,
-   "R": 5.33,
-   "winRate": 0.17
+   "R": 4.33,
+   "winRate": 0.167
   },
   "LINK": {
    "n": 34,
@@ -74,10 +74,10 @@
    "winRate": 0.091
   },
   "BCH": {
-   "n": 51,
+   "n": 52,
    "wins": 11,
-   "R": 6.04,
-   "winRate": 0.216
+   "R": 5.04,
+   "winRate": 0.212
   },
   "AVAX": {
    "n": 32,
@@ -98,10 +98,10 @@
    "winRate": 0.136
   },
   "SOL": {
-   "n": 31,
+   "n": 32,
    "wins": 8,
-   "R": 7.43,
-   "winRate": 0.258
+   "R": 6.43,
+   "winRate": 0.25
   },
   "ZEC": {
    "n": 55,
@@ -230,10 +230,10 @@
    "winRate": 0
   },
   "PEPE": {
-   "n": 18,
+   "n": 19,
    "wins": 3,
-   "R": 3.55,
-   "winRate": 0.167
+   "R": 2.55,
+   "winRate": 0.158
   },
   "PUMP": {
    "n": 9,
@@ -292,10 +292,10 @@
    "winRate": 0.164
   },
   "LONG": {
-   "n": 368,
+   "n": 372,
    "wins": 36,
-   "R": -106.7,
-   "winRate": 0.098
+   "R": -110.7,
+   "winRate": 0.097
   }
  },
  "config": {
