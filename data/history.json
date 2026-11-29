@@ -46665,5 +46665,48 @@
    "mfe": 1.7248537063370282,
    "mae": 0.5203469281687635
   }
+ },
+ {
+  "uid": "LTC-SHORT-1795953115478",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 53,
+  "at": 1795953115478,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 25% of 5 days)",
+   "Volume 1.5x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.3280942862598769,
+   "rsi": 30.23904037278882,
+   "rvol": 1.5236564418526612,
+   "bbPct": 0.25,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 42.89,
+   "stop": 43.38214142938982,
+   "takeProfit": 41.65964642652546,
+   "stopDist": 0.49214142938981537,
+   "tpDist": 1.2303535734745383,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 15.23952171492435,
+   "unit": "LTC",
+   "notional": 653.6230863531055,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-11-29T23:51:55.478Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.12191617371939942,
+   "mae": 0.020319362286561757
+  }
  }
 ]
