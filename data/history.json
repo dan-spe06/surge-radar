@@ -45756,7 +45756,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.5514887124900383,
-   "mae": 0.20347390067123625
+   "mae": 0.23200987454586333
   }
  },
  {
@@ -46243,6 +46243,50 @@
    "r": null,
    "mfe": 0.3789282891406481,
    "mae": 0.8480775995052545
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1795930293470",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1795930293470,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.005125525852495211,
+   "rsi": 33.96873347615029,
+   "rvol": 0.27524026904002197,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.9322,
+   "stop": 0.9398882887787429,
+   "takeProfit": 0.9129792780531429,
+   "stopDist": 0.0076882887787428165,
+   "tpDist": 0.01922072194685704,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 975.5096635725479,
+   "unit": "XRP",
+   "notional": 909.3701083823291,
+   "note": "Needs ~1.8x leverage",
+   "timeStop": "2026-11-29T17:31:33.470Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.06503397757151047,
+   "mae": 0.1430747506573057
   }
  }
 ]
