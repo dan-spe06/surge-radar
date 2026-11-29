@@ -46386,5 +46386,97 @@
    "mfe": 1.3624532131721294,
    "mae": 0.3445283987332024
   }
+ },
+ {
+  "uid": "XLM-SHORT-1795941714432",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 80,
+  "at": 1795941714432,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 12% of 5 days)",
+   "Volatility below average",
+   "Volume 18.5x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0008068113438499298,
+   "rsi": 30.750031386296953,
+   "rvol": 18.469437384065497,
+   "bbPct": 0.12280701754385964,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.12174,
+   "stop": 0.1229502170157749,
+   "takeProfit": 0.11871445746056276,
+   "stopDist": 0.0012102170157748948,
+   "tpDist": 0.003025542539437237,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 6197.235621577998,
+   "unit": "XLM",
+   "notional": 754.4514645709055,
+   "note": "Needs ~1.5x leverage",
+   "timeStop": "2026-11-29T20:41:54.432Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.17352259740418546,
+   "mae": 0.2231004823768017
+  }
+ },
+ {
+  "uid": "ZEC-SHORT-1795941714411",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 74,
+  "at": 1795941714411,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 11% of 5 days)",
+   "Volatility below average",
+   "Volume 3.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 11.317386002808925,
+   "rsi": 34.597502582320544,
+   "rvol": 2.9859782998955975,
+   "bbPct": 0.10526315789473684,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 705.4,
+   "stop": 722.3760790042134,
+   "takeProfit": 662.9598024894665,
+   "stopDist": 16.97607900421339,
+   "tpDist": 42.44019751053347,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.4417981324273133,
+   "unit": "ZEC",
+   "notional": 311.6444026142268,
+   "note": "Spot OK",
+   "timeStop": "2026-11-29T20:41:54.411Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.21559748862452702,
+   "mae": 0.18084270220691653
+  }
  }
 ]
