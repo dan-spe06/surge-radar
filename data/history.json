@@ -46677,7 +46677,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 1.7248537063370282,
-   "mae": 0.7130680126756772
+   "mae": 0.9636054225346758
   }
  },
  {
@@ -47031,6 +47031,93 @@
    "r": null,
    "mfe": 0.02514189874359637,
    "mae": 0.7919698104233162
+  }
+ },
+ {
+  "uid": "PEPE-LONG-1795963934672",
+  "id": "PEPE",
+  "name": "Pepe",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 65,
+  "at": 1795963934672,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (45th percentile)",
+   "Volume 1.7x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 5.3037481659777135e-8,
+   "rsi": 65.80334220847334,
+   "rvol": 1.7175950542939113,
+   "bbPct": 0.44642857142857145,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0000035042,
+   "stop": 0.000003424643777510334,
+   "takeProfit": 0.000003703090556224164,
+   "stopDist": 7.955622248966571e-8,
+   "tpDist": 1.9889055622416426e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 94272952.70303017,
+   "unit": "PEPE",
+   "notional": 330.3512808619583,
+   "note": "Spot OK",
+   "timeStop": "2026-11-30T02:52:14.672Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.38589061973106986,
+   "mae": 0.026396426756847766
+  }
+ },
+ {
+  "uid": "HYPE-LONG-1795963933887",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1795963933887,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 36% of 5 days)",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.8279585731887839,
+   "rsi": 62.00735004222363,
+   "rvol": 0.7325671479284867,
+   "bbPct": 0.35714285714285715,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 64.206,
+   "stop": 62.964062140216825,
+   "takeProfit": 67.31084464945795,
+   "stopDist": 1.2419378597831758,
+   "tpDist": 3.10484464945794,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 6.038949486014856,
+   "unit": "HYPE",
+   "notional": 387.73679069906984,
+   "note": "Spot OK",
+   "timeStop": "2026-11-30T02:52:13.887Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14815556072356245,
+   "mae": 0.05797391506574481
   }
  }
 ]
