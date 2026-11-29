@@ -46164,10 +46164,12 @@
    "timeStop": "2026-11-29T13:31:14.632Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1795958100000,
+   "exit": 0.05236874890267178,
    "mfe": 1.8872685944936698,
-   "mae": 0.601253711520118
+   "mae": 1.0187910111868597
   }
  },
  {
@@ -46297,10 +46299,12 @@
    "timeStop": "2026-11-29T17:31:33.470Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1795958100000,
+   "exit": 0.9398882887787429,
    "mfe": 2.276189215002621,
-   "mae": 0.5722990026292228
+   "mae": 1.9770329181736959
   }
  },
  {
@@ -46389,10 +46393,12 @@
    "timeStop": "2026-11-29T20:21:55.579Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1795958100000,
+   "exit": 0.07553855403737088,
    "mfe": 1.566038176059928,
-   "mae": 0.391509544014982
+   "mae": 1.8792458112719221
   }
  },
  {
@@ -46435,10 +46441,12 @@
    "timeStop": "2026-11-29T20:41:54.432Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1795958100000,
+   "exit": 0.1229502170157749,
    "mfe": 1.5203884724937975,
-   "mae": 0.4957788497262426
+   "mae": 1.859170686473401
   }
  },
  {
@@ -46526,10 +46534,12 @@
    "timeStop": "2026-11-29T21:41:55.456Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1795958100000,
+   "exit": 6.394461955731125,
    "mfe": 1.1435113391405876,
-   "mae": 0.7974486970322455
+   "mae": 2.4374846965891295
   }
  },
  {
@@ -46749,10 +46759,103 @@
    "timeStop": "2026-11-30T00:11:57.283Z"
   },
   "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1795958100000,
+   "exit": 4.699690605537211,
+   "mfe": 0.33016646130034005,
+   "mae": 1.4307213323014736
+  }
+ },
+ {
+  "uid": "JUP-LONG-1795959136161",
+  "id": "JUP",
+  "name": "Jupiter",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 82,
+  "at": 1795959136161,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 16% of 5 days)",
+   "Volume 4.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Open interest +6.5% in 6h",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0027718814250459905,
+   "rsi": 59.859616308829054,
+   "rvol": 4.064583521209714,
+   "bbPct": 0.15789473684210525,
+   "funding": -0.0001533526966316,
+   "oiChg6h": 0.06548421086041843
+  },
+  "plan": {
+   "entry": 0.2425,
+   "stop": 0.238342177862431,
+   "takeProfit": 0.25289455534392247,
+   "stopDist": 0.004157822137568986,
+   "tpDist": 0.010394555343922465,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1803.8289642627988,
+   "unit": "JUP",
+   "notional": 437.42852383372866,
+   "note": "Spot OK",
+   "timeStop": "2026-11-30T01:32:16.161Z"
+  },
+  "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.33016646130034005,
-   "mae": 0.1238124229876321
+   "mfe": 0.24051052856837338,
+   "mae": 0.07215315857051068
+  }
+ },
+ {
+  "uid": "SOL-LONG-1795959134158",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 74,
+  "at": 1795959134158,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 37% of 5 days)",
+   "Volume 3.6x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.6649892785200631,
+   "rsi": 62.23994810948896,
+   "rvol": 3.6202649140237666,
+   "bbPct": 0.3684210526315789,
+   "funding": -0.0000241698999897,
+   "oiChg6h": -0.026811399807941925
+  },
+  "plan": {
+   "entry": 71.73,
+   "stop": 70.7325160822199,
+   "takeProfit": 74.22370979445024,
+   "stopDist": 0.9974839177800946,
+   "tpDist": 2.4937097944502367,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7.5189182164373,
+   "unit": "SOL",
+   "notional": 539.3320036650476,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-11-30T01:32:14.158Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.28070628008032705,
+   "mae": 0.020050448577176392
   }
  }
 ]

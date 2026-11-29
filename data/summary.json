@@ -1,21 +1,21 @@
 {
- "generated": "2026-11-29T13:22:16.579Z",
- "total": 1028,
- "open": 8,
- "closed": 1020,
+ "generated": "2026-11-29T13:32:18.130Z",
+ "total": 1030,
+ "open": 4,
+ "closed": 1026,
  "wins": 145,
- "losses": 521,
+ "losses": 527,
  "timeouts": 354,
- "winRate": 0.142,
- "netR": 27.33,
- "avgR": 0.027,
+ "winRate": 0.141,
+ "netR": 21.33,
+ "avgR": 0.021,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1020,
+   "n": 1026,
    "wins": 145,
-   "R": 27.33,
-   "winRate": 0.142
+   "R": 21.33,
+   "winRate": 0.141
   }
  },
  "bySymbol": {
@@ -32,16 +32,16 @@
    "winRate": 0.12
   },
   "XLM": {
-   "n": 47,
+   "n": 48,
    "wins": 5,
-   "R": -0.19,
-   "winRate": 0.106
+   "R": -1.19,
+   "winRate": 0.104
   },
   "UNI": {
-   "n": 35,
+   "n": 36,
    "wins": 5,
-   "R": -5.92,
-   "winRate": 0.143
+   "R": -6.92,
+   "winRate": 0.139
   },
   "TRX": {
    "n": 38,
@@ -80,10 +80,10 @@
    "winRate": 0.216
   },
   "AVAX": {
-   "n": 31,
+   "n": 32,
    "wins": 5,
-   "R": 1.64,
-   "winRate": 0.161
+   "R": 0.64,
+   "winRate": 0.156
   },
   "SUI": {
    "n": 26,
@@ -116,10 +116,10 @@
    "winRate": 0.107
   },
   "XRP": {
-   "n": 41,
+   "n": 42,
    "wins": 4,
-   "R": -0.16,
-   "winRate": 0.098
+   "R": -1.16,
+   "winRate": 0.095
   },
   "LTC": {
    "n": 34,
@@ -158,10 +158,10 @@
    "winRate": 0.067
   },
   "POL": {
-   "n": 14,
+   "n": 15,
    "wins": 3,
-   "R": 3.03,
-   "winRate": 0.214
+   "R": 2.03,
+   "winRate": 0.2
   },
   "ICP": {
    "n": 12,
@@ -218,10 +218,10 @@
    "winRate": 0.091
   },
   "HBAR": {
-   "n": 37,
+   "n": 38,
    "wins": 2,
-   "R": -5.09,
-   "winRate": 0.054
+   "R": -6.09,
+   "winRate": 0.053
   },
   "ARB": {
    "n": 6,
@@ -286,10 +286,10 @@
  },
  "byDirection": {
   "SHORT": {
-   "n": 656,
+   "n": 662,
    "wins": 109,
-   "R": 130.03,
-   "winRate": 0.166
+   "R": 124.03,
+   "winRate": 0.165
   },
   "LONG": {
    "n": 364,
