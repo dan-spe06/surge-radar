@@ -45797,7 +45797,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6503099352953623,
+   "mfe": 0.6909543062513048,
    "mae": 0.2540273184747112
   }
  },
@@ -45840,7 +45840,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2146586942210838,
+   "mfe": 0.23117090146885244,
    "mae": 0.809098155140972
   }
  },
@@ -45928,7 +45928,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.21840846557072294,
-   "mae": 0.7545019719715832
+   "mae": 0.8934891773347717
   }
  },
  {
@@ -46063,6 +46063,49 @@
    "r": null,
    "mfe": 0.3068698972598368,
    "mae": 0.39614114009906365
+  }
+ },
+ {
+  "uid": "XLM-SHORT-1795914674029",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 51,
+  "at": 1795914674029,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 2.5x normal"
+  ],
+  "stats": {
+   "atr1h": 0.000755002282825592,
+   "rsi": 38.74475023982896,
+   "rvol": 2.4565231307843027,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.12317,
+   "stop": 0.12430250342423839,
+   "takeProfit": 0.12033874143940403,
+   "stopDist": 0.0011325034242383879,
+   "tpDist": 0.0028312585605959695,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 6622.496532444283,
+   "unit": "XLM",
+   "notional": 815.6928979011624,
+   "note": "Needs ~1.6x leverage",
+   "timeStop": "2026-11-29T13:11:14.029Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.12361993527229437,
+   "mae": 0.1147899398957054
   }
  }
 ]
