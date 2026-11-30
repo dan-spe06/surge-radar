@@ -47883,7 +47883,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.16243872597480916,
+   "mfe": 0.23463371529694796,
    "mae": 0.3308937010597941
   }
  },
@@ -47929,7 +47929,51 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.35274084271714434,
-   "mae": 0.00979835674214169
+   "mae": 0.0685884971950027
+  }
+ },
+ {
+  "uid": "CRO-SHORT-1796041423980",
+  "id": "CRO",
+  "name": "Cronos",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 66,
+  "at": 1796041423980,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 37% of 5 days)",
+   "Volume 3.3x normal",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0003113494888703394,
+   "rsi": 44.66718484389078,
+   "rvol": 3.259970493016404,
+   "bbPct": 0.3684210526315789,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.03904,
+   "stop": 0.03950702423330551,
+   "takeProfit": 0.03787243941673622,
+   "stopDist": 0.00046702423330550905,
+   "tpDist": 0.0011675605832637726,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 16059.12384228206,
+   "unit": "CRO",
+   "notional": 626.9481948026917,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-01T00:23:43.980Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
   }
  }
 ]
