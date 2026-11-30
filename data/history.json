@@ -48213,7 +48213,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.3601052820918391,
+   "mfe": 1.432968065061027,
    "mae": 0.2752594023281135
   }
  },
@@ -48256,7 +48256,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5088026128366909,
+   "mfe": 0.7033447883330717,
    "mae": 0.3292252200707966
   }
  },
@@ -48299,7 +48299,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2892337310007273,
+   "mfe": 0.5646944271918976,
    "mae": 0.34432587023896744
   }
  },
@@ -48342,7 +48342,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.10779860463137411,
+   "mfe": 0.40631781745669443,
    "mae": 0.31510361353783656
   }
  },
@@ -48386,7 +48386,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2933010012348022,
+   "mfe": 0.586602002469597,
    "mae": 0.28282596547641325
   }
  },
@@ -48429,7 +48429,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.33987077798373383,
+   "mfe": 0.5767504111239217,
    "mae": 0.3913663504055206
   }
  },
@@ -48472,7 +48472,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.34575581710419334,
+   "mfe": 0.509029397403401,
    "mae": 0.3457558171042019
   }
  },
@@ -48515,8 +48515,53 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.03974900866949863,
+   "mfe": 0.26830580851914665,
    "mae": 0.665795895214177
+  }
+ },
+ {
+  "uid": "SHIB-LONG-1796081068975",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 74,
+  "at": 1796081068975,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 35% of 5 days)",
+   "Volume 5.2x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 4.150469581783919e-8,
+   "rsi": 62.919989593528776,
+   "rvol": 5.1995040360475375,
+   "bbPct": 0.3508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.00000371,
+   "stop": 0.000003647742956273241,
+   "takeProfit": 0.000003865642609316897,
+   "stopDist": 6.225704372675878e-8,
+   "tpDist": 1.5564260931689694e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 120468296.45360138,
+   "unit": "SHIB",
+   "notional": 446.9373798428611,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T11:24:28.975Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.6585600206130227,
+   "mae": 0.016062439527148056
   }
  }
 ]
