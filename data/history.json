@@ -48213,8 +48213,267 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.1496127979585493,
+   "mfe": 1.3601052820918391,
    "mae": 0.2752594023281135
+  }
+ },
+ {
+  "uid": "PUMP-LONG-1796079871036",
+  "id": "PUMP",
+  "name": "Pump.fun",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1796079871036,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 3.6x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0000445490374750533,
+   "rsi": 63.97579963028569,
+   "rvol": 3.6359399839914723,
+   "bbPct": 0.7192982456140351,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.002758,
+   "stop": 0.00269117644378742,
+   "takeProfit": 0.00292505889053145,
+   "stopDist": 0.00006682355621257996,
+   "tpDist": 0.0001670588905314499,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 112235.87047868125,
+   "unit": "PUMP",
+   "notional": 309.5465307802029,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T11:04:31.036Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.3292252200707966
+  }
+ },
+ {
+  "uid": "NEAR-LONG-1796079869455",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 66,
+  "at": 1796079869455,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.048403759656804116,
+   "rsi": 65.35269904512705,
+   "rvol": 2.3842434952470652,
+   "bbPct": 0.9473684210526315,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 3.091,
+   "stop": 3.018394360514794,
+   "takeProfit": 3.2725140987130157,
+   "stopDist": 0.07260563948520618,
+   "tpDist": 0.18151409871301544,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 103.29776107168877,
+   "unit": "NEAR",
+   "notional": 319.29337947259,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T11:04:29.455Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11018427847646811,
+   "mae": 0.34432587023896744
+  }
+ },
+ {
+  "uid": "DOT-LONG-1796079870680",
+  "id": "DOT",
+  "name": "Polkadot",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 66,
+  "at": 1796079870680,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.008039683534219712,
+   "rsi": 65.84004875197951,
+   "rvol": 2.1049272258621192,
+   "bbPct": 0.8421052631578947,
+   "funding": 0.0000017273162177,
+   "oiChg6h": 0.0060090584975352685
+  },
+  "plan": {
+   "entry": 0.6607,
+   "stop": 0.6486404746986704,
+   "takeProfit": 0.6908488132533239,
+   "stopDist": 0.012059525301329569,
+   "tpDist": 0.03014881325332392,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 621.9150267194283,
+   "unit": "DOT",
+   "notional": 410.89925815352626,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T11:04:30.680Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0248766010687836,
+   "mae": 0.31510361353783656
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1796079868953",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 54,
+  "at": 1796079868953,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (58th percentile)",
+   "Volume 2.3x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0006364337860450476,
+   "rsi": 63.81513312126096,
+   "rvol": 2.3277571818759055,
+   "bbPct": 0.5789473684210527,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.05917,
+   "stop": 0.058215349320932426,
+   "takeProfit": 0.061556626697668926,
+   "stopDist": 0.0009546506790675713,
+   "tpDist": 0.002386626697668928,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7856.276818789275,
+   "unit": "DOGE",
+   "notional": 464.8558993677614,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T11:04:28.953Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08380028606708219,
+   "mae": 0.28282596547641325
+  }
+ },
+ {
+  "uid": "UNI-LONG-1796079869730",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 49,
+  "at": 1796079869730,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 1.8x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.06473048412844885,
+   "rsi": 65.129453160552,
+   "rvol": 1.8258302619730902,
+   "bbPct": 0.7192982456140351,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.804,
+   "stop": 4.706904273807327,
+   "takeProfit": 5.046739315481683,
+   "stopDist": 0.09709572619267329,
+   "tpDist": 0.2427393154816832,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 77.24335863266802,
+   "unit": "UNI",
+   "notional": 371.0770948713372,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T11:04:29.730Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.3913663504055206
+  }
+ },
+ {
+  "uid": "AVAX-LONG-1796079869393",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 48,
+  "at": 1796079869393,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (60th percentile)",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.06941314885460723,
+   "rsi": 63.260400478688055,
+   "rvol": 0.6787530672677397,
+   "bbPct": 0.5964912280701754,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 6.567,
+   "stop": 6.4628802767180895,
+   "takeProfit": 6.827299308204777,
+   "stopDist": 0.10411972328191084,
+   "tpDist": 0.2602993082047771,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 72.03246189670777,
+   "unit": "AVAX",
+   "notional": 473.03717727567994,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T11:04:29.393Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09604328252894165,
+   "mae": 0.3457558171042019
   }
  }
 ]
