@@ -47490,7 +47490,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.38951597160366846,
+   "mfe": 0.45785210697273115,
    "mae": 0.19817479257028556
   }
  },
@@ -47575,7 +47575,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.08484916579994249,
+   "mfe": 0.11878883211990984,
    "mae": 0.2884871637197707
   }
  },
@@ -47617,8 +47617,94 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.04892486386750952,
+   "mfe": 0.05436095985279093,
    "mae": 0.33431990309463294
+  }
+ },
+ {
+  "uid": "TRX-SHORT-1796030001146",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796030001146,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (56th percentile)",
+   "Volume 3.2x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.000908707706619066,
+   "rsi": 38.2619494531221,
+   "rvol": 3.151095614911865,
+   "bbPct": 0.5614035087719298,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.29719,
+   "stop": 0.2985530615599286,
+   "takeProfit": 0.2937823461001785,
+   "stopDist": 0.001363061559928599,
+   "tpDist": 0.0034076538998214973,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 5502.319352614471,
+   "unit": "TRX",
+   "notional": 1635.234288403495,
+   "note": "Needs ~3.3x leverage",
+   "timeStop": "2026-11-30T21:13:21.146Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.21275634830110204,
+   "mae": 0.2861206063359536
+  }
+ },
+ {
+  "uid": "LINK-SHORT-1796030001442",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 56,
+  "at": 1796030001442,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (54th percentile)",
+   "Volume 2.4x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.09254371414201575,
+   "rsi": 38.74459271115811,
+   "rvol": 2.4459376654667175,
+   "bbPct": 0.543859649122807,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 9.035,
+   "stop": 9.173815571213023,
+   "takeProfit": 8.687961071967441,
+   "stopDist": 0.13881557121302363,
+   "tpDist": 0.3470389280325591,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 54.028520968232364,
+   "unit": "LINK",
+   "notional": 488.1476869479794,
+   "note": "Spot OK",
+   "timeStop": "2026-11-30T21:13:21.442Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.014407605591533442,
+   "mae": 0.27374450623904584
   }
  }
 ]
