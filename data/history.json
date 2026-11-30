@@ -47490,7 +47490,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3485142903822284,
+   "mfe": 0.38951597160366846,
    "mae": 0.19817479257028556
   }
  },
@@ -47532,8 +47532,93 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.228510901068294,
+   "mfe": 0.5830967820363259,
    "mae": 0.6618936444736566
+  }
+ },
+ {
+  "uid": "LTC-SHORT-1796028201467",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796028201467,
+  "factors": [
+   "Range tight (bottom 30% of 5 days)",
+   "Volatility below average",
+   "Volume 3.3x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.39285399000774585,
+   "rsi": 44.666872093079554,
+   "rvol": 3.2513797606623216,
+   "bbPct": 0.2982456140350877,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 43.45,
+   "stop": 44.03928098501162,
+   "takeProfit": 41.97679753747096,
+   "stopDist": 0.5892809850116187,
+   "tpDist": 1.4732024625290467,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 12.727374869990289,
+   "unit": "LTC",
+   "notional": 553.0044381010781,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-11-30T20:43:21.467Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.2884871637197707
+  }
+ },
+ {
+  "uid": "BCH-SHORT-1796028201442",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1796028201442,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 23% of 5 days)",
+   "Volume 9.8x normal"
+  ],
+  "stats": {
+   "atr1h": 2.4527406008725814,
+   "rsi": 48.61583182605769,
+   "rvol": 9.758288914029793,
+   "bbPct": 0.22807017543859648,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 210.12,
+   "stop": 213.79911090130886,
+   "takeProfit": 200.9222227467278,
+   "stopDist": 3.679110901308872,
+   "tpDist": 9.19777725327218,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.0385359944794863,
+   "unit": "BCH",
+   "notional": 428.33718316002967,
+   "note": "Spot OK",
+   "timeStop": "2026-11-30T20:43:21.442Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.027180479926391603,
+   "mae": 0.33431990309463294
   }
  }
 ]
