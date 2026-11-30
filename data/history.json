@@ -47490,7 +47490,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.45785210697273115,
+   "mfe": 0.6150252183215766,
    "mae": 0.19817479257028556
   }
  },
@@ -47575,7 +47575,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.11878883211990984,
+   "mfe": 0.2545474973998154,
    "mae": 0.2884871637197707
   }
  },
@@ -47703,8 +47703,51 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.014407605591533442,
+   "mfe": 0.18009506989411045,
    "mae": 0.27374450623904584
+  }
+ },
+ {
+  "uid": "ASTER-SHORT-1796030601805",
+  "id": "ASTER",
+  "name": "Aster",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1796030601805,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 13.5x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.004029898016163675,
+   "rsi": 37.10834154565043,
+   "rvol": 13.515476114148251,
+   "bbPct": 0.7543859649122807,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.4861,
+   "stop": 0.4921448470242455,
+   "takeProfit": 0.4709878824393862,
+   "stopDist": 0.006044847024245513,
+   "tpDist": 0.015112117560613782,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1240.7261871008411,
+   "unit": "ASTER",
+   "notional": 603.1169995497188,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-11-30T21:23:21.805Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1488871424520937,
+   "mae": 0.06617206331204675
   }
  }
 ]
