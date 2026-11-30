@@ -47357,5 +47357,47 @@
    "mfe": 0.18774007972780718,
    "mae": 1.0638604517909305
   }
+ },
+ {
+  "uid": "ZEC-LONG-1796001179376",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1796001179376,
+  "factors": [
+   "Volume 2.0x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 15.848622920167674,
+   "rsi": 68.19964846011305,
+   "rvol": 2.0245678338186166,
+   "bbPct": 0.9824561403508771,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 777.2,
+   "stop": 753.4270656197485,
+   "takeProfit": 836.6323359506289,
+   "stopDist": 23.772934380251513,
+   "tpDist": 59.43233595062878,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.3154848232042548,
+   "unit": "ZEC",
+   "notional": 245.19480459434686,
+   "note": "Spot OK",
+   "timeStop": "2026-11-30T13:12:59.376Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.04374722881765514,
+   "mae": 0.572920438938927
+  }
  }
 ]
