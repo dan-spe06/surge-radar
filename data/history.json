@@ -47577,7 +47577,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5090949947996187,
+   "mfe": 0.661823493239496,
    "mae": 0.5430346611195861
   }
  },
@@ -47619,7 +47619,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.24462431933753986,
+   "mfe": 0.3886808629474239,
    "mae": 0.543609598527863
   }
  },
@@ -47792,7 +47792,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.15419129705012763,
+   "mfe": 0.3469304183627818,
    "mae": 0.6456760563973948
   }
  },
@@ -47882,7 +47882,52 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.16243872597480916,
-   "mae": 0.17447122419516492
+   "mae": 0.24666621351730372
+  }
+ },
+ {
+  "uid": "SUI-SHORT-1796040223451",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 58,
+  "at": 1796040223451,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 23% of 5 days)",
+   "Volatility below average",
+   "Volume 2.7x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0068038619557433625,
+   "rsi": 43.950500517144114,
+   "rvol": 2.660280943507307,
+   "bbPct": 0.22807017543859648,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.6511,
+   "stop": 0.661305792933615,
+   "takeProfit": 0.6255855176659624,
+   "stopDist": 0.010205792933615045,
+   "tpDist": 0.02551448233403761,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 734.8767556607077,
+   "unit": "SUI",
+   "notional": 478.47825561068674,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T00:03:43.451Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1567737078742888,
+   "mae": 0
   }
  }
 ]
