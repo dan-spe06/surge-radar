@@ -47447,7 +47447,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.20932016193770667,
-   "mae": 0.8332881650980933
+   "mae": 0.9097156901652691
   }
  },
  {
@@ -47704,7 +47704,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.25933690064751236,
-   "mae": 0.5763042236611458
+   "mae": 0.6411384488230271
   }
  },
  {
@@ -47838,6 +47838,49 @@
    "exit": 0.05238456801476461,
    "mfe": 0.15784288196214677,
    "mae": 1.0337841499938563
+  }
+ },
+ {
+  "uid": "SKY-LONG-1796037824082",
+  "id": "SKY",
+  "name": "Sky",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 66,
+  "at": 1796037824082,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 39% of 5 days)",
+   "Volume 9.9x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0011081101438084034,
+   "rsi": 63.7141057005533,
+   "rvol": 9.909849016378955,
+   "bbPct": 0.38596491228070173,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04928,
+   "stop": 0.04761783478428739,
+   "takeProfit": 0.05343541303928151,
+   "stopDist": 0.001662165215712605,
+   "tpDist": 0.004155413039281512,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4512.186832633598,
+   "unit": "SKY",
+   "notional": 222.3605671121837,
+   "note": "Spot OK",
+   "timeStop": "2026-11-30T23:23:44.082Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.15642247686463337,
+   "mae": 0.03609749466106731
   }
  }
 ]
