@@ -49523,7 +49523,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0,
-   "mae": 0
+   "mae": 0.4066253110581131
   }
  },
  {
@@ -49568,7 +49568,224 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0,
-   "mae": 0.08044957524791593
+   "mae": 0.3620230886156172
+  }
+ },
+ {
+  "uid": "POL-SHORT-1796165751138",
+  "id": "POL",
+  "name": "POL (ex-MATIC)",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 74,
+  "at": 1796165751138,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volume 4.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0006636268989207571,
+   "rsi": 38.535769748754156,
+   "rvol": 4.083361137017431,
+   "bbPct": 0.17857142857142858,
+   "funding": 0.00005,
+   "oiChg6h": -0.010980582249412786
+  },
+  "plan": {
+   "entry": 0.07454,
+   "stop": 0.07553544034838112,
+   "takeProfit": 0.07205139912904715,
+   "stopDist": 0.0009954403483811358,
+   "tpDist": 0.0024886008709528395,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7534.354029547924,
+   "unit": "POL",
+   "notional": 561.6107493625022,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-02T10:55:51.138Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.291328355809185,
+   "mae": 0.06027483223638791
+  }
+ },
+ {
+  "uid": "WLD-SHORT-1796165750783",
+  "id": "WLD",
+  "name": "Worldcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1796165750783,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (41th percentile)",
+   "Volume 5.7x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0032907047845481294,
+   "rsi": 39.19307410099301,
+   "rvol": 5.690686992992728,
+   "bbPct": 0.4107142857142857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.2422,
+   "stop": 0.2471360571768222,
+   "takeProfit": 0.2298598570579445,
+   "stopDist": 0.004936057176822194,
+   "tpDist": 0.012340142942055484,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1519.4313459773289,
+   "unit": "WLD",
+   "notional": 368.006271995709,
+   "note": "Spot OK",
+   "timeStop": "2026-12-02T10:55:50.783Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.32414535380849485,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "ETH-SHORT-1796165748812",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 59,
+  "at": 1796165748812,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 25% of 5 days)",
+   "Volume 9.0x normal"
+  ],
+  "stats": {
+   "atr1h": 17.02883844873656,
+   "rsi": 38.37008438548626,
+   "rvol": 9.014615256548632,
+   "bbPct": 0.25,
+   "funding": 0.0000718568557974,
+   "oiChg6h": -0.04322719002232873
+  },
+  "plan": {
+   "entry": 1660.46,
+   "stop": 1686.0032576731048,
+   "takeProfit": 1596.601855817238,
+   "stopDist": 25.54325767310484,
+   "tpDist": 63.8581441827621,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.2936195569094127,
+   "unit": "ETH",
+   "notional": 487.54352946580343,
+   "note": "Spot OK",
+   "timeStop": "2026-12-02T10:55:48.812Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.4435612773044833,
+   "mae": 0.02505553552293157
+  }
+ },
+ {
+  "uid": "LTC-SHORT-1796165749576",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 58,
+  "at": 1796165749576,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 32% of 5 days)",
+   "Volume 2.3x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.4263271984202885,
+   "rsi": 39.34508747356847,
+   "rvol": 2.2543444159259836,
+   "bbPct": 0.32142857142857145,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 42.79,
+   "stop": 43.42949079763043,
+   "takeProfit": 41.19127300592392,
+   "stopDist": 0.6394907976304327,
+   "tpDist": 1.5987269940760818,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11.7280811980258,
+   "unit": "LTC",
+   "notional": 501.84459446352395,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-02T10:55:49.576Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2971113903499834,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1796165748801",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 57,
+  "at": 1796165748801,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Volume 6.1x normal"
+  ],
+  "stats": {
+   "atr1h": 509.4548737412044,
+   "rsi": 40.93185336375198,
+   "rvol": 6.062373508772836,
+   "bbPct": 0.05357142857142857,
+   "funding": 0.0000816700668062,
+   "oiChg6h": -0.02159405999178798
+  },
+  "plan": {
+   "entry": 59791.5,
+   "stop": 60576.14548737412,
+   "takeProfit": 57829.88628156471,
+   "stopDist": 784.6454873741176,
+   "tpDist": 1961.613718435294,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.0095584568071619,
+   "unit": "BTC",
+   "notional": 571.5144701854207,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-02T10:55:48.801Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.18428704724207956,
+   "mae": 0.07939891454482854
   }
  }
 ]
