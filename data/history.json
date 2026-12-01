@@ -48987,5 +48987,48 @@
    "mfe": 0.8829078981757237,
    "mae": 1.095195311928268
   }
+ },
+ {
+  "uid": "BCH-LONG-1796138729613",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1796138729613,
+  "factors": [
+   "Range tight (bottom 35% of 5 days)",
+   "Volatility below average",
+   "Volume 10.1x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.018354505042803,
+   "rsi": 63.932462792495265,
+   "rvol": 10.0571231387734,
+   "bbPct": 0.3508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 216.83,
+   "stop": 213.8024682424358,
+   "takeProfit": 224.39882939391052,
+   "stopDist": 3.027531757564205,
+   "tpDist": 7.568829393910512,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.4772655088626094,
+   "unit": "BCH",
+   "notional": 537.1454802866797,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-02T03:25:29.613Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.03963624814179386,
+   "mae": 0.3203930058128971
+  }
  }
 ]
