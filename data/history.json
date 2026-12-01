@@ -48790,5 +48790,48 @@
    "mfe": 0.5125179770574103,
    "mae": 1.0517295987532396
   }
+ },
+ {
+  "uid": "BTC-LONG-1796115307657",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1796115307657,
+  "factors": [
+   "Volatility below average",
+   "Volume 2.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 507.6469743976953,
+   "rsi": 67.44799738906163,
+   "rvol": 2.3610900412092115,
+   "bbPct": 1,
+   "funding": 0.0000610083162383,
+   "oiChg6h": 0.02247718650450141
+  },
+  "plan": {
+   "entry": 60950.2,
+   "stop": 60188.72953840345,
+   "takeProfit": 62853.876153991354,
+   "stopDist": 761.4704615965429,
+   "tpDist": 1903.6761539913573,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.009849364326326023,
+   "unit": "BTC",
+   "notional": 600.3207255624363,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-01T20:55:07.657Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.018910779506547876,
+   "mae": 0.23270764781665904
+  }
  }
 ]
