@@ -49119,7 +49119,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.2626050393989965,
-   "mae": 0.05708805204327112
+   "mae": 0.11988490929085827
   }
  },
  {
@@ -49290,7 +49290,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0,
-   "mae": 0.287605778145596
+   "mae": 0.3272755406484326
   }
  },
  {
@@ -49332,8 +49332,94 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1196776775835182,
+   "mfe": 0.16319683306842864,
    "mae": 0.3155138772656345
+  }
+ },
+ {
+  "uid": "BNB-LONG-1796159148357",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 58,
+  "at": 1796159148357,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volume 40.5x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 4.406248745237225,
+   "rsi": 60.52879714556556,
+   "rvol": 40.51933530798866,
+   "bbPct": 0.017543859649122806,
+   "funding": -0.0000065732924835,
+   "oiChg6h": 0.013071859668238633
+  },
+  "plan": {
+   "entry": 568.37,
+   "stop": 561.6293751254764,
+   "takeProfit": 585.2215621863091,
+   "stopDist": 6.740624874523677,
+   "tpDist": 16.85156218630919,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.112656488027749,
+   "unit": "BNB",
+   "notional": 632.4005681003317,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-02T09:05:48.357Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.718034320273912,
+   "mae": 0.04005563356899626
+  }
+ },
+ {
+  "uid": "SUI-LONG-1796159149153",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1796159149153,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 1.9x normal"
+  ],
+  "stats": {
+   "atr1h": 0.007053015685138825,
+   "rsi": 56.540878191986906,
+   "rvol": 1.863176874434552,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.6801,
+   "stop": 0.6695204764722918,
+   "takeProfit": 0.7065488088192706,
+   "stopDist": 0.010579523527708239,
+   "tpDist": 0.026448808819270597,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 708.9166142839202,
+   "unit": "SUI",
+   "notional": 482.13418937449416,
+   "note": "Spot OK",
+   "timeStop": "2026-12-02T09:05:49.153Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2174010950470659,
+   "mae": 0.009452221523784561
   }
  }
 ]
