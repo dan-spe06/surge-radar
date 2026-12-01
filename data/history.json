@@ -48305,7 +48305,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 2.2312316391484766,
+   "mfe": 2.313869848005824,
    "mae": 0.34432587023896744
   }
  },
@@ -48348,7 +48348,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2769988548638993,
+   "mfe": 1.3350442573577064,
    "mae": 0.5389930231568337
   }
  },
@@ -48478,7 +48478,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.1237064055886412,
+   "mfe": 1.1333107338415302,
    "mae": 0.45140342788604115
   }
  },
@@ -48568,7 +48568,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9155590530473712,
+   "mfe": 0.9798088111559566,
    "mae": 0.2891239114886446
   }
  },
@@ -48697,6 +48697,50 @@
    "r": null,
    "mfe": 1.0288786081446362,
    "mae": 0.5350168762352085
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1796093088395",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1796093088395,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 7.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0007036560896337542,
+   "rsi": 70.60760180424418,
+   "rvol": 7.378633211645685,
+   "bbPct": 0.7894736842105263,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0603,
+   "stop": 0.059244515865549366,
+   "takeProfit": 0.06293871033612658,
+   "stopDist": 0.0010554841344506314,
+   "tpDist": 0.0026387103361265787,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7105.743947448033,
+   "unit": "DOGE",
+   "notional": 428.4763600311164,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T14:44:48.395Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1515892042122251,
+   "mae": 0.1705378547387524
   }
  }
 ]
