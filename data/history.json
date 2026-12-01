@@ -48886,5 +48886,49 @@
    "mfe": 0.21972811457046837,
    "mae": 0.44114644540688114
   }
+ },
+ {
+  "uid": "JUP-LONG-1796126109944",
+  "id": "JUP",
+  "name": "Jupiter",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 64,
+  "at": 1796126109944,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 23% of 5 days)",
+   "Volatility below average",
+   "Volume 4.0x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00370719033367505,
+   "rsi": 57.89370627270802,
+   "rvol": 3.953581688978299,
+   "bbPct": 0.23214285714285715,
+   "funding": -0.0000430263595132,
+   "oiChg6h": 0.027632981268640867
+  },
+  "plan": {
+   "entry": 0.2495,
+   "stop": 0.2439392144994874,
+   "takeProfit": 0.26340196375128144,
+   "stopDist": 0.0055607855005125745,
+   "tpDist": 0.013901963751281436,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1348.7303186408963,
+   "unit": "JUP",
+   "notional": 336.5082145009036,
+   "note": "Spot OK",
+   "timeStop": "2026-12-01T23:55:09.944Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0539492127456349,
+   "mae": 0.0539492127456349
+  }
  }
 ]
