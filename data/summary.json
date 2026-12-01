@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-01T22:35:52.058Z",
- "total": 1088,
- "open": 8,
- "closed": 1080,
+ "generated": "2026-12-01T22:45:53.229Z",
+ "total": 1090,
+ "open": 3,
+ "closed": 1087,
  "wins": 149,
- "losses": 558,
+ "losses": 565,
  "timeouts": 373,
- "winRate": 0.138,
- "netR": 14.59,
- "avgR": 0.014,
+ "winRate": 0.137,
+ "netR": 7.59,
+ "avgR": 0.007,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1080,
+   "n": 1087,
    "wins": 149,
-   "R": 14.59,
-   "winRate": 0.138
+   "R": 7.59,
+   "winRate": 0.137
   }
  },
  "bySymbol": {
@@ -32,10 +32,10 @@
    "winRate": 0.113
   },
   "XLM": {
-   "n": 50,
+   "n": 51,
    "wins": 5,
-   "R": -3.19,
-   "winRate": 0.1
+   "R": -4.19,
+   "winRate": 0.098
   },
   "UNI": {
    "n": 39,
@@ -68,10 +68,10 @@
    "winRate": 0.189
   },
   "ADA": {
-   "n": 35,
+   "n": 36,
    "wins": 3,
-   "R": -9.05,
-   "winRate": 0.086
+   "R": -10.05,
+   "winRate": 0.083
   },
   "BCH": {
    "n": 56,
@@ -80,16 +80,16 @@
    "winRate": 0.196
   },
   "AVAX": {
-   "n": 33,
+   "n": 34,
    "wins": 5,
-   "R": 1.6,
-   "winRate": 0.152
+   "R": 0.6,
+   "winRate": 0.147
   },
   "SUI": {
-   "n": 28,
+   "n": 29,
    "wins": 3,
-   "R": -7.28,
-   "winRate": 0.107
+   "R": -8.28,
+   "winRate": 0.103
   },
   "TAO": {
    "n": 23,
@@ -110,16 +110,16 @@
    "winRate": 0.105
   },
   "DOGE": {
-   "n": 31,
+   "n": 32,
    "wins": 3,
-   "R": -0.69,
-   "winRate": 0.097
+   "R": -1.69,
+   "winRate": 0.094
   },
   "XRP": {
-   "n": 42,
+   "n": 43,
    "wins": 4,
-   "R": -1.16,
-   "winRate": 0.095
+   "R": -2.16,
+   "winRate": 0.093
   },
   "LTC": {
    "n": 35,
@@ -194,10 +194,10 @@
    "winRate": 0
   },
   "NEAR": {
-   "n": 37,
+   "n": 38,
    "wins": 4,
-   "R": -0.7,
-   "winRate": 0.108
+   "R": -1.7,
+   "winRate": 0.105
   },
   "ASTER": {
    "n": 19,
@@ -292,10 +292,10 @@
    "winRate": 0.163
   },
   "LONG": {
-   "n": 398,
+   "n": 405,
    "wins": 38,
-   "R": -109.94,
-   "winRate": 0.095
+   "R": -116.94,
+   "winRate": 0.094
   }
  },
  "config": {

@@ -49116,10 +49116,12 @@
    "timeStop": "2026-12-02T08:05:48.514Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796164200000,
+   "exit": 0.12425831998253822,
    "mfe": 0.2626050393989965,
-   "mae": 0.7592710921753855
+   "mae": 1.4842893531248036
   }
  },
  {
@@ -49158,10 +49160,12 @@
    "timeStop": "2026-12-02T08:05:48.448Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796164200000,
+   "exit": 0.058434168831427456,
    "mfe": 0.2672329736951744,
-   "mae": 0.521740567690592
+   "mae": 1.4252425263743016
   }
  },
  {
@@ -49201,10 +49205,12 @@
    "timeStop": "2026-12-02T08:15:48.911Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796164200000,
+   "exit": 0.9450808829506729,
    "mfe": 0.46078556748523536,
-   "mae": 0.3327895765171113
+   "mae": 1.1348977865839887
   }
  },
  {
@@ -49244,10 +49250,12 @@
    "timeStop": "2026-12-02T08:15:49.139Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796164200000,
+   "exit": 0.14817519393538275,
    "mfe": 0.34411472517029623,
-   "mae": 0.5591864284017328
+   "mae": 1.4194732413274795
   }
  },
  {
@@ -49332,10 +49340,12 @@
    "timeStop": "2026-12-02T08:25:49.534Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796164200000,
+   "exit": 6.517086451691681,
    "mfe": 0.16319683306842864,
-   "mae": 0.7180660655010995
+   "mae": 1.5558098085857173
   }
  },
  {
@@ -49378,7 +49388,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.718034320273912,
-   "mae": 0.14835419840369984
+   "mae": 0.722484946226019
   }
  },
  {
@@ -49418,10 +49428,12 @@
    "timeStop": "2026-12-02T09:05:49.153Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796164200000,
+   "exit": 0.6695204764722918,
    "mfe": 0.2174010950470659,
-   "mae": 0.5104199622844293
+   "mae": 1.3516676779013497
   }
  },
  {
@@ -49460,10 +49472,103 @@
    "timeStop": "2026-12-02T09:25:49.561Z"
   },
   "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796164200000,
+   "exit": 3.177494390281344,
+   "mfe": 0.15949822404707806,
+   "mae": 1.0674111916996813
+  }
+ },
+ {
+  "uid": "ICP-SHORT-1796165150633",
+  "id": "ICP",
+  "name": "Internet Computer",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 74,
+  "at": 1796165150633,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 20% of 5 days)",
+   "Volatility below average",
+   "Volume 2.4x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.02131364288197986,
+   "rsi": 36.77609677301424,
+   "rvol": 2.3617135360536685,
+   "bbPct": 0.19642857142857142,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.931,
+   "stop": 1.9629704643229697,
+   "takeProfit": 1.8510738391925756,
+   "stopDist": 0.031970464322969794,
+   "tpDist": 0.07992616080742448,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 234.59152561045167,
+   "unit": "ICP",
+   "notional": 452.99623595378216,
+   "note": "Spot OK",
+   "timeStop": "2026-12-02T10:45:50.633Z"
+  },
+  "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.15949822404707806,
-   "mae": 0.49076376629870594
+   "mfe": 0,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "AVAX-SHORT-1796165149563",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 80,
+  "at": 1796165149563,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 27% of 5 days)",
+   "Volatility below average",
+   "Volume 3.7x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.06629411425601653,
+   "rsi": 37.44229769770888,
+   "rvol": 3.7292755056768296,
+   "bbPct": 0.26785714285714285,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 6.458,
+   "stop": 6.557441171384025,
+   "takeProfit": 6.2093970715399385,
+   "stopDist": 0.09944117138402479,
+   "tpDist": 0.248602928460062,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 75.42147679492112,
+   "unit": "AVAX",
+   "notional": 487.07189714160063,
+   "note": "Spot OK",
+   "timeStop": "2026-12-02T10:45:49.563Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.08044957524791593
   }
  }
 ]
