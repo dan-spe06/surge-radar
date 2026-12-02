@@ -49663,7 +49663,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3646635230345581,
+   "mfe": 0.42544077687365023,
    "mae": 0.607772538390932
   }
  },
@@ -49925,7 +49925,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2532318958024466,
+   "mfe": 1.4592146809546802,
    "mae": 0.39972896920630946
   }
  },
@@ -49968,10 +49968,12 @@
    "timeStop": "2026-12-02T20:16:35.068Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796203800000,
+   "exit": 564.8157910466233,
    "mfe": 0.11138253809445933,
-   "mae": 0.9142650001919808
+   "mae": 1.1246542388148426
   }
  },
  {
@@ -50059,10 +50061,12 @@
    "timeStop": "2026-12-02T20:16:35.306Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796203800000,
+   "exit": 0.059109779229390924,
    "mfe": 0.10123753130196159,
-   "mae": 0.6833533362882671
+   "mae": 1.1515769185598614
   }
  },
  {
@@ -50103,7 +50107,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.14137703230619525,
+   "mfe": 0.2827540646123905,
    "mae": 0.22973767749757673
   }
  },
@@ -50145,8 +50149,53 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.10647586933257513,
+   "mfe": 0.4646219752694256,
    "mae": 0.34846648145206116
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1796204800537",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 76,
+  "at": 1796204800537,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 39% of 5 days)",
+   "Volume 2.9x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.007231517235343404,
+   "rsi": 38.98292434732175,
+   "rvol": 2.9051273499896317,
+   "bbPct": 0.39285714285714285,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.9393,
+   "stop": 0.9501472758530152,
+   "takeProfit": 0.9121818103674623,
+   "stopDist": 0.010847275853015106,
+   "tpDist": 0.027118189632537766,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 691.4178362962256,
+   "unit": "XRP",
+   "notional": 649.4487736330447,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-02T21:46:40.537Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.027656713451856215,
+   "mae": 0.036875617935794636
   }
  }
 ]
