@@ -50339,7 +50339,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.13223479275429015,
+   "mfe": 0.17190523058057902,
    "mae": 0.7140678808731448
   }
  },
@@ -50427,7 +50427,95 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.14037141212556964,
-   "mae": 0.34867898845292417
+   "mae": 0.5623854652466519
+  }
+ },
+ {
+  "uid": "HBAR-SHORT-1796220433358",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1796220433358,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 11% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0004641070523759513,
+   "rsi": 39.28163485126577,
+   "rvol": 0.4708121230850666,
+   "bbPct": 0.10526315789473684,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.05057,
+   "stop": 0.051286410705237595,
+   "takeProfit": 0.048778973236906,
+   "stopDist": 0.000716410705237599,
+   "tpDist": 0.0017910267630939975,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10468.855288130584,
+   "unit": "HBAR",
+   "notional": 529.4100119207636,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-03T02:07:13.358Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.19541863204510598
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1796220432226",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796220432226,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 419.05490920521135,
+   "rsi": 42.23662576546374,
+   "rvol": 0.23256830612625545,
+   "bbPct": 0.017543859649122806,
+   "funding": 0.0001,
+   "oiChg6h": 0.010510037928777045
+  },
+  "plan": {
+   "entry": 59615.8,
+   "stop": 60244.38236380782,
+   "takeProfit": 58044.34409048046,
+   "stopDist": 628.582363807817,
+   "tpDist": 1571.4559095195427,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.011931610607982396,
+   "unit": "BTC",
+   "notional": 711.312511683357,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-03T02:07:12.226Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.41124284562179325
   }
  }
 ]
