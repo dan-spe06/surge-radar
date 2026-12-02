@@ -50208,7 +50208,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6268855049085805,
+   "mfe": 0.6453233138764778,
    "mae": 0.4701641286814328
   }
  },
@@ -50524,7 +50524,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6312617452329933,
+   "mfe": 0.7555095836974477,
    "mae": 0.9343246546757346
   }
  },
@@ -50660,7 +50660,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7086303649091442,
+   "mfe": 0.9978672485455252,
    "mae": 0.5495500789091251
   }
  },
@@ -50749,7 +50749,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7887536426573768,
+   "mfe": 1.3408811925175428,
    "mae": 0.0946504371188832
   }
  },
@@ -50793,7 +50793,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5306213218566845,
+   "mfe": 0.9040215113113895,
    "mae": 0.5699266049572004
   }
  },
@@ -50839,7 +50839,95 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.17983971321239833,
-   "mae": 0.3596794264247861
+   "mae": 0.76668509316864
+  }
+ },
+ {
+  "uid": "VVV-SHORT-1796247484916",
+  "id": "VVV",
+  "name": "Venice Token",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 76,
+  "at": 1796247484916,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 37% of 5 days)",
+   "Volume 2.7x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.4594522358764633,
+   "rsi": 29.106972214213883,
+   "rvol": 2.735583249503591,
+   "bbPct": 0.3684210526315789,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 23.39,
+   "stop": 24.079178353814697,
+   "takeProfit": 21.667054115463262,
+   "stopDist": 0.6891783538146949,
+   "tpDist": 1.7229458845367374,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10.88252403530449,
+   "unit": "VVV",
+   "notional": 254.54223718577202,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T09:38:04.916Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.20314044865901798,
+   "mae": 0.304710672988527
+  }
+ },
+ {
+  "uid": "ZEC-SHORT-1796247483378",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 64,
+  "at": 1796247483378,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 16% of 5 days)",
+   "Volatility below average",
+   "Volume 5.3x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 13.939757842988659,
+   "rsi": 35.685148538389285,
+   "rvol": 5.325549891872291,
+   "bbPct": 0.15789473684210525,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 780.34,
+   "stop": 801.2496367644831,
+   "takeProfit": 728.0659080887925,
+   "stopDist": 20.90963676448299,
+   "tpDist": 52.27409191120748,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.358686288263958,
+   "unit": "ZEC",
+   "notional": 279.897258183897,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T09:38:03.378Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11573610901317394,
+   "mae": 0.39551141385905686
   }
  }
 ]
