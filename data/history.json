@@ -50339,7 +50339,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6215035259451527,
+   "mfe": 0.7008444015977212,
    "mae": 0.7140678808731448
   }
  },
@@ -50381,10 +50381,12 @@
    "timeStop": "2026-12-02T23:57:12.022Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796220900000,
+   "exit": 0.2925597291006006,
    "mfe": 0.26031330253413054,
-   "mae": 0.8578506560783967
+   "mae": 1.0294207872940826
   }
  },
  {
@@ -50472,7 +50474,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.47458810639525323,
+   "mfe": 0.5583389487002944,
    "mae": 0.19541863204510598
   }
  },
@@ -50518,6 +50520,95 @@
    "r": null,
    "mfe": 0.595785089691921,
    "mae": 0.41124284562179325
+  }
+ },
+ {
+  "uid": "HBAR-SHORT-1796221633701",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 80,
+  "at": 1796221633701,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volatility below average",
+   "Volume 3.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0004926013588658284,
+   "rsi": 35.31670327040054,
+   "rvol": 3.143281635105542,
+   "bbPct": 0.17543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.05021,
+   "stop": 0.05094890203829874,
+   "takeProfit": 0.048362744904253144,
+   "stopDist": 0.0007389020382987426,
+   "tpDist": 0.0018472550957468565,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10150.195305007,
+   "unit": "HBAR",
+   "notional": 509.64130626440146,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-03T02:27:13.701Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.054134374960035134,
+   "mae": 0.2842054685401985
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1796221632421",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1796221632421,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 445.38806435442683,
+   "rsi": 39.73390274195663,
+   "rvol": 0.861052002659487,
+   "bbPct": 0.03508771929824561,
+   "funding": 0.0001,
+   "oiChg6h": 0.0060577959379772275
+  },
+  "plan": {
+   "entry": 59438,
+   "stop": 60106.08209653164,
+   "takeProfit": 57767.7947586709,
+   "stopDist": 668.0820965316402,
+   "tpDist": 1670.2052413291005,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.011226165225705614,
+   "unit": "BTC",
+   "notional": 667.2608086854902,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-03T02:27:12.421Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.19159321985204247,
+   "mae": 0.07633792353479817
   }
  }
 ]
