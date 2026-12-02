@@ -50117,7 +50117,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5478360001865098,
+   "mfe": 0.8482621938371842,
    "mae": 0.5478360001865223
   }
  },
@@ -50702,6 +50702,93 @@
    "exit": 215.6593538798437,
    "mfe": 0.21078014915821142,
    "mae": 1.1305480727576516
+  }
+ },
+ {
+  "uid": "VVV-SHORT-1796242061663",
+  "id": "VVV",
+  "name": "Venice Token",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 66,
+  "at": 1796242061663,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 28% of 5 days)",
+   "Volume 6.4x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.42260766265409,
+   "rsi": 36.69009436279613,
+   "rvol": 6.357103369999773,
+   "bbPct": 0.2807017543859649,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 24.1,
+   "stop": 24.733911493981136,
+   "takeProfit": 22.515221265047163,
+   "stopDist": 0.633911493981135,
+   "tpDist": 1.5847787349528375,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11.831304639860651,
+   "unit": "VVV",
+   "notional": 285.1344418206417,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T08:07:41.663Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0788753642657388,
+   "mae": 0.015775072853144397
+  }
+ },
+ {
+  "uid": "LTC-SHORT-1796242060834",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1796242060834,
+  "factors": [
+   "Range tight (bottom 28% of 5 days)",
+   "Volatility below average",
+   "Volume 2.5x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.3392249662530778,
+   "rsi": 37.00442905601833,
+   "rvol": 2.5044973844052065,
+   "bbPct": 0.2807017543859649,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 42.23,
+   "stop": 42.738837449379616,
+   "takeProfit": 40.95790637655095,
+   "stopDist": 0.5088374493796167,
+   "tpDist": 1.2720936234490419,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 14.739481162685898,
+   "unit": "LTC",
+   "notional": 622.4482895002254,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-03T08:07:40.834Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2554843401532133,
+   "mae": 0.5699266049572004
   }
  }
 ]
