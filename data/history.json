@@ -49926,5 +49926,139 @@
    "mfe": 1.2532318958024466,
    "mae": 0.39972896920630946
   }
+ },
+ {
+  "uid": "BNB-LONG-1796199395068",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 54,
+  "at": 1796199395068,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (46th percentile)",
+   "Volatility below average",
+   "Volume 2.2x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 4.309472635584478,
+   "rsi": 63.0809141597319,
+   "rvol": 2.1658066459078826,
+   "bbPct": 0.45614035087719296,
+   "funding": 0.0000695347856064,
+   "oiChg6h": 0.016599219762097824
+  },
+  "plan": {
+   "entry": 571.28,
+   "stop": 564.8157910466233,
+   "takeProfit": 587.4405223834418,
+   "stopDist": 6.464208953376717,
+   "tpDist": 16.160522383441794,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.1602347718172408,
+   "unit": "BNB",
+   "notional": 662.8189204437533,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-02T20:16:35.068Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.05414428935147475,
+   "mae": 0.001546979695754914
+  }
+ },
+ {
+  "uid": "XRP-LONG-1796199395071",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1796199395071,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 14% of 5 days)",
+   "Volatility below average",
+   "Volume 2.6x normal",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.007076802964580521,
+   "rsi": 54.54791970681536,
+   "rvol": 2.5572349937692946,
+   "bbPct": 0.14035087719298245,
+   "funding": 0.0000205312973297,
+   "oiChg6h": 0.02201782433327848
+  },
+  "plan": {
+   "entry": 0.953,
+   "stop": 0.9423847955531292,
+   "takeProfit": 0.9795380111171769,
+   "stopDist": 0.010615204446870781,
+   "tpDist": 0.026538011117176952,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 706.5337307008626,
+   "unit": "XRP",
+   "notional": 673.3266453579221,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-02T20:16:35.071Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08478404768410464,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1796199395306",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 74,
+  "at": 1796199395306,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 25% of 5 days)",
+   "Volatility below average",
+   "Volume 2.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0005268138470727186,
+   "rsi": 64.22764077291448,
+   "rvol": 2.3599523546217562,
+   "bbPct": 0.24561403508771928,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0599,
+   "stop": 0.059109779229390924,
+   "takeProfit": 0.0618755519265227,
+   "stopDist": 0.000790220770609078,
+   "tpDist": 0.001975551926522695,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9491.018559559287,
+   "unit": "DOGE",
+   "notional": 568.5120117176012,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-02T20:16:35.306Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.037964074238231206,
+   "mae": 0.037964074238239984
+  }
  }
 ]
