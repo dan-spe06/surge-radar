@@ -49663,7 +49663,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4659589460997135,
+   "mfe": 0.5267361999388056,
    "mae": 0.607772538390932
   }
  },
@@ -49925,7 +49925,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.8783182685664028,
+   "mfe": 2.35248656111981,
    "mae": 0.39972896920630946
   }
  },
@@ -50149,7 +50149,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5130200976933292,
+   "mfe": 0.5807774690867793,
    "mae": 0.34846648145206116
   }
  },
@@ -50194,7 +50194,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1290646627753017,
+   "mfe": 0.19359699416294232,
    "mae": 0.175159185195045
   }
  },
@@ -50241,6 +50241,50 @@
    "r": null,
    "mfe": 0.207389603393974,
    "mae": 0.20383841155504925
+  }
+ },
+ {
+  "uid": "BCH-SHORT-1796208431780",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 52,
+  "at": 1796208431780,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 34% of 5 days)",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 1.7885286600447883,
+   "rsi": 40.03872544366376,
+   "rvol": 0.04055699430118996,
+   "bbPct": 0.3392857142857143,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 211.66,
+   "stop": 214.34279299006718,
+   "takeProfit": 204.95301752483203,
+   "stopDist": 2.6827929900671825,
+   "tpDist": 6.7069824751679565,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.795594005116356,
+   "unit": "BCH",
+   "notional": 591.715427122928,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-02T22:47:11.780Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
   }
  }
 ]
