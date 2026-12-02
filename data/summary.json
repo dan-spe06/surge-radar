@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-02T07:56:37.697Z",
+ "generated": "2026-12-02T08:06:38.053Z",
  "total": 1098,
- "open": 10,
- "closed": 1088,
+ "open": 6,
+ "closed": 1092,
  "wins": 149,
- "losses": 566,
+ "losses": 570,
  "timeouts": 373,
- "winRate": 0.137,
- "netR": 6.59,
- "avgR": 0.006,
+ "winRate": 0.136,
+ "netR": 2.59,
+ "avgR": 0.002,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1088,
+   "n": 1092,
    "wins": 149,
-   "R": 6.59,
-   "winRate": 0.137
+   "R": 2.59,
+   "winRate": 0.136
   }
  },
  "bySymbol": {
   "ETH": {
-   "n": 50,
+   "n": 51,
    "wins": 10,
-   "R": 8.46,
-   "winRate": 0.2
+   "R": 7.46,
+   "winRate": 0.196
   },
   "HYPE": {
    "n": 53,
@@ -56,10 +56,10 @@
    "winRate": 0.244
   },
   "BTC": {
-   "n": 49,
+   "n": 50,
    "wins": 8,
-   "R": 3.33,
-   "winRate": 0.163
+   "R": 2.33,
+   "winRate": 0.16
   },
   "LINK": {
    "n": 37,
@@ -80,10 +80,10 @@
    "winRate": 0.196
   },
   "AVAX": {
-   "n": 34,
+   "n": 35,
    "wins": 5,
-   "R": 0.6,
-   "winRate": 0.147
+   "R": -0.4,
+   "winRate": 0.143
   },
   "SUI": {
    "n": 29,
@@ -158,10 +158,10 @@
    "winRate": 0.063
   },
   "POL": {
-   "n": 15,
+   "n": 16,
    "wins": 3,
-   "R": 2.03,
-   "winRate": 0.2
+   "R": 1.03,
+   "winRate": 0.188
   },
   "ICP": {
    "n": 14,
@@ -286,10 +286,10 @@
  },
  "byDirection": {
   "SHORT": {
-   "n": 683,
+   "n": 687,
    "wins": 111,
-   "R": 123.53,
-   "winRate": 0.163
+   "R": 119.53,
+   "winRate": 0.162
   },
   "LONG": {
    "n": 405,
