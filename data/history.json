@@ -51437,7 +51437,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.6478938344026395,
-   "mae": 0.6478938344026395
+   "mae": 0.6669495354144832
   }
  },
  {
@@ -51572,6 +51572,95 @@
    "r": null,
    "mfe": 1.1087637281874154,
    "mae": 0.068348448997855
+  }
+ },
+ {
+  "uid": "CRO-SHORT-1796280506547",
+  "id": "CRO",
+  "name": "Cronos",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 66,
+  "at": 1796280506547,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.4x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0004889839111994681,
+   "rsi": 31.385276470564122,
+   "rvol": 2.4495914218940325,
+   "bbPct": 0.7857142857142857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.03653,
+   "stop": 0.0372634758667992,
+   "takeProfit": 0.034696310333001995,
+   "stopDist": 0.0007334758667992022,
+   "tpDist": 0.0018336896669980055,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10225.285301790596,
+   "unit": "CRO",
+   "notional": 373.5296720744105,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T18:48:26.547Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "SKY-SHORT-1796280506791",
+  "id": "SKY",
+  "name": "Sky",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 67,
+  "at": 1796280506791,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 13% of 5 days)",
+   "Volatility below average",
+   "Volume 2.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0006611291765803933,
+   "rsi": 32.635383907897406,
+   "rvol": 1.9529000584279375,
+   "bbPct": 0.125,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04935,
+   "stop": 0.05034169376487059,
+   "takeProfit": 0.04687076558782352,
+   "stopDist": 0.00099169376487059,
+   "tpDist": 0.0024792344121764747,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7562.818549109971,
+   "unit": "SKY",
+   "notional": 373.2250953985771,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T18:48:26.791Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.30251274196440053
   }
  }
 ]
