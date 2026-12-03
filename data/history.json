@@ -51446,9 +51446,11 @@
    "timeStop": "2026-12-03T17:58:26.823Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.3057398224329257,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1796291100000,
+   "exit": 0.0000033988056661653984,
+   "mfe": 2.801188048740823,
    "mae": 0.6669495354144832
   }
  },
@@ -51716,9 +51718,11 @@
    "timeStop": "2026-12-03T19:48:50.849Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.3268887901402486,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1796291100000,
+   "exit": 516.7678770709109,
+   "mfe": 3.299951375107997,
    "mae": 0.1112071525677368
   }
  },
@@ -51761,7 +51765,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8639889587974081,
+   "mfe": 1.6018316581139374,
    "mae": 0.3435953103507276
   }
  },
@@ -51804,8 +51808,178 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.11059016367873402,
+   "mfe": 0.38706557287555204,
    "mae": 0.08601457175010373
+  }
+ },
+ {
+  "uid": "ADA-SHORT-1796291930772",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796291930772,
+  "factors": [
+   "Volume 34.4x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.002232001705983942,
+   "rsi": 23.544543912897083,
+   "rvol": 34.44769683955562,
+   "bbPct": 0.8571428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1363,
+   "stop": 0.13964800255897591,
+   "takeProfit": 0.12792999360256022,
+   "stopDist": 0.0033480025589759125,
+   "tpDist": 0.008370006397439782,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2240.1416569687754,
+   "unit": "ADA",
+   "notional": 305.3313078448441,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T21:58:50.772Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.6869767748037566,
+   "mae": 0.38829122054125303
+  }
+ },
+ {
+  "uid": "ARB-SHORT-1796291932066",
+  "id": "ARB",
+  "name": "Arbitrum",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1796291932066,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 11.6x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0022194160163660002,
+   "rsi": 34.8723870708143,
+   "rvol": 11.604421902718151,
+   "bbPct": 0.7321428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11216,
+   "stop": 0.115489124024549,
+   "takeProfit": 0.10383718993862749,
+   "stopDist": 0.003329124024549,
+   "tpDist": 0.0083228100613725,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2252.8448759177822,
+   "unit": "ARB",
+   "notional": 252.67908128293845,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T21:58:52.066Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.5076410453734728,
+   "mae": 0.5647131155633928
+  }
+ },
+ {
+  "uid": "AVAX-SHORT-1796291931010",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796291931010,
+  "factors": [
+   "Volume 19.4x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.09354746805227739,
+   "rsi": 23.103818224873862,
+   "rvol": 19.35940434917745,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 5.995,
+   "stop": 6.1353212020784165,
+   "takeProfit": 5.64419699480396,
+   "stopDist": 0.14032120207841609,
+   "tpDist": 0.35080300519604024,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 53.44880095745442,
+   "unit": "AVAX",
+   "notional": 320.4255617399392,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T21:58:51.010Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.6912711590497468,
+   "mae": 0.5131084891915628
+  }
+ },
+ {
+  "uid": "SUI-SHORT-1796291931278",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796291931278,
+  "factors": [
+   "Volume 31.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.010882281053500456,
+   "rsi": 23.020127925664426,
+   "rvol": 30.987635651026878,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.6152,
+   "stop": 0.6315234215802507,
+   "takeProfit": 0.5743914460493733,
+   "stopDist": 0.016323421580250685,
+   "tpDist": 0.040808553950626714,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 459.4624946202498,
+   "unit": "SUI",
+   "notional": 282.6613266903777,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T21:58:51.278Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.6248689926835389,
+   "mae": 0.5145979939746843
   }
  }
 ]
