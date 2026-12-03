@@ -50898,7 +50898,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 2.0604245506843193,
+   "mfe": 2.1184646788726087,
    "mae": 0.31922070503559674
   }
  },
@@ -50940,9 +50940,11 @@
    "timeStop": "2026-12-03T09:38:03.378Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.1803343842605143,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1796277600000,
+   "exit": 728.0659080887925,
+   "mfe": 2.7537541970984956,
    "mae": 0.39551141385905686
   }
  },
@@ -51124,7 +51126,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.8642079013156723,
+   "mfe": 2.1905660594780656,
    "mae": 0.8426859904790176
   }
  },
@@ -51257,7 +51259,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6717646615387345,
+   "mfe": 1.9144401769233892,
    "mae": 0.4718690576923896
   }
  },
@@ -51345,7 +51347,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.4966291114943635,
+   "mfe": 1.7451026186789245,
    "mae": 0.21167792958152787
   }
  },
@@ -51390,7 +51392,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6407977583237356,
+   "mfe": 0.8702191779705059,
    "mae": 0.09493300123314187
   }
  },
@@ -51434,8 +51436,95 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1715013091065858,
+   "mfe": 0.2858355151776403,
    "mae": 0.4763925252960537
+  }
+ },
+ {
+  "uid": "DOT-SHORT-1796278106531",
+  "id": "DOT",
+  "name": "Polkadot",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796278106531,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 3.2x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.007864798999524431,
+   "rsi": 26.298762597528665,
+   "rvol": 3.2168037821687507,
+   "bbPct": 0.7543859649122807,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.6377,
+   "stop": 0.6494971984992867,
+   "takeProfit": 0.6082070037517834,
+   "stopDist": 0.011797198499286647,
+   "tpDist": 0.029492996248216618,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 635.7441557377805,
+   "unit": "DOT",
+   "notional": 405.41404811398263,
+   "note": "Spot OK",
+   "timeStop": "2026-12-03T18:08:26.531Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13562541989073038,
+   "mae": 0.24582107355193353
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1796278105441",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1796278105441,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 11.5x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 545.74799158763,
+   "rsi": 22.028081452587415,
+   "rvol": 11.48871567919325,
+   "bbPct": 0.8947368421052632,
+   "funding": 0.0000431315985652,
+   "oiChg6h": 0.013910804655175434
+  },
+  "plan": {
+   "entry": 56695.4,
+   "stop": 57514.02198738145,
+   "takeProfit": 54648.845031546385,
+   "stopDist": 818.621987381445,
+   "tpDist": 2046.5549684536127,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.009161737793032549,
+   "unit": "BTC",
+   "notional": 519.4283888710976,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-03T18:08:25.441Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1589256115831362,
+   "mae": 0.40580390597938487
   }
  }
 ]
