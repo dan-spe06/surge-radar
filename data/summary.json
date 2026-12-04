@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:20:52.570Z",
+ "generated": "2026-12-04T15:21:22.373Z",
  "total": 1156,
  "open": 10,
  "closed": 1146,
@@ -302,8 +302,8 @@
   "accountSize": 500,
   "riskPct": 1.5,
   "rewardRisk": 2.5,
-  "alertScore": 44,
-  "watchScore": 34,
+  "alertScore": 41,
+  "watchScore": 31,
   "stopAtrMult": 1.5,
   "timeStopHours": 12,
   "maxOpen": 10,
