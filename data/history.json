@@ -52427,5 +52427,92 @@
    "mfe": 0.11522147686768926,
    "mae": 1.1778195413141608
   }
+ },
+ {
+  "uid": "SOL-SHORT-1796388049670",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1796388049670,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (51th percentile)",
+   "Volume 9.6x normal",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Average Hourly Earnings m/m"
+  ],
+  "stats": {
+   "atr1h": 1.2567344473430306,
+   "rsi": 42.22928185589969,
+   "rvol": 9.582650171901355,
+   "bbPct": 0.5087719298245614,
+   "funding": 0.0001,
+   "oiChg6h": 0.0020190767193528783
+  },
+  "plan": {
+   "entry": 66.56,
+   "stop": 68.44510167101456,
+   "takeProfit": 61.847245822463634,
+   "stopDist": 1.8851016710145458,
+   "tpDist": 4.712754177536365,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3.978565249461353,
+   "unit": "SOL",
+   "notional": 264.81330300414766,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T00:40:49.670Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14853310264655778,
+   "mae": 0.1644473636444038
+  }
+ },
+ {
+  "uid": "SHIB-SHORT-1796388050277",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1796388050277,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (44th percentile)",
+   "Volume 2.7x normal",
+   "High-impact news ≤4h: Average Hourly Earnings m/m"
+  ],
+  "stats": {
+   "atr1h": 5.6638522228989416e-8,
+   "rsi": 47.05988300086474,
+   "rvol": 2.7477676206126556,
+   "bbPct": 0.43859649122807015,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.000003458,
+   "stop": 0.000003542957783343484,
+   "takeProfit": 0.00000324560554164129,
+   "stopDist": 8.495778334348412e-8,
+   "tpDist": 2.123944583587103e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 88279139.41301313,
+   "unit": "SHIB",
+   "notional": 305.26926409019944,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T00:40:50.277Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14124662306082167,
+   "mae": 0.17655827882602457
+  }
  }
 ]
