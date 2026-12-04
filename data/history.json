@@ -52034,7 +52034,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4223661538141674,
+   "mfe": 0.633549230721259,
    "mae": 0.5668598380137635
   }
  },
@@ -52076,7 +52076,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5238395084587237,
+   "mfe": 0.8126228272244244,
    "mae": 0.5641348552632364
   }
  },
@@ -52117,7 +52117,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6621993385790595,
+   "mfe": 0.9278542735965931,
    "mae": 0.48789869322411944
   }
  },
@@ -52160,8 +52160,93 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.03437373596051947,
+   "mfe": 0.2993131714347522,
    "mae": 0.3087094521990434
+  }
+ },
+ {
+  "uid": "SHIB-SHORT-1796371227759",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 54,
+  "at": 1796371227759,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (42th percentile)",
+   "Volume 3.4x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 5.397435238517044e-8,
+   "rsi": 41.29682968367797,
+   "rvol": 3.3650386236442786,
+   "bbPct": 0.42105263157894735,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.000003438,
+   "stop": 0.0000035189615285777556,
+   "takeProfit": 0.0000032355961785556107,
+   "stopDist": 8.096152857775566e-8,
+   "tpDist": 2.0240382144438914e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 92636590.8815195,
+   "unit": "SHIB",
+   "notional": 318.484599450664,
+   "note": "Spot OK",
+   "timeStop": "2026-12-04T20:00:27.759Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.03705463635260535,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "LINK-SHORT-1796371227050",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 51,
+  "at": 1796371227050,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 39% of 5 days)",
+   "Volume 6.0x normal"
+  ],
+  "stats": {
+   "atr1h": 0.13286383477557098,
+   "rsi": 43.12861132787763,
+   "rvol": 5.988055384276264,
+   "bbPct": 0.38596491228070173,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 8.475,
+   "stop": 8.674295752163356,
+   "takeProfit": 7.976760619591609,
+   "stopDist": 0.1992957521633565,
+   "tpDist": 0.4982393804083912,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 37.6325130796189,
+   "unit": "LINK",
+   "notional": 318.9355483497702,
+   "note": "Spot OK",
+   "timeStop": "2026-12-04T20:00:27.050Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.050176684106157464,
+   "mae": 0.020070673642461203
   }
  }
 ]
