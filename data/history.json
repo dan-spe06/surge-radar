@@ -52079,5 +52079,46 @@
    "mfe": 0.11417014927946734,
    "mae": 0.5641348552632364
   }
+ },
+ {
+  "uid": "BTC-SHORT-1796367019053",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 49,
+  "at": 1796367019053,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 4.7x normal"
+  ],
+  "stats": {
+   "atr1h": 1117.9916532715554,
+   "rsi": 35.89425266435833,
+   "rvol": 4.716722725093718,
+   "bbPct": 0.625,
+   "funding": 0.0000791209015466,
+   "oiChg6h": -0.006521338561067702
+  },
+  "plan": {
+   "entry": 51741,
+   "stop": 53417.98747990733,
+   "takeProfit": 47548.53130023167,
+   "stopDist": 1676.9874799073332,
+   "tpDist": 4192.468699768333,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.004472305303325481,
+   "unit": "BTC",
+   "notional": 231.40154869936373,
+   "note": "Spot OK",
+   "timeStop": "2026-12-04T18:50:19.053Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07370359139880306,
+   "mae": 0.48789869322411944
+  }
  }
 ]
