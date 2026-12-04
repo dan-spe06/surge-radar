@@ -52037,5 +52037,47 @@
    "mfe": 0.31121716596833887,
    "mae": 0.1778383805533399
   }
+ },
+ {
+  "uid": "UNI-SHORT-1796364621318",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796364621318,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.3x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.09926704488746589,
+   "rsi": 36.639217592653495,
+   "rvol": 2.2580902483000895,
+   "bbPct": 0.6842105263157895,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.335,
+   "stop": 4.483900567331199,
+   "takeProfit": 3.962748581672003,
+   "stopDist": 0.14890056733119883,
+   "tpDist": 0.3722514183279971,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 50.369183505646326,
+   "unit": "UNI",
+   "notional": 218.35041049697682,
+   "note": "Spot OK",
+   "timeStop": "2026-12-04T18:10:21.318Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11417014927946734,
+   "mae": 0.12760193154763821
+  }
  }
 ]
