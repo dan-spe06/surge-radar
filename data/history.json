@@ -52034,7 +52034,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7335833197825063,
+   "mfe": 0.8336174088437615,
    "mae": 0.5668598380137635
   }
  },
@@ -52205,7 +52205,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5681710907399871,
+   "mfe": 0.654631908896068,
    "mae": 0.5928741816417274
   }
  },
@@ -52468,7 +52468,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.087474501519435,
+   "mfe": 1.1193030235151271,
    "mae": 0.1644473636444038
   }
  },
@@ -52511,8 +52511,51 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7768564268345192,
+   "mfe": 0.8592502902866609,
    "mae": 0.3295754538085822
+  }
+ },
+ {
+  "uid": "ICP-SHORT-1796397051074",
+  "id": "ICP",
+  "name": "Internet Computer",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 66,
+  "at": 1796397051074,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.03555098257956145,
+   "rsi": 34.32283881583996,
+   "rvol": 2.131882325597856,
+   "bbPct": 0.6842105263157895,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.781,
+   "stop": 1.8343264738693421,
+   "takeProfit": 1.6476838153266444,
+   "stopDist": 0.053326473869342174,
+   "tpDist": 0.13331618467335543,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 140.64308880381103,
+   "unit": "ICP",
+   "notional": 250.48534115958742,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T03:10:51.074Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.15001929472406525,
+   "mae": 0.4125530604911794
   }
  }
 ]
