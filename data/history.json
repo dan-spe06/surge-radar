@@ -52875,7 +52875,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4598174635325314,
+   "mfe": 0.6837687506364242,
    "mae": 0.34844972249715034
   }
  },
@@ -52917,8 +52917,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.37688725640887877,
+   "mfe": 0.6672757982321172,
    "mae": 0.15446199033150454
+  }
+ },
+ {
+  "uid": "AVAX-SHORT-1796419894535",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 56,
+  "at": 1796419894535,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (44th percentile)",
+   "Volume 2.2x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.1146564575121994,
+   "rsi": 32.34390572822649,
+   "rvol": 2.177513669985743,
+   "bbPct": 0.43859649122807015,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 5.85,
+   "stop": 6.021984686268299,
+   "takeProfit": 5.420038284329252,
+   "stopDist": 0.1719846862682991,
+   "tpDist": 0.42996171567074776,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 43.608533775500625,
+   "unit": "AVAX",
+   "notional": 255.10992258667864,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T09:31:34.535Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07558812521086718,
+   "mae": 0.04651576936053404
   }
  }
 ]
