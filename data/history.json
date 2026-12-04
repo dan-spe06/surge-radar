@@ -53025,5 +53025,179 @@
    "mfe": 1.010464259954278,
    "mae": 0.4166420115433159
   }
+ },
+ {
+  "uid": "VVV-SHORT-1796425294511",
+  "id": "VVV",
+  "name": "Venice Token",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796425294511,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (44th percentile)",
+   "Volume 28.1x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.669685319533783,
+   "rsi": 38.74324268720671,
+   "rvol": 28.088096163273402,
+   "bbPct": 0.43859649122807015,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 21.12,
+   "stop": 22.124527979300677,
+   "takeProfit": 18.608680051748316,
+   "stopDist": 1.0045279793006745,
+   "tpDist": 2.5113199482516864,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7.466193231592513,
+   "unit": "VVV",
+   "notional": 157.6860010512339,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T11:01:34.511Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09954924308790158,
+   "mae": 0.03981969723515922
+  }
+ },
+ {
+  "uid": "NIGHT-SHORT-1796425294883",
+  "id": "NIGHT",
+  "name": "Midnight",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796425294883,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (47th percentile)",
+   "Volume 5.8x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0010055500996334064,
+   "rsi": 26.073661031193353,
+   "rvol": 5.847999760346285,
+   "bbPct": 0.47368421052631576,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04587,
+   "stop": 0.04737832514945011,
+   "takeProfit": 0.042099187126374726,
+   "stopDist": 0.0015083251494501094,
+   "tpDist": 0.003770812873625274,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4972.402669765386,
+   "unit": "NIGHT",
+   "notional": 228.08411046213828,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T11:01:34.883Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1743655869531058,
+   "mae": 0.07558052058043126
+  }
+ },
+ {
+  "uid": "NEAR-SHORT-1796425293599",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 56,
+  "at": 1796425293599,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 14.5x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.1158930027798637,
+   "rsi": 31.05112528667445,
+   "rvol": 14.528853125067537,
+   "bbPct": 0.7192982456140351,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.951,
+   "stop": 3.1248395041697954,
+   "takeProfit": 2.516401239575511,
+   "stopDist": 0.17383950416979554,
+   "tpDist": 0.43459876042448886,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 43.14324316453681,
+   "unit": "NEAR",
+   "notional": 127.31571057854813,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T11:01:33.599Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1610681078142709,
+   "mae": 0.05177189179744358
+  }
+ },
+ {
+  "uid": "MORPHO-SHORT-1796425294513",
+  "id": "MORPHO",
+  "name": "Morpho",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796425294513,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (60th percentile)",
+   "Volume 27.5x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.04309974969288133,
+   "rsi": 31.538810902140852,
+   "rvol": 27.472929703723867,
+   "bbPct": 0.5964912280701754,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.4652,
+   "stop": 1.529849624539322,
+   "takeProfit": 1.303575938651695,
+   "stopDist": 0.06464962453932199,
+   "tpDist": 0.16162406134830498,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 116.00995448068313,
+   "unit": "MORPHO",
+   "notional": 169.97778530509694,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T11:01:34.513Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13147794841144014,
+   "mae": 0.06960597268840908
+  }
  }
 ]
