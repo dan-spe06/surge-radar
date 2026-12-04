@@ -52297,9 +52297,11 @@
    "timeStop": "2026-12-04T20:10:20.165Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 1.0870864517279792,
+   "result": "TIME",
+   "r": 1.06,
+   "closedAt": 1796415020165,
+   "exit": 0.1338,
+   "mfe": 1.188210772818957,
    "mae": 0.9859621306370014
   }
  },
@@ -52387,7 +52389,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9172508752895709,
+   "mfe": 1.1497933507150946,
    "mae": 0.923710388495833
   }
  },
@@ -52523,7 +52525,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 2.1540110016775227,
+   "mfe": 2.2364048651296695,
    "mae": 0.3295754538085822
   }
  },
@@ -52610,7 +52612,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.045208450269569524,
+   "mfe": 0.2938549267522082,
    "mae": 0.09041690053913905
   }
  },
@@ -52652,7 +52654,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.02760351563979285,
+   "mfe": 0.253952343886073,
    "mae": 0.22082812511832317
   }
  },
@@ -52695,8 +52697,95 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0,
+   "mfe": 0.3867661967293848,
    "mae": 0.11050462763697147
+  }
+ },
+ {
+  "uid": "ADA-SHORT-1796415071297",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 68,
+  "at": 1796415071297,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (58th percentile)",
+   "Volume 4.4x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0025131719401175166,
+   "rsi": 34.7281865281998,
+   "rvol": 4.362324546455699,
+   "bbPct": 0.5789473684210527,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1338,
+   "stop": 0.13756975791017628,
+   "takeProfit": 0.12437560522455932,
+   "stopDist": 0.003769757910176275,
+   "tpDist": 0.009424394775440686,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1989.5176769187542,
+   "unit": "ADA",
+   "notional": 266.19746517172933,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T08:11:11.297Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13263451179458371,
+   "mae": 0.34484973066591623
+  }
+ },
+ {
+  "uid": "ALGO-SHORT-1796415072808",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796415072808,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 13.4x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.003983342720446488,
+   "rsi": 41.93442124407404,
+   "rvol": 13.40785494908629,
+   "bbPct": 0.631578947368421,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.09181,
+   "stop": 0.09778501408066974,
+   "takeProfit": 0.07687246479832567,
+   "stopDist": 0.005975014080669732,
+   "tpDist": 0.01493753520167433,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1255.2271674578772,
+   "unit": "ALGO",
+   "notional": 115.2424062443077,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T08:11:12.808Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.010041817339663769,
+   "mae": 0.21924634524930783
   }
  }
 ]
