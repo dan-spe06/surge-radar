@@ -52209,8 +52209,10 @@
    "timeStop": "2026-12-04T20:00:27.759Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.75,
+   "closedAt": 1796414427759,
+   "exit": 0.000003296,
    "mfe": 2.01330190849169,
    "mae": 0.5928741816417274
   }
@@ -52251,8 +52253,10 @@
    "timeStop": "2026-12-04T20:00:27.050Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.28,
+   "closedAt": 1796414427050,
+   "exit": 8.22,
    "mfe": 1.5103181915953727,
    "mae": 0.8329329561622335
   }
@@ -52472,9 +52476,11 @@
    "timeStop": "2026-12-05T00:40:49.670Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.3818343960108646,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1796414400000,
+   "exit": 61.847245822463634,
+   "mfe": 2.5675007743190617,
    "mae": 0.1644473636444038
   }
  },
@@ -52562,6 +52568,135 @@
    "r": null,
    "mfe": 1.8564887722103052,
    "mae": 0.4125530604911794
+  }
+ },
+ {
+  "uid": "ASTER-SHORT-1796414471927",
+  "id": "ASTER",
+  "name": "Aster",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 70,
+  "at": 1796414471927,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (47th percentile)",
+   "Volume 10.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.008847903381223375,
+   "rsi": 37.90282061463222,
+   "rvol": 10.032176057466048,
+   "bbPct": 0.47368421052631576,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.3906,
+   "stop": 0.40387185507183504,
+   "takeProfit": 0.35742036232041235,
+   "stopDist": 0.013271855071835061,
+   "tpDist": 0.033179637679587655,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 565.105628369629,
+   "unit": "ASTER",
+   "notional": 220.73025844117709,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T08:01:11.927Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.045208450269569524,
+   "mae": 0.09041690053913905
+  }
+ },
+ {
+  "uid": "SOL-SHORT-1796414470279",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796414470279,
+  "factors": [
+   "Volume 6.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.2075756497220702,
+   "rsi": 23.36846983378834,
+   "rvol": 5.952812849767197,
+   "bbPct": 0.7894736842105263,
+   "funding": 0.0001,
+   "oiChg6h": -0.0020004085553755433
+  },
+  "plan": {
+   "entry": 61.77,
+   "stop": 63.58136347458311,
+   "takeProfit": 57.24159131354224,
+   "stopDist": 1.8113634745831053,
+   "tpDist": 4.528408686457763,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4.140527345968574,
+   "unit": "SOL",
+   "notional": 255.76037416047885,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T08:01:10.279Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.02760351563979285,
+   "mae": 0.22082812511832317
+  }
+ },
+ {
+  "uid": "ADA-SHORT-1796414470774",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 49,
+  "at": 1796414470774,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (54th percentile)",
+   "Volume 1.7x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0024131719401175177,
+   "rsi": 36.86045535608093,
+   "rvol": 1.6822292419864662,
+   "bbPct": 0.543859649122807,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1347,
+   "stop": 0.13831975791017626,
+   "takeProfit": 0.1256506052245593,
+   "stopDist": 0.0036197579101762767,
+   "tpDist": 0.009049394775440691,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2071.9617681931554,
+   "unit": "ADA",
+   "notional": 279.093250175618,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T08:01:10.774Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.11050462763697147
   }
  }
 ]
