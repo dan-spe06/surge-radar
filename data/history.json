@@ -53026,7 +53026,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2535054333545435,
+   "mfe": 1.3823637874401073,
    "mae": 0.5780728940227279
   }
  },
@@ -53159,7 +53159,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6164335105646466,
+   "mfe": 1.6969675644717808,
    "mae": 0.25885945898722046
   }
  },
@@ -53374,7 +53374,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.27161398930433467,
+   "mfe": 0.6501855777867024,
    "mae": 0.5880366141323198
   }
  },
@@ -53417,7 +53417,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2109836920776918,
+   "mfe": 0.5878821485264006,
    "mae": 0.6448676062707758
   }
  },
@@ -53460,8 +53460,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.053010496608732846,
+   "mfe": 0.4026813392123248,
    "mae": 0.15307843940489596
+  }
+ },
+ {
+  "uid": "HYPE-SHORT-1796438520319",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 78,
+  "at": 1796438520319,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (56th percentile)",
+   "Volume 3.7x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.181909649034169,
+   "rsi": 28.97572855677477,
+   "rvol": 3.7395841036680393,
+   "bbPct": 0.5614035087719298,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 57.115,
+   "stop": 60.387864473551254,
+   "takeProfit": 48.93283881612187,
+   "stopDist": 3.2728644735512535,
+   "tpDist": 8.182161183878133,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.2915705983578514,
+   "unit": "HYPE",
+   "notional": 130.8830547252087,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T14:42:00.319Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.04399815548847241,
+   "mae": 0.2233517476532769
   }
  }
 ]
