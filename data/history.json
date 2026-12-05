@@ -53024,8 +53024,10 @@
    "timeStop": "2026-12-05T10:51:34.607Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.61,
+   "closedAt": 1796467894607,
+   "exit": 56.324,
    "mfe": 1.9833448333002657,
    "mae": 0.5780728940227279
   }
@@ -53512,6 +53514,48 @@
    "exit": 60.387864473551254,
    "mfe": 0.04399815548847241,
    "mae": 1.0021802083485007
+  }
+ },
+ {
+  "uid": "HYPE-SHORT-1796467940396",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796467940396,
+  "factors": [
+   "Volume 3.2x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.9681001087336836,
+   "rsi": 30.238568957074847,
+   "rvol": 3.1808932610612826,
+   "bbPct": 0.6071428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 56.2,
+   "stop": 59.15215016310053,
+   "takeProfit": 48.81962459224869,
+   "stopDist": 2.9521501631005256,
+   "tpDist": 7.380375407751314,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.5405211746149963,
+   "unit": "HYPE",
+   "notional": 142.7772900133628,
+   "note": "Spot OK",
+   "timeStop": "2026-12-05T22:52:20.396Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.021001641710152234,
+   "mae": 0.3617702152651747
   }
  }
 ]
