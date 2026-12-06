@@ -53738,8 +53738,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.007080501513595311,
+   "mfe": 0.05310376135190587,
    "mae": 0.08850626891986277
+  }
+ },
+ {
+  "uid": "MORPHO-SHORT-1796530402447",
+  "id": "MORPHO",
+  "name": "Morpho",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 66,
+  "at": 1796530402447,
+  "factors": [
+   "Range tight (bottom 28% of 5 days)",
+   "Volatility below average",
+   "Volume 5.9x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.036182461943012,
+   "rsi": 30.0231127269535,
+   "rvol": 5.886732399403874,
+   "bbPct": 0.2807017543859649,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.236,
+   "stop": 1.290273692914518,
+   "takeProfit": 1.100315767713705,
+   "stopDist": 0.054273692914518,
+   "tpDist": 0.135684232286295,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 138.1884960695899,
+   "unit": "MORPHO",
+   "notional": 170.80098114201311,
+   "note": "Spot OK",
+   "timeStop": "2026-12-06T16:13:22.447Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.375872709309284
   }
  }
 ]
