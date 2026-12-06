@@ -53698,5 +53698,48 @@
    "mfe": 0.39192777601829315,
    "mae": 0.3453387665656089
   }
+ },
+ {
+  "uid": "TRX-SHORT-1796529201025",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1796529201025,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 2.5x normal"
+  ],
+  "stats": {
+   "atr1h": 0.0018831057811011353,
+   "rsi": 43.27515123530078,
+   "rvol": 2.4821921371797786,
+   "bbPct": 0.017857142857142856,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.25771,
+   "stop": 0.2605346586716517,
+   "takeProfit": 0.25064835332087076,
+   "stopDist": 0.002824658671651703,
+   "tpDist": 0.007061646679129258,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2655.1880675955863,
+   "unit": "TRX",
+   "notional": 684.2685169000586,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-06T15:53:21.025Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.007080501513595311,
+   "mae": 0.08850626891986277
+  }
  }
 ]
