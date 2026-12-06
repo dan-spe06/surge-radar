@@ -54148,5 +54148,48 @@
    "mfe": 0.10053404087993233,
    "mae": 0.7037382861595183
   }
+ },
+ {
+  "uid": "TRX-LONG-1796562239571",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 42,
+  "at": 1796562239571,
+  "factors": [
+   "Range moderately tight (54th percentile)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0014127715495667003,
+   "rsi": 61.883603429869346,
+   "rvol": 1.1222854392530672,
+   "bbPct": 0.543859649122807,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.26219,
+   "stop": 0.26007084267564995,
+   "takeProfit": 0.2674878933108751,
+   "stopDist": 0.0021191573243500503,
+   "tpDist": 0.005297893310875126,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3539.142617596957,
+   "unit": "TRX",
+   "notional": 927.927802907746,
+   "note": "Needs ~1.9x leverage",
+   "timeStop": "2026-12-07T01:03:59.571Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.009437713646934657,
+   "mae": 0.2595371252904411
+  }
  }
 ]
