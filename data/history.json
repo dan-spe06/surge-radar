@@ -53740,10 +53740,12 @@
    "timeStop": "2026-12-06T15:53:21.025Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1796560200000,
+   "exit": 0.2605346586716517,
    "mfe": 0.2796798097867396,
-   "mae": 0.966488456604797
+   "mae": 1.1718230004988448
   }
  },
  {
@@ -53787,7 +53789,315 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.2082040007448504,
-   "mae": 0.5767066569304238
+   "mae": 0.6117144092680534
+  }
+ },
+ {
+  "uid": "JUP-LONG-1796560441973",
+  "id": "JUP",
+  "name": "Jupiter",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 74,
+  "at": 1796560441973,
+  "factors": [
+   "Range tight (bottom 39% of 5 days)",
+   "Volatility below average",
+   "Volume 3.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Open interest +7.2% in 6h"
+  ],
+  "stats": {
+   "atr1h": 0.00504775920416111,
+   "rsi": 70.50985799376568,
+   "rvol": 3.0993093154754674,
+   "bbPct": 0.38596491228070173,
+   "funding": -0.000098587453028,
+   "oiChg6h": 0.07176366345310461
+  },
+  "plan": {
+   "entry": 0.2092,
+   "stop": 0.20162836119375832,
+   "takeProfit": 0.22812909701560416,
+   "stopDist": 0.007571638806241664,
+   "tpDist": 0.01892909701560416,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 990.5385335889756,
+   "unit": "JUP",
+   "notional": 207.2206612268137,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T00:34:01.973Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11886462403067866,
+   "mae": 0.30376515030061874
+  }
+ },
+ {
+  "uid": "WLD-LONG-1796560441756",
+  "id": "WLD",
+  "name": "Worldcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 70,
+  "at": 1796560441756,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 19% of 5 days)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Open interest +8.3% in 6h"
+  ],
+  "stats": {
+   "atr1h": 0.004563305716544127,
+   "rsi": 66.88926866570985,
+   "rvol": 0.8171622652173898,
+   "bbPct": 0.19298245614035087,
+   "funding": -0.0004427684663938,
+   "oiChg6h": 0.08258356822143573
+  },
+  "plan": {
+   "entry": 0.2057,
+   "stop": 0.19885504142518381,
+   "takeProfit": 0.22281239643704048,
+   "stopDist": 0.006844958574816191,
+   "tpDist": 0.01711239643704048,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1095.6969159161638,
+   "unit": "WLD",
+   "notional": 225.3848556039549,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T00:34:01.756Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2337486753954509,
+   "mae": 0.39445088972981607
+  }
+ },
+ {
+  "uid": "BTC-LONG-1796560439728",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1796560439728,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 33% of 5 days)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 983.1177431167399,
+   "rsi": 65.28373571585631,
+   "rvol": 0.5969930083740088,
+   "bbPct": 0.3333333333333333,
+   "funding": -0.0000903567767625,
+   "oiChg6h": 0.023472685361606495
+  },
+  "plan": {
+   "entry": 46417.7,
+   "stop": 44943.02338532489,
+   "takeProfit": 50104.39153668777,
+   "stopDist": 1474.67661467511,
+   "tpDist": 3686.6915366877747,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.005085860808644033,
+   "unit": "BTC",
+   "notional": 236.07396125739612,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T00:33:59.728Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.20106103063506078,
+   "mae": 0.5177406303199625
+  }
+ },
+ {
+  "uid": "XRP-LONG-1796560439742",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1796560439742,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.01432906688682299,
+   "rsi": 63.08032492755562,
+   "rvol": 0.7768746084238893,
+   "bbPct": 0.03508771929824561,
+   "funding": -0.0000110626507378,
+   "oiChg6h": 0.035931888714050876
+  },
+  "plan": {
+   "entry": 0.7718,
+   "stop": 0.7503063996697655,
+   "takeProfit": 0.8255340008255863,
+   "stopDist": 0.021493600330234484,
+   "tpDist": 0.05373400082558621,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 348.9410747742409,
+   "unit": "XRP",
+   "notional": 269.31272151075916,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T00:33:59.742Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14888152523700854,
+   "mae": 0.5350429813205058
+  }
+ },
+ {
+  "uid": "ADA-LONG-1796560440122",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1796560440122,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 19% of 5 days)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0024010957879659514,
+   "rsi": 61.8962819161742,
+   "rvol": 0.7293383794531493,
+   "bbPct": 0.19298245614035087,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1271,
+   "stop": 0.12349835631805106,
+   "takeProfit": 0.13610410920487231,
+   "stopDist": 0.003601643681948927,
+   "tpDist": 0.009004109204872317,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2082.3825626030803,
+   "unit": "ADA",
+   "notional": 264.6708237068515,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T00:34:00.122Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1388255041735388,
+   "mae": 0.38871141168590406
+  }
+ },
+ {
+  "uid": "NEAR-LONG-1796560440471",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1796560440471,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.07784166918415593,
+   "rsi": 61.371283151380915,
+   "rvol": 0.3244304407314957,
+   "bbPct": 0.03508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.963,
+   "stop": 2.846237496223766,
+   "takeProfit": 3.2549062594405846,
+   "stopDist": 0.1167625037762339,
+   "tpDist": 0.29190625944058474,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 64.23294942675396,
+   "unit": "NEAR",
+   "notional": 190.322229151472,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T00:34:00.471Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.15415907862420772,
+   "mae": 0.20554543816561285
+  }
+ },
+ {
+  "uid": "SUI-LONG-1796560440477",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1796560440477,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 14% of 5 days)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.012442647326699445,
+   "rsi": 64.74523950704551,
+   "rvol": 0.37918905682318765,
+   "bbPct": 0.14035087719298245,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5934,
+   "stop": 0.5747360290099509,
+   "takeProfit": 0.640059927475123,
+   "stopDist": 0.018663970990049166,
+   "tpDist": 0.04665992747512292,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 401.8437450421821,
+   "unit": "SUI",
+   "notional": 238.45407830803086,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T00:34:00.477Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.17145333121799666,
+   "mae": 0.38576999524049393
   }
  }
 ]
