@@ -54191,5 +54191,48 @@
    "mfe": 0.9107393669283037,
    "mae": 0.34447654811274825
   }
+ },
+ {
+  "uid": "LTC-LONG-1796588661568",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 42,
+  "at": 1796588661568,
+  "factors": [
+   "Range moderately tight (42th percentile)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.6052278494292687,
+   "rsi": 61.05130904005649,
+   "rvol": 0.5294703830890695,
+   "bbPct": 0.42105263157894735,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 34.36,
+   "stop": 33.452158225856095,
+   "takeProfit": 36.62960443535976,
+   "stopDist": 0.907841774143903,
+   "tpDist": 2.2696044353597573,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 8.261351497151052,
+   "unit": "LTC",
+   "notional": 283.8600374421101,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T08:24:21.568Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.022030270659072915,
+   "mae": 0.28639351856790096
+  }
  }
 ]
