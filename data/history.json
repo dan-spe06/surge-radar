@@ -54249,7 +54249,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.1455740742716116,
+   "mfe": 1.20064975091929,
    "mae": 0.5066962251585988
   }
  },
@@ -54292,8 +54292,94 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4360976408118965,
+   "mfe": 0.4906098459133884,
    "mae": 0.35978055366981404
+  }
+ },
+ {
+  "uid": "SHIB-LONG-1796609081423",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1796609081423,
+  "factors": [
+   "Range tight (bottom 25% of 5 days)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 4.360181732894087e-8,
+   "rsi": 68.35717986040703,
+   "rvol": 0.6821283555288902,
+   "bbPct": 0.24561403508771928,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.000003265,
+   "stop": 0.000003199597274006589,
+   "takeProfit": 0.0000034285068149835283,
+   "stopDist": 6.540272599341131e-8,
+   "tpDist": 1.6350681498352828e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 114674119.25239252,
+   "unit": "SHIB",
+   "notional": 374.4109993590616,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T14:04:41.423Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.22934823850478284,
+   "mae": 0.32108753390669725
+  }
+ },
+ {
+  "uid": "ETH-LONG-1796609080447",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1796609080447,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 23.80462160957999,
+   "rsi": 61.42733636656842,
+   "rvol": 0.8480138425122499,
+   "bbPct": 0.03508771929824561,
+   "funding": 0.0000058851449738,
+   "oiChg6h": -0.021630863552313733
+  },
+  "plan": {
+   "entry": 1454.14,
+   "stop": 1418.4330675856302,
+   "takeProfit": 1543.4073310359252,
+   "stopDist": 35.70693241436999,
+   "tpDist": 89.26733103592497,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.21004324630759044,
+   "unit": "ETH",
+   "notional": 305.4322861857196,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T14:04:40.447Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.36043421066382214,
+   "mae": 0.23496837820276065
   }
  }
 ]
