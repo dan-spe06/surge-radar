@@ -54335,7 +54335,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.22934823850478284,
+   "mfe": 0.30579765133971043,
    "mae": 0.4128268293086117
   }
  },
@@ -54378,7 +54378,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6990239237116556,
+   "mfe": 0.8555761566262504,
    "mae": 0.23496837820276065
   }
  },
@@ -54421,7 +54421,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.33841273320319826,
+   "mfe": 0.42593326765229833,
    "mae": 0.3792556492794387
   }
  },
@@ -54508,8 +54508,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.12273459841731245,
+   "mfe": 0.14903486950673878,
    "mae": 0.5523056928779372
+  }
+ },
+ {
+  "uid": "ETH-LONG-1796619299912",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1796619299912,
+  "factors": [
+   "Range tight (bottom 9% of 5 days)",
+   "Volatility below average",
+   "Volume 2.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 23.377236718764248,
+   "rsi": 66.98681605240206,
+   "rvol": 2.4011345388603593,
+   "bbPct": 0.08928571428571429,
+   "funding": -0.0000373479367713,
+   "oiChg6h": 0.0339061668778102
+  },
+  "plan": {
+   "entry": 1479.29,
+   "stop": 1444.2241449218536,
+   "takeProfit": 1566.9546376953658,
+   "stopDist": 35.06585507814637,
+   "tpDist": 87.66463769536593,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.2138832771448407,
+   "unit": "ETH",
+   "notional": 316.3953930475914,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T16:54:59.912Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1539959595442879,
+   "mae": 0.19192459402463757
+  }
+ },
+ {
+  "uid": "HYPE-LONG-1796619300214",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1796619300214,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.2390817107915681,
+   "rsi": 58.77794744008962,
+   "rvol": 1.006740054176792,
+   "bbPct": 0.017857142857142856,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 63.157,
+   "stop": 61.28709182892084,
+   "takeProfit": 67.83177042769788,
+   "stopDist": 1.8699081710791519,
+   "tpDist": 4.674770427697879,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4.010892147538795,
+   "unit": "HYPE",
+   "notional": 253.31591536210763,
+   "note": "Spot OK",
+   "timeStop": "2026-12-07T16:55:00.214Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.01764792544917137,
+   "mae": 0.6561819553373451
   }
  }
 ]
