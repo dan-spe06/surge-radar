@@ -54927,5 +54927,93 @@
    "mfe": 0.3289365814302419,
    "mae": 0.16446829071511834
   }
+ },
+ {
+  "uid": "DOT-LONG-1796678764999",
+  "id": "DOT",
+  "name": "Polkadot",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 64,
+  "at": 1796678764999,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 30% of 5 days)",
+   "Volatility below average",
+   "Volume 2.6x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.007349355340747703,
+   "rsi": 59.785305797614846,
+   "rvol": 2.6128174026361624,
+   "bbPct": 0.2982456140350877,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5301,
+   "stop": 0.5190759669888785,
+   "takeProfit": 0.5576600825278039,
+   "stopDist": 0.011024033011121554,
+   "tpDist": 0.027560082527803884,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 680.3317798879642,
+   "unit": "DOT",
+   "notional": 360.64387651860983,
+   "note": "Spot OK",
+   "timeStop": "2026-12-08T09:26:04.999Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.3084170735492167
+  }
+ },
+ {
+  "uid": "LTC-LONG-1796678763956",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1796678763956,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Volume 2.3x normal"
+  ],
+  "stats": {
+   "atr1h": 0.5078943596789595,
+   "rsi": 54.88416343265015,
+   "rvol": 2.260845530149816,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 35,
+   "stop": 34.23815846048156,
+   "takeProfit": 36.9046038487961,
+   "stopDist": 0.7618415395184392,
+   "tpDist": 1.9046038487960981,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.844566896077572,
+   "unit": "LTC",
+   "notional": 344.559841362715,
+   "note": "Spot OK",
+   "timeStop": "2026-12-08T09:26:03.956Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.06563044597384675,
+   "mae": 0.19689133792154956
+  }
  }
 ]
