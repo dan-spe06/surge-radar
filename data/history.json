@@ -55158,7 +55158,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.8591566040765454,
-   "mae": 0.7021064721485814
+   "mae": 0.8683948471311411
   }
  },
  {
@@ -55246,7 +55246,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 1.8327210764212647,
-   "mae": 0.383314212061963
+   "mae": 0.5510141798390639
   }
  },
  {
@@ -55334,7 +55334,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 1.0754570507813612,
-   "mae": 0.3584856835937373
+   "mae": 0.5556528095703127
   }
  },
  {
@@ -55606,7 +55606,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.4161503862123138,
-   "mae": 0.7282631758715359
+   "mae": 0.9123296928500535
   }
  },
  {
@@ -55694,8 +55694,139 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.07583495685734033,
-   "mae": 0.19717088782907646
+   "mfe": 0.12133593097173612,
+   "mae": 0.2730058446864168
+  }
+ },
+ {
+  "uid": "ALGO-SHORT-1796741831178",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796741831178,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 21% of 5 days)",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00312315480433309,
+   "rsi": 31.42385508602618,
+   "rvol": 0.4813791526145997,
+   "bbPct": 0.21428571428571427,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.10246,
+   "stop": 0.10714473220649963,
+   "takeProfit": 0.0907481694837509,
+   "stopDist": 0.004684732206499636,
+   "tpDist": 0.011711830516249088,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1600.9452983447889,
+   "unit": "ALGO",
+   "notional": 164.03285526840705,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T02:57:11.178Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.01067296865563075,
+   "mae": 0.19424802953250275
+  }
+ },
+ {
+  "uid": "BNB-SHORT-1796741830015",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1796741830015,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 16% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 4.406307377127377,
+   "rsi": 34.316553853292106,
+   "rvol": 0.6079501848106652,
+   "bbPct": 0.16071428571428573,
+   "funding": 0.0000483085119292,
+   "oiChg6h": 0.006080478160022933
+  },
+  "plan": {
+   "entry": 441.51,
+   "stop": 448.11946106569104,
+   "takeProfit": 424.98634733577234,
+   "stopDist": 6.609461065691066,
+   "tpDist": 16.523652664227665,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.1347369967774856,
+   "unit": "BNB",
+   "notional": 500.9977314472277,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-09T02:57:10.015Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.20273967675757365,
+   "mae": 0.3797586482548638
+  }
+ },
+ {
+  "uid": "ETH-SHORT-1796741830022",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796741830022,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 17.88327996393591,
+   "rsi": 39.67532400263048,
+   "rvol": 1.017487561370097,
+   "bbPct": 0.07142857142857142,
+   "funding": 0.0000494077299722,
+   "oiChg6h": 0.015831843751982624
+  },
+  "plan": {
+   "entry": 1424.9,
+   "stop": 1451.724919945904,
+   "takeProfit": 1357.8377001352405,
+   "stopDist": 26.824919945903865,
+   "tpDist": 67.06229986475967,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.2795907691476724,
+   "unit": "ETH",
+   "notional": 398.3888869585184,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T02:57:10.022Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.3273075937488826,
+   "mae": 0.38620804911598106
   }
  }
 ]
