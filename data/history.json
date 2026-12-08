@@ -55374,7 +55374,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.887347224307728,
-   "mae": 0.6572942402279417
+   "mae": 0.8873472243077208
   }
  },
  {
@@ -55508,7 +55508,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.12268634303224805,
-   "mae": 0.40282682011888776
+   "mae": 0.5207176057687634
   }
  },
  {
@@ -55552,7 +55552,51 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.2896792681039872,
-   "mae": 0.3948754246783923
+   "mae": 0.6061073878796919
+  }
+ },
+ {
+  "uid": "XRP-LONG-1796735229924",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1796735229924,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 12% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.008330321877673534,
+   "rsi": 60.860730592819934,
+   "rvol": 0.11505558003723086,
+   "bbPct": 0.12280701754385964,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.8008,
+   "stop": 0.7883045171834897,
+   "takeProfit": 0.8320387070412757,
+   "stopDist": 0.012495482816510303,
+   "tpDist": 0.031238707041275758,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 600.2169031908264,
+   "unit": "XRP",
+   "notional": 480.65369607521376,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T01:07:09.924Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.16806073289343068,
+   "mae": 0.1120404885956175
   }
  }
 ]
