@@ -54977,7 +54977,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5170521527148563,
+   "mfe": 0.6077630566999183,
    "mae": 0.49890997191784586
   }
  },
@@ -55279,8 +55279,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.33669004592018426,
+   "mfe": 0.4376970596962354,
    "mae": 0.07856101071470413
+  }
+ },
+ {
+  "uid": "TRX-LONG-1796719605972",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1796719605972,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0007438697802192956,
+   "rsi": 73.31029005706637,
+   "rvol": 1.2623239889422257,
+   "bbPct": 0.17857142857142858,
+   "funding": 0.0000794921916509,
+   "oiChg6h": 0.00768593478072613
+  },
+  "plan": {
+   "entry": 0.26746,
+   "stop": 0.266344195329671,
+   "takeProfit": 0.27024951167582234,
+   "stopDist": 0.0011158046703289434,
+   "tpDist": 0.0027895116758223583,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 6721.6065673833145,
+   "unit": "TRX",
+   "notional": 1797.7608925123411,
+   "note": "Needs ~3.6x leverage",
+   "timeStop": "2026-12-08T20:46:45.972Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.3047128310547165,
+   "mae": 0.31367497314452014
+  }
+ },
+ {
+  "uid": "BCH-LONG-1796719606477",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1796719606477,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 21% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.6370736684566576,
+   "rsi": 66.8511885817255,
+   "rvol": 0.975194124849717,
+   "bbPct": 0.21428571428571427,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 190.01,
+   "stop": 186.05438949731501,
+   "takeProfit": 199.89902625671246,
+   "stopDist": 3.955610502684986,
+   "tpDist": 9.889026256712466,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.8960410775806051,
+   "unit": "BCH",
+   "notional": 360.26676515109074,
+   "note": "Spot OK",
+   "timeStop": "2026-12-08T20:46:46.477Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.26291769609118243,
+   "mae": 0.3311751748840796
   }
  }
 ]
