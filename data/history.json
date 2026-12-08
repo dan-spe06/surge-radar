@@ -56056,8 +56056,95 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0,
+   "mfe": 0.19651763473227954,
    "mae": 0.1861746013253084
+  }
+ },
+ {
+  "uid": "WLD-LONG-1796764675090",
+  "id": "WLD",
+  "name": "Worldcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1796764675090,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 12% of 5 days)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0022553825906464465,
+   "rsi": 61.142189050725975,
+   "rvol": 1.4421637088505779,
+   "bbPct": 0.12280701754385964,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.2081,
+   "stop": 0.20471692611403033,
+   "takeProfit": 0.21655768471492418,
+   "stopDist": 0.0033830738859696695,
+   "tpDist": 0.008457684714924174,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2216.918770560733,
+   "unit": "WLD",
+   "notional": 461.34079615368853,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T09:17:55.090Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.05911783388162123,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "NEAR-LONG-1796764674356",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1796764674356,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.04983633459639155,
+   "rsi": 60.78715007405042,
+   "rvol": 0.1677076674453742,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.994,
+   "stop": 2.919245498105413,
+   "takeProfit": 3.1808862547364685,
+   "stopDist": 0.07475450189458732,
+   "tpDist": 0.1868862547364683,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 100.32840578050919,
+   "unit": "NEAR",
+   "notional": 300.38324690684453,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T09:17:54.356Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.10701696616587063,
+   "mae": 0.02675424154147211
   }
  }
 ]
