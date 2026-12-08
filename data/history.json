@@ -55291,8 +55291,10 @@
    "timeStop": "2026-12-08T20:06:45.932Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.01,
+   "closedAt": 1796760405932,
+   "exit": 0.12248,
    "mfe": 1.2869041755171313,
    "mae": 0.4376970596962302
   }
@@ -55747,7 +55749,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7535115870876121,
+   "mfe": 0.7641845557432458,
    "mae": 0.19424802953250275
   }
  },
@@ -55929,6 +55931,90 @@
    "exit": 0.22559783513739293,
    "mfe": 0.33351846709183963,
    "mae": 1.2314528015698734
+  }
+ },
+ {
+  "uid": "BTC-LONG-1796760452524",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1796760452524,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 35% of 5 days)",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 589.2413317969725,
+   "rsi": 57.69213635914683,
+   "rvol": 0.42527248904849857,
+   "bbPct": 0.3508771929824561,
+   "funding": 0.0000015875387677,
+   "oiChg6h": -0.030991912878586596
+  },
+  "plan": {
+   "entry": 47844.2,
+   "stop": 46960.33800230454,
+   "takeProfit": 50053.854994238645,
+   "stopDist": 883.8619976954587,
+   "tpDist": 2209.654994238647,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.008485487575611527,
+   "unit": "BTC",
+   "notional": 405.981364665073,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T08:07:32.524Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.022401687199617725,
+   "mae": 0.25173613140980866
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1796760452921",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1796760452921,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 25% of 5 days)",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0005232587620464869,
+   "rsi": 56.84425336984525,
+   "rvol": 0.5358478935739017,
+   "bbPct": 0.24561403508771928,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04916,
+   "stop": 0.048375111856930275,
+   "takeProfit": 0.05112222035767433,
+   "stopDist": 0.0007848881430697303,
+   "tpDist": 0.0019622203576743257,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9555.501718585258,
+   "unit": "DOGE",
+   "notional": 469.7484644856513,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T08:07:32.921Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.2293320412460457
   }
  }
 ]
