@@ -57109,7 +57109,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.5886424838201364,
-   "mae": 0.02402622382939247
+   "mae": 0.036039335744092876
   }
  },
  {
@@ -57154,6 +57154,224 @@
    "r": null,
    "mfe": 0.6400553843689855,
    "mae": 0.32747019665389726
+  }
+ },
+ {
+  "uid": "XRP-LONG-1796828941416",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 53,
+  "at": 1796828941416,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.0x normal",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Federal Funds Rate",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.009989876330761375,
+   "rsi": 71.2933495542053,
+   "rvol": 1.968244003655366,
+   "bbPct": 0.8771929824561403,
+   "funding": 0.000030493667892,
+   "oiChg6h": 0.0020437290300203896
+  },
+  "plan": {
+   "entry": 0.8297,
+   "stop": 0.8147151855038579,
+   "takeProfit": 0.8671620362403551,
+   "stopDist": 0.014984814496142062,
+   "tpDist": 0.03746203624035516,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 500.50669642463197,
+   "unit": "XRP",
+   "notional": 415.2704060235171,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T03:09:01.416Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.3069774404737775,
+   "mae": 0.15348872023688506
+  }
+ },
+ {
+  "uid": "SHIB-LONG-1796828942418",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1796828942418,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Federal Funds Rate",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 3.333115317320983e-8,
+   "rsi": 69.63925101026291,
+   "rvol": 0.8936948664840176,
+   "bbPct": 0.8421052631578947,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0000034,
+   "stop": 0.0000033500032702401854,
+   "takeProfit": 0.000003524991824399537,
+   "stopDist": 4.999672975981474e-8,
+   "tpDist": 1.2499182439953685e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 150009811.362266,
+   "unit": "SHIB",
+   "notional": 510.0333586317044,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-10T03:09:02.418Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.24001569817962667,
+   "mae": 0.32002093090616607
+  }
+ },
+ {
+  "uid": "ETH-LONG-1796828941392",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 76,
+  "at": 1796828941392,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.2x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Federal Funds Rate"
+  ],
+  "stats": {
+   "atr1h": 19.015198511810144,
+   "rsi": 76.95560011944033,
+   "rvol": 2.171543146836265,
+   "bbPct": 1,
+   "funding": 0.0000141734595455,
+   "oiChg6h": -0.007647244926552056
+  },
+  "plan": {
+   "entry": 1532.22,
+   "stop": 1503.6972022322848,
+   "takeProfit": 1603.526994419288,
+   "stopDist": 28.52279776771522,
+   "tpDist": 71.30699441928805,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.26294755728658586,
+   "unit": "ETH",
+   "notional": 402.8935062256526,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T03:09:01.392Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07607949324158805,
+   "mae": 0.3677759834581717
+  }
+ },
+ {
+  "uid": "VVV-LONG-1796828942769",
+  "id": "VVV",
+  "name": "Venice Token",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1796828942769,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 26% of 5 days)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Federal Funds Rate"
+  ],
+  "stats": {
+   "atr1h": 0.4123526529628793,
+   "rsi": 60.525356747171,
+   "rvol": 1.3012542431803467,
+   "bbPct": 0.2631578947368421,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 23.77,
+   "stop": 23.151471020555682,
+   "takeProfit": 25.316322448610798,
+   "stopDist": 0.618528979444319,
+   "tpDist": 1.5463224486107974,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 12.12554342520529,
+   "unit": "VVV",
+   "notional": 288.2241672171297,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T03:09:02.769Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11317173863524983,
+   "mae": 0.12933912986885368
+  }
+ },
+ {
+  "uid": "CRO-LONG-1796828942430",
+  "id": "CRO",
+  "name": "Cronos",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1796828942430,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Federal Funds Rate"
+  ],
+  "stats": {
+   "atr1h": 0.00040740255479901723,
+   "rsi": 63.18240094480016,
+   "rvol": 1.4155248735329318,
+   "bbPct": 0.7192982456140351,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.03576,
+   "stop": 0.03514889616780147,
+   "takeProfit": 0.037287759580496314,
+   "stopDist": 0.0006111038321985258,
+   "tpDist": 0.0015277595804963145,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 12272.873454283164,
+   "unit": "CRO",
+   "notional": 438.877954725166,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T03:09:02.430Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.016363831272382563,
+   "mae": 0.2781851316304241
   }
  }
 ]
