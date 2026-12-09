@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-09T17:19:04.481Z",
+ "generated": "2026-12-09T17:29:05.194Z",
  "total": 1262,
- "open": 6,
- "closed": 1256,
+ "open": 4,
+ "closed": 1258,
  "wins": 189,
- "losses": 641,
+ "losses": 643,
  "timeouts": 426,
  "winRate": 0.15,
- "netR": 63.43,
- "avgR": 0.051,
+ "netR": 61.43,
+ "avgR": 0.049,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1256,
+   "n": 1258,
    "wins": 189,
-   "R": 63.43,
+   "R": 61.43,
    "winRate": 0.15
   }
  },
  "bySymbol": {
   "ETH": {
-   "n": 60,
+   "n": 61,
    "wins": 13,
-   "R": 11.47,
-   "winRate": 0.217
+   "R": 10.47,
+   "winRate": 0.213
   },
   "HYPE": {
    "n": 59,
@@ -146,10 +146,10 @@
    "winRate": 0.1
   },
   "SHIB": {
-   "n": 24,
+   "n": 25,
    "wins": 6,
-   "R": 11.96,
-   "winRate": 0.25
+   "R": 10.96,
+   "winRate": 0.24
   },
   "DOT": {
    "n": 18,
@@ -292,10 +292,10 @@
    "winRate": 0.182
   },
   "LONG": {
-   "n": 470,
+   "n": 472,
    "wins": 46,
-   "R": -121.31,
-   "winRate": 0.098
+   "R": -123.31,
+   "winRate": 0.097
   }
  },
  "config": {
