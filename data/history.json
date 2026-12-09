@@ -55885,9 +55885,11 @@
    "timeStop": "2026-12-09T03:07:10.469Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 1.5074178802252216,
+   "result": "TIME",
+   "r": 1.44,
+   "closedAt": 1796785630469,
+   "exit": 7.178,
+   "mfe": 1.5241669677832779,
    "mae": 0.9546979908093151
   }
  },
@@ -55976,7 +55978,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.0326974121246914,
-   "mae": 0.9474329727756059
+   "mae": 0.9551264815108302
   }
  },
  {
@@ -56063,7 +56065,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.8481287393707728,
-   "mae": 0.3930352694645017
+   "mae": 0.42406436968535766
   }
  },
  {
@@ -56196,7 +56198,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2227625500505635,
+   "mfe": 0.3341438250758298,
    "mae": 0.2227625500505635
   }
  },
@@ -56371,6 +56373,94 @@
    "r": null,
    "mfe": 0.2186812740191406,
    "mae": 0.249921456021871
+  }
+ },
+ {
+  "uid": "ASTER-SHORT-1796785698883",
+  "id": "ASTER",
+  "name": "Aster",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1796785698883,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 33% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0036472347263541128,
+   "rsi": 37.366561320567875,
+   "rvol": 0.8131047634932141,
+   "bbPct": 0.3333333333333333,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.3836,
+   "stop": 0.3890708520895312,
+   "takeProfit": 0.36992286977617206,
+   "stopDist": 0.005470852089531169,
+   "tpDist": 0.013677130223827922,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1370.9016214040473,
+   "unit": "ASTER",
+   "notional": 525.8778619705926,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-09T15:08:18.883Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.018278688285385286,
+   "mae": 0.23762294771003914
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1796785697642",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796785697642,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 33% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.007516034298297739,
+   "rsi": 43.90546101685314,
+   "rvol": 0.5047157147757169,
+   "bbPct": 0.3333333333333333,
+   "funding": -0.0000282643267647,
+   "oiChg6h": -0.02412411679707506
+  },
+  "plan": {
+   "entry": 0.7845,
+   "stop": 0.7957740514474466,
+   "takeProfit": 0.7563148713813834,
+   "stopDist": 0.01127405144744661,
+   "tpDist": 0.028185128618616523,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 665.2444363023222,
+   "unit": "XRP",
+   "notional": 521.8842602791718,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-09T15:08:17.642Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13304888726045966,
+   "mae": 0.01773985163472664
   }
  }
 ]
