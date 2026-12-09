@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-09T16:29:05.639Z",
+ "generated": "2026-12-09T16:39:05.882Z",
  "total": 1262,
- "open": 10,
- "closed": 1252,
+ "open": 8,
+ "closed": 1254,
  "wins": 189,
- "losses": 637,
+ "losses": 639,
  "timeouts": 426,
  "winRate": 0.151,
- "netR": 67.43,
- "avgR": 0.054,
+ "netR": 65.43,
+ "avgR": 0.052,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1252,
+   "n": 1254,
    "wins": 189,
-   "R": 67.43,
+   "R": 65.43,
    "winRate": 0.151
   }
  },
@@ -140,10 +140,10 @@
    "winRate": 0.083
   },
   "VVV": {
-   "n": 19,
+   "n": 20,
    "wins": 2,
-   "R": -2.39,
-   "winRate": 0.105
+   "R": -3.39,
+   "winRate": 0.1
   },
   "SHIB": {
    "n": 24,
@@ -170,10 +170,10 @@
    "winRate": 0.2
   },
   "SKY": {
-   "n": 14,
+   "n": 15,
    "wins": 3,
-   "R": -1.74,
-   "winRate": 0.214
+   "R": -2.74,
+   "winRate": 0.2
   },
   "ONDO": {
    "n": 16,
@@ -292,10 +292,10 @@
    "winRate": 0.182
   },
   "LONG": {
-   "n": 466,
+   "n": 468,
    "wins": 46,
-   "R": -117.31,
-   "winRate": 0.099
+   "R": -119.31,
+   "winRate": 0.098
   }
  },
  "config": {
