@@ -56607,7 +56607,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6986763015224549,
+   "mfe": 1.7767763613625658,
    "mae": 0.3319252543204826
   }
  },
@@ -56650,7 +56650,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.0533684336841675,
+   "mfe": 1.2307778540941385,
    "mae": 0.5654925275567657
   }
  },
@@ -56692,7 +56692,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9679751957618778,
+   "mfe": 1.2115202370032463,
    "mae": 0.45761647876562894
   }
  },
@@ -56737,7 +56737,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.766336648186969,
+   "mfe": 1.8912353227901375,
    "mae": 0.27183829178336716
   }
  },
@@ -56827,7 +56827,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8369383578774787,
+   "mfe": 0.9867062745502928,
    "mae": 0.5902617892398958
   }
  },
@@ -56870,7 +56870,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.3233994826822828,
+   "mfe": 1.45573943095051,
    "mae": 0.3970198448046815
   }
  },
@@ -56914,8 +56914,53 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8379688556435875,
+   "mfe": 0.8903419091213094,
    "mae": 0.3927979010829327
+  }
+ },
+ {
+  "uid": "ZEC-LONG-1796821141836",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 74,
+  "at": 1796821141836,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Volume 2.2x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 15.582050341069095,
+   "rsi": 61.38439867237685,
+   "rvol": 2.232664285795409,
+   "bbPct": 0.03571428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 786.52,
+   "stop": 762.0317949658931,
+   "takeProfit": 847.7405125852671,
+   "stopDist": 24.48820503410686,
+   "tpDist": 61.220512585267144,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.3062698956315539,
+   "unit": "ZEC",
+   "notional": 240.88739831212976,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T00:59:01.836Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1662024633627253,
+   "mae": 0.08289705175093948
   }
  }
 ]
