@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-09T14:49:05.560Z",
- "total": 1255,
- "open": 8,
- "closed": 1247,
- "wins": 184,
+ "generated": "2026-12-09T14:59:05.402Z",
+ "total": 1257,
+ "open": 5,
+ "closed": 1252,
+ "wins": 189,
  "losses": 637,
  "timeouts": 426,
- "winRate": 0.148,
- "netR": 54.93,
- "avgR": 0.044,
+ "winRate": 0.151,
+ "netR": 67.43,
+ "avgR": 0.054,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1247,
-   "wins": 184,
-   "R": 54.93,
-   "winRate": 0.148
+   "n": 1252,
+   "wins": 189,
+   "R": 67.43,
+   "winRate": 0.151
   }
  },
  "bySymbol": {
@@ -50,10 +50,10 @@
    "winRate": 0.286
   },
   "BNB": {
-   "n": 46,
-   "wins": 11,
-   "R": 8.62,
-   "winRate": 0.239
+   "n": 47,
+   "wins": 12,
+   "R": 11.12,
+   "winRate": 0.255
   },
   "BTC": {
    "n": 61,
@@ -86,10 +86,10 @@
    "winRate": 0.175
   },
   "SUI": {
-   "n": 34,
-   "wins": 3,
-   "R": -12.57,
-   "winRate": 0.088
+   "n": 35,
+   "wins": 4,
+   "R": -10.07,
+   "winRate": 0.114
   },
   "TAO": {
    "n": 24,
@@ -110,16 +110,16 @@
    "winRate": 0.111
   },
   "DOGE": {
-   "n": 35,
-   "wins": 3,
-   "R": -2.64,
-   "winRate": 0.086
+   "n": 36,
+   "wins": 4,
+   "R": -0.14,
+   "winRate": 0.111
   },
   "XRP": {
-   "n": 52,
-   "wins": 6,
-   "R": 0.01,
-   "winRate": 0.115
+   "n": 53,
+   "wins": 7,
+   "R": 2.51,
+   "winRate": 0.132
   },
   "LTC": {
    "n": 45,
@@ -146,10 +146,10 @@
    "winRate": 0.105
   },
   "SHIB": {
-   "n": 23,
-   "wins": 5,
-   "R": 9.46,
-   "winRate": 0.217
+   "n": 24,
+   "wins": 6,
+   "R": 11.96,
+   "winRate": 0.25
   },
   "DOT": {
    "n": 18,
@@ -292,10 +292,10 @@
    "winRate": 0.182
   },
   "LONG": {
-   "n": 461,
-   "wins": 41,
-   "R": -129.81,
-   "winRate": 0.089
+   "n": 466,
+   "wins": 46,
+   "R": -117.31,
+   "winRate": 0.099
   }
  },
  "config": {

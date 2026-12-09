@@ -56654,9 +56654,11 @@
    "timeStop": "2026-12-09T19:28:19.123Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.4172033530857906,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1796827500000,
+   "exit": 0.611246717027521,
+   "mfe": 2.8607269041107055,
    "mae": 0.5654925275567657
   }
  },
@@ -56696,9 +56698,11 @@
    "timeStop": "2026-12-09T19:28:18.602Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.3082485437398588,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1796827500000,
+   "exit": 466.38611544211267,
+   "mfe": 2.511461285157817,
    "mae": 0.45761647876562894
   }
  },
@@ -56833,9 +56837,11 @@
    "timeStop": "2026-12-09T21:18:40.920Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.2112792402867982,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1796827500000,
+   "exit": 0.8291772392273087,
+   "mfe": 2.801541029526704,
    "mae": 0.5902617892398958
   }
  },
@@ -56876,9 +56882,11 @@
    "timeStop": "2026-12-09T21:18:42.024Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.329183089520827,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1796827500000,
+   "exit": 0.000003402453716837374,
+   "mfe": 2.779138913632804,
    "mae": 0.3970198448046815
   }
  },
@@ -56920,9 +56928,11 @@
    "timeStop": "2026-12-09T22:38:40.560Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.2782278262809954,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1796827500000,
+   "exit": 0.0508293788381564,
+   "mfe": 2.710305517472224,
    "mae": 0.3927979010829327
   }
  },
@@ -56967,7 +56977,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5500607325542719,
+   "mfe": 0.5504690924151135,
    "mae": 0.21438892694208772
   }
  },
@@ -57011,7 +57021,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.432930969710885,
+   "mfe": 1.7383097009607436,
    "mae": 0.4345774252401859
   }
  },
@@ -57054,8 +57064,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.13116541382209293,
+   "mfe": 0.41734449852483824,
    "mae": 0.3219514702905845
+  }
+ },
+ {
+  "uid": "SKY-LONG-1796828342919",
+  "id": "SKY",
+  "name": "Sky",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1796828342919,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 14.9x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0005549491850243009,
+   "rsi": 73.26673184865744,
+   "rvol": 14.920421088770766,
+   "bbPct": 0.6785714285714286,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04619,
+   "stop": 0.04535757622246355,
+   "takeProfit": 0.04827105944384113,
+   "stopDist": 0.0008324237775364513,
+   "tpDist": 0.0020810594438411285,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9009.833936022544,
+   "unit": "SKY",
+   "notional": 416.1642295048813,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T02:59:02.919Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.5886424838201364,
+   "mae": 0.02402622382939247
+  }
+ },
+ {
+  "uid": "PUMP-LONG-1796828343245",
+  "id": "PUMP",
+  "name": "Pump.fun",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1796828343245,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 5.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.000044787790817396936,
+   "rsi": 73.67198553218566,
+   "rvol": 5.128698520866021,
+   "bbPct": 0.8392857142857143,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.002534,
+   "stop": 0.0024668183137739044,
+   "takeProfit": 0.0027019542155652383,
+   "stopDist": 0.0000671816862260954,
+   "tpDist": 0.0001679542155652385,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 111637.56704110194,
+   "unit": "PUMP",
+   "notional": 282.88959488215227,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T02:59:03.245Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.6400553843689855,
+   "mae": 0.32747019665389726
   }
  }
 ]
