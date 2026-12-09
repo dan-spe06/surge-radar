@@ -56603,7 +56603,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.35145026928050693,
+   "mfe": 0.38073779172055033,
    "mae": 0.3319252543204826
   }
  },
@@ -56733,7 +56733,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.44326784516026535,
+   "mfe": 0.5207784932228235,
    "mae": 0.27183829178336716
   }
  },
@@ -56781,6 +56781,93 @@
    "exit": 0.22958629201607247,
    "mfe": 0.23336193157291274,
    "mae": 1.2304538210208238
+  }
+ },
+ {
+  "uid": "XRP-LONG-1796807920920",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1796807920920,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 32% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.007567263793949001,
+   "rsi": 60.055709895474735,
+   "rvol": 0.4319802196607237,
+   "bbPct": 0.3157894736842105,
+   "funding": 0.0000421976879505,
+   "oiChg6h": 0.012508539765827793
+  },
+  "plan": {
+   "entry": 0.8008,
+   "stop": 0.7894491043090764,
+   "takeProfit": 0.8291772392273087,
+   "stopDist": 0.0113508956909235,
+   "tpDist": 0.02837723922730875,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 660.7408088506367,
+   "unit": "XRP",
+   "notional": 529.1212397275898,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-09T21:18:40.920Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.18500742647817744,
+   "mae": 0.09690865196475915
+  }
+ },
+ {
+  "uid": "SHIB-LONG-1796807922024",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1796807922024,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.5187657823299792e-8,
+   "rsi": 56.51904653672998,
+   "rvol": 0.39195051912898643,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.000003308,
+   "stop": 0.0000032702185132650503,
+   "takeProfit": 0.000003402453716837374,
+   "stopDist": 3.7781486734949685e-8,
+   "tpDist": 9.445371683737421e-8,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 198509922.40234265,
+   "unit": "SHIB",
+   "notional": 656.6708233069495,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-09T21:18:42.024Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2117439172291702,
+   "mae": 0
   }
  }
 ]
