@@ -56601,7 +56601,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.28311271692040796,
+   "mfe": 0.3319252543204757,
    "mae": 0.3319252543204826
   }
  },
@@ -56733,6 +56733,50 @@
    "r": null,
    "mfe": 0.33281823291315304,
    "mae": 0.27183829178336716
+  }
+ },
+ {
+  "uid": "ONDO-LONG-1796806122514",
+  "id": "ONDO",
+  "name": "Ondo",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1796806122514,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 9.5x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0031424719892850232,
+   "rsi": 69.96198698277301,
+   "rvol": 9.489338709303155,
+   "bbPct": 0.6964285714285714,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.2343,
+   "stop": 0.22958629201607247,
+   "takeProfit": 0.24608426995981886,
+   "stopDist": 0.004713707983927535,
+   "tpDist": 0.011784269959818837,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1591.1040789062379,
+   "unit": "ONDO",
+   "notional": 372.7956856877315,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T20:48:42.514Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08485888420832922,
+   "mae": 0.10607360526041595
   }
  }
 ]
