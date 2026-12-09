@@ -55749,7 +55749,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6009452983447874,
+   "mfe": 1.7268863284812455,
    "mae": 0.19424802953250275
   }
  },
@@ -55883,7 +55883,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.013319797262508,
+   "mfe": 1.3399270046446374,
    "mae": 0.9546979908093151
   }
  },
@@ -55972,7 +55972,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.0326974121246914,
-   "mae": 0.7037297696040494
+   "mae": 0.8783045339929589
   }
  },
  {
@@ -56059,7 +56059,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.8481287393707728,
-   "mae": 0.26891886858096276
+   "mae": 0.34132010242970334
   }
  },
  {
@@ -56151,6 +56151,222 @@
    "exit": 2.919245498105413,
    "mfe": 0.10701696616587063,
    "mae": 1.0835467824295046
+  }
+ },
+ {
+  "uid": "ADA-SHORT-1796783897821",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 58,
+  "at": 1796783897821,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (47th percentile)",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.001197089307004904,
+   "rsi": 36.017262243211405,
+   "rvol": 0.7736101921695366,
+   "bbPct": 0.47368421052631576,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.127,
+   "stop": 0.12879563396050736,
+   "takeProfit": 0.12251091509873162,
+   "stopDist": 0.001795633960507356,
+   "tpDist": 0.00448908490126839,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4176.797813447946,
+   "unit": "ADA",
+   "notional": 530.4533223078892,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-09T14:38:17.821Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11138127502528175,
+   "mae": 0.11138127502528175
+  }
+ },
+ {
+  "uid": "NEAR-SHORT-1796783898023",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796783898023,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 11% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.04535373502483185,
+   "rsi": 41.77180007175697,
+   "rvol": 0.3242255267944762,
+   "bbPct": 0.10526315789473684,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.887,
+   "stop": 2.955030602537248,
+   "takeProfit": 2.7169234936568807,
+   "stopDist": 0.06803060253724777,
+   "tpDist": 0.17007650634311944,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 110.24450350698626,
+   "unit": "NEAR",
+   "notional": 318.27588162466935,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T14:38:18.023Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0734963356713226,
+   "mae": 0.16169193847691496
+  }
+ },
+ {
+  "uid": "XLM-SHORT-1796783897850",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 43,
+  "at": 1796783897850,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 35% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h low"
+  ],
+  "stats": {
+   "atr1h": 0.0013777683908973817,
+   "rsi": 45.76299409221383,
+   "rvol": 0.09561888051137195,
+   "bbPct": 0.3508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.12157,
+   "stop": 0.12363665258634607,
+   "takeProfit": 0.11640336853413481,
+   "stopDist": 0.0020666525863460724,
+   "tpDist": 0.005166631465865181,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3629.0569830415047,
+   "unit": "XLM",
+   "notional": 441.1844574283557,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T14:38:17.850Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.024193713220274034,
+   "mae": 0.17419473518599185
+  }
+ },
+ {
+  "uid": "LTC-SHORT-1796783898074",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 42,
+  "at": 1796783898074,
+  "factors": [
+   "Range moderately tight (44th percentile)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.34914872176162726,
+   "rsi": 33.006469691237115,
+   "rvol": 0.4872793551415983,
+   "bbPct": 0.43859649122807015,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 34.56,
+   "stop": 35.08372308264244,
+   "takeProfit": 33.2506922933939,
+   "stopDist": 0.5237230826424408,
+   "tpDist": 1.309307706606102,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 14.320545052470873,
+   "unit": "LTC",
+   "notional": 494.9180370133934,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T14:38:18.074Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0381881201399283,
+   "mae": 0.1718465406296434
+  }
+ },
+ {
+  "uid": "UNI-SHORT-1796783898118",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 42,
+  "at": 1796783898118,
+  "factors": [
+   "Range moderately tight (54th percentile)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.04268007571840178,
+   "rsi": 31.501455978546375,
+   "rvol": 0.33135274217084965,
+   "bbPct": 0.543859649122807,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 3.805,
+   "stop": 3.869020113577603,
+   "takeProfit": 3.6449497160559936,
+   "stopDist": 0.06402011357760268,
+   "tpDist": 0.1600502839440067,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 117.15068251025193,
+   "unit": "UNI",
+   "notional": 445.7583469515086,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T14:38:18.118Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.031240182002737343,
+   "mae": 0.249921456021871
   }
  }
 ]
