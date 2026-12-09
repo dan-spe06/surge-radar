@@ -56418,7 +56418,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.018278688285385286,
-   "mae": 0.3655737657077463
+   "mae": 0.4021311422785169
   }
  },
  {
@@ -56507,6 +56507,49 @@
    "r": null,
    "mfe": 0.04547780145953908,
    "mae": 0.44340856423043346
+  }
+ },
+ {
+  "uid": "NEAR-SHORT-1796788099317",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796788099317,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 30% of 5 days)",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.04822400204369041,
+   "rsi": 33.77510165220825,
+   "rvol": 1.2315285338590636,
+   "bbPct": 0.30357142857142855,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.823,
+   "stop": 2.8953360030655357,
+   "takeProfit": 2.6421599923361607,
+   "stopDist": 0.07233600306553561,
+   "tpDist": 0.18084000766383904,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 103.68280914284252,
+   "unit": "NEAR",
+   "notional": 292.69657021024443,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T15:48:19.317Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.04147312365713857,
+   "mae": 0.04147312365713857
   }
  }
 ]
