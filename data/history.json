@@ -56376,7 +56376,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.40612236603554386,
-   "mae": 0.8591050050751764
+   "mae": 0.9215853690806441
   }
  },
  {
@@ -56558,6 +56558,134 @@
    "r": null,
    "mfe": 0.04147312365713857,
    "mae": 0.9815305932189116
+  }
+ },
+ {
+  "uid": "SOL-LONG-1796801298580",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 51,
+  "at": 1796801298580,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 23% of 5 days)",
+   "Volatility below average",
+   "Volume 2.0x normal"
+  ],
+  "stats": {
+   "atr1h": 0.6828846667021494,
+   "rsi": 55.677800591135814,
+   "rvol": 2.04537599562368,
+   "bbPct": 0.22807017543859648,
+   "funding": 0.0000358589281126,
+   "oiChg6h": 0.007877507718788609
+  },
+  "plan": {
+   "entry": 60.28,
+   "stop": 59.255672999946775,
+   "takeProfit": 62.84081750013306,
+   "stopDist": 1.024327000053224,
+   "tpDist": 2.5608175001330604,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7.321880610010573,
+   "unit": "SOL",
+   "notional": 441.36296317143734,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T19:28:18.580Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.28311271692040796,
+   "mae": 0.15620011968022915
+  }
+ },
+ {
+  "uid": "SUI-LONG-1796801299123",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1796801299123,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Volume 5.9x normal"
+  ],
+  "stats": {
+   "atr1h": 0.006012457874005584,
+   "rsi": 49.741375278821394,
+   "rvol": 5.939592243816966,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5887,
+   "stop": 0.5796813131889916,
+   "takeProfit": 0.611246717027521,
+   "stopDist": 0.009018686811008376,
+   "tpDist": 0.02254671702752094,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 831.6066581717153,
+   "unit": "SUI",
+   "notional": 489.56683966568875,
+   "note": "Spot OK",
+   "timeStop": "2026-12-09T19:28:19.123Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2661141306149442,
+   "mae": 0.1330570653074721
+  }
+ },
+ {
+  "uid": "BNB-LONG-1796801298602",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 43,
+  "at": 1796801298602,
+  "factors": [
+   "Range tight (bottom 28% of 5 days)",
+   "Volatility below average",
+   "Volume 3.4x normal"
+  ],
+  "stats": {
+   "atr1h": 4.064461768450998,
+   "rsi": 56.0864800518115,
+   "rvol": 3.414821259344056,
+   "bbPct": 0.2807017543859649,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 450.27,
+   "stop": 443.8235538231549,
+   "takeProfit": 466.38611544211267,
+   "stopDist": 6.446446176845063,
+   "tpDist": 16.11611544211266,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.1634317256753324,
+   "unit": "BNB",
+   "notional": 523.8584031198319,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-09T19:28:18.602Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.23734007203777238,
+   "mae": 0.22182764902876442
   }
  }
 ]
