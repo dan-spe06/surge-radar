@@ -56249,7 +56249,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 1.5287237819635442,
-   "mae": 0.24988754128250076
+   "mae": 0.6173692196391203
   }
  },
  {
@@ -56609,7 +56609,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 2.0306015558429302,
+   "mfe": 2.3234767802433507,
    "mae": 0.3319252543204826
   }
  },
@@ -56652,7 +56652,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.3638349194016106,
+   "mfe": 1.4636277183822177,
    "mae": 0.5654925275567657
   }
  },
@@ -56829,7 +56829,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2598124755418885,
+   "mfe": 1.295051985347252,
    "mae": 0.5902617892398958
   }
  },
@@ -56872,7 +56872,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.45573943095051,
+   "mfe": 1.535143399911453,
    "mae": 0.3970198448046815
   }
  },
@@ -56916,7 +56916,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.0736475962933452,
+   "mfe": 1.0867408596627803,
    "mae": 0.3927979010829327
   }
  },
@@ -56963,6 +56963,50 @@
    "r": null,
    "mfe": 0.5500607325542719,
    "mae": 0.16334394433682875
+  }
+ },
+ {
+  "uid": "AVAX-LONG-1796823542213",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 52,
+  "at": 1796823542213,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 25% of 5 days)",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.05676011967955684,
+   "rsi": 63.07007192756441,
+   "rvol": 0.9938339585839814,
+   "bbPct": 0.24561403508771928,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 5.801,
+   "stop": 5.715859820480665,
+   "takeProfit": 6.013850448798339,
+   "stopDist": 0.08514017951933525,
+   "tpDist": 0.21285044879833814,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 88.0900186297676,
+   "unit": "AVAX",
+   "notional": 511.0101980712819,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-10T01:39:02.213Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14094402980762308,
+   "mae": 0.19967070889414398
   }
  }
 ]
