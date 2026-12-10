@@ -58022,5 +58022,175 @@
    "mfe": 0.15788949506609096,
    "mae": 0.977127441163731
   }
+ },
+ {
+  "uid": "XLM-SHORT-1796910634332",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796910634332,
+  "factors": [
+   "Volatility below average",
+   "Volume 2.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0013809746133464776,
+   "rsi": 33.06031219308751,
+   "rvol": 2.0042960106105414,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11858,
+   "stop": 0.12065146192001971,
+   "takeProfit": 0.11340134519995071,
+   "stopDist": 0.0020714619200197164,
+   "tpDist": 0.005178654800049291,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3620.6313654699547,
+   "unit": "XLM",
+   "notional": 429.33446731742725,
+   "note": "Spot OK",
+   "timeStop": "2026-12-11T01:50:34.332Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.04827508487293412,
+   "mae": 0.2751679837757171
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1796910634307",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 46,
+  "at": 1796910634307,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (54th percentile)",
+   "Volatility below average",
+   "Volume 3.6x normal"
+  ],
+  "stats": {
+   "atr1h": 0.0005756075893688453,
+   "rsi": 46.673881703913686,
+   "rvol": 3.560481695341289,
+   "bbPct": 0.5357142857142857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04846,
+   "stop": 0.04932341138405327,
+   "takeProfit": 0.046301471539866836,
+   "stopDist": 0.0008634113840532679,
+   "tpDist": 0.0021585284601331697,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 8686.47337586794,
+   "unit": "DOGE",
+   "notional": 420.9464997945604,
+   "note": "Spot OK",
+   "timeStop": "2026-12-11T01:50:34.307Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.023163929002321598,
+   "mae": 0.1158196450115678
+  }
+ },
+ {
+  "uid": "LINK-SHORT-1796910634457",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1796910634457,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 21% of 5 days)",
+   "Volume 5.9x normal"
+  ],
+  "stats": {
+   "atr1h": 0.09221570172372662,
+   "rsi": 49.71292315987415,
+   "rvol": 5.9005962654164295,
+   "bbPct": 0.21428571428571427,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 7.409,
+   "stop": 7.54732355258559,
+   "takeProfit": 7.063191118536025,
+   "stopDist": 0.13832355258558993,
+   "tpDist": 0.3458088814639748,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 54.2207011012044,
+   "unit": "LINK",
+   "notional": 401.7211744588234,
+   "note": "Spot OK",
+   "timeStop": "2026-12-11T01:50:34.457Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.15904738989686798
+  }
+ },
+ {
+  "uid": "UNI-SHORT-1796910634846",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1796910634846,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 21% of 5 days)",
+   "Volume 3.3x normal"
+  ],
+  "stats": {
+   "atr1h": 0.05506539899732178,
+   "rsi": 51.25357542678951,
+   "rvol": 3.256724328920442,
+   "bbPct": 0.21428571428571427,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 3.905,
+   "stop": 3.9875980984959827,
+   "takeProfit": 3.698504753760043,
+   "stopDist": 0.08259809849598268,
+   "tpDist": 0.2064952462399567,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 90.80112177600283,
+   "unit": "UNI",
+   "notional": 354.57838053529105,
+   "note": "Spot OK",
+   "timeStop": "2026-12-11T01:50:34.846Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.02421363247359809,
+   "mae": 0.12106816236800658
+  }
  }
 ]
