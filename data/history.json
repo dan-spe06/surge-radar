@@ -57564,7 +57564,93 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.5875790693576198,
-   "mae": 0.21218133060135563
+   "mae": 0.5386141469111496
+  }
+ },
+ {
+  "uid": "BNB-SHORT-1796892611263",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796892611263,
+  "factors": [
+   "Volatility below average",
+   "Volume 2.6x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 4.919809153326493,
+   "rsi": 38.90868043314132,
+   "rvol": 2.608608189358487,
+   "bbPct": 0.8035714285714286,
+   "funding": 0.0000394771624675,
+   "oiChg6h": -0.016645163868803294
+  },
+  "plan": {
+   "entry": 443.66,
+   "stop": 451.0397137299898,
+   "takeProfit": 425.21071567502565,
+   "stopDist": 7.379713729989739,
+   "tpDist": 18.449284324974347,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.016299584836393,
+   "unit": "BNB",
+   "notional": 450.8914738085141,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T20:50:11.263Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.03252158671476581,
+   "mae": 0.2967594787722264
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1796892611265",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796892611265,
+  "factors": [
+   "Volatility below average",
+   "Volume 2.4x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 629.4467528414672,
+   "rsi": 35.14342985824115,
+   "rvol": 2.428798309389767,
+   "bbPct": 0.7857142857142857,
+   "funding": 0.0000089974893526,
+   "oiChg6h": -0.02253234755968211
+  },
+  "plan": {
+   "entry": 47754.1,
+   "stop": 48698.2701292622,
+   "takeProfit": 45393.674676844494,
+   "stopDist": 944.1701292622008,
+   "tpDist": 2360.425323155502,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.00794348366629719,
+   "unit": "BTC",
+   "notional": 379.33391334872266,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T20:50:11.265Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.06439517425477793,
+   "mae": 0.3280129188603033
   }
  }
 ]
