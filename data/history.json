@@ -57523,7 +57523,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.3522605910955189,
-   "mae": 0.9802033839179815
+   "mae": 0.9955190617916981
   }
  },
  {
@@ -57566,7 +57566,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.5875790693576198,
-   "mae": 0.7344738366970189
+   "mae": 0.7507954775125169
   }
  },
  {
@@ -57736,6 +57736,139 @@
    "r": null,
    "mfe": 0.02187210032841419,
    "mae": 0.24788380372201668
+  }
+ },
+ {
+  "uid": "SKY-SHORT-1796895013376",
+  "id": "SKY",
+  "name": "Sky",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1796895013376,
+  "factors": [
+   "Volatility below average",
+   "Volume 2.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Core CPI m/m",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0005153211879502993,
+   "rsi": 35.38091839592974,
+   "rvol": 2.8384293128243607,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04286,
+   "stop": 0.04363298178192545,
+   "takeProfit": 0.04092754554518638,
+   "stopDist": 0.0007729817819254489,
+   "tpDist": 0.0019324544548136222,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9702.686629066435,
+   "unit": "SKY",
+   "notional": 415.8571489217874,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T21:30:13.376Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "ADA-SHORT-1796895012395",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 43,
+  "at": 1796895012395,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (60th percentile)",
+   "Volatility below average",
+   "Volume 1.8x normal",
+   "High-impact news ≤4h: Core CPI m/m",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.001473185146835479,
+   "rsi": 47.30792241611486,
+   "rvol": 1.7754666754427566,
+   "bbPct": 0.5964912280701754,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1292,
+   "stop": 0.13154731851468354,
+   "takeProfit": 0.12333170371329119,
+   "stopDist": 0.0023473185146835277,
+   "tpDist": 0.005868296286708819,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3195.13519494016,
+   "unit": "ADA",
+   "notional": 412.8114671862687,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T21:30:12.395Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "LTC-SHORT-1796895012727",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 42,
+  "at": 1796895012727,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 26% of 5 days)",
+   "High-impact news ≤4h: Core CPI m/m",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.4170582320602493,
+   "rsi": 48.07740771415634,
+   "rvol": 0.2626975338658372,
+   "bbPct": 0.2631578947368421,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 35.58,
+   "stop": 36.205587348090376,
+   "takeProfit": 34.01603162977406,
+   "stopDist": 0.625587348090374,
+   "tpDist": 1.5639683702259348,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11.98873350443227,
+   "unit": "LTC",
+   "notional": 426.55913808770015,
+   "note": "Spot OK",
+   "timeStop": "2026-12-10T21:30:12.727Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
   }
  }
 ]
