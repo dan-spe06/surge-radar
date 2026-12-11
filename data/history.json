@@ -58246,8 +58246,10 @@
    "timeStop": "2026-12-11T02:10:34.320Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.55,
+   "closedAt": 1796955034320,
+   "exit": 2.63,
    "mfe": 1.9208152136638939,
    "mae": 0.20434204400679284
   }
@@ -58467,7 +58469,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.21333078300744532,
-   "mae": 0.8431645233151026
+   "mae": 0.8668679436492599
   }
  },
  {
@@ -58512,6 +58514,92 @@
    "r": null,
    "mfe": 0.3669486165460385,
    "mae": 0.7644762844708961
+  }
+ },
+ {
+  "uid": "ETH-SHORT-1796955080646",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1796955080646,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 16.78110850808509,
+   "rsi": 42.736896237136484,
+   "rvol": 0.6144009492827208,
+   "bbPct": 0.03508771929824561,
+   "funding": 0.0000408264692491,
+   "oiChg6h": -0.02029430156878878
+  },
+  "plan": {
+   "entry": 1451.08,
+   "stop": 1476.2516627621276,
+   "takeProfit": 1388.1508430946808,
+   "stopDist": 25.171662762127635,
+   "tpDist": 62.92915690531909,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.29795409508203907,
+   "unit": "ETH",
+   "notional": 432.35522829164523,
+   "note": "Spot OK",
+   "timeStop": "2026-12-11T14:11:20.646Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.15930612283719653,
+   "mae": 0.3047077212372349
+  }
+ },
+ {
+  "uid": "BNB-SHORT-1796955080680",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1796955080680,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 4.194569550008948,
+   "rsi": 41.25320396876939,
+   "rvol": 0.6164990203482663,
+   "bbPct": 0.017543859649122806,
+   "funding": -0.0000397241004005,
+   "oiChg6h": -0.009808774093862284
+  },
+  "plan": {
+   "entry": 441.34,
+   "stop": 447.6318543250134,
+   "takeProfit": 425.6103641874664,
+   "stopDist": 6.291854325013422,
+   "tpDist": 15.729635812533555,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.1920174264339791,
+   "unit": "BNB",
+   "notional": 526.0849709823723,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-11T14:11:20.680Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13191659519202448,
+   "mae": 0.3830349330274559
   }
  }
 ]
