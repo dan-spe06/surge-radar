@@ -58966,7 +58966,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.08992100839605949,
+   "mfe": 0.24728277308916113,
    "mae": 0.24728277308916113
   }
  },
@@ -59010,7 +59010,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.13355041876580304,
+   "mfe": 0.21368067002528032,
    "mae": 0.34723108879109466
   }
  },
@@ -59053,8 +59053,139 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.22503828521916655,
-   "mae": 0.011460283043571513
+   "mfe": 0.29275813956752417,
+   "mae": 0.06355247869615314
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1796999552683",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1796999552683,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00047934069400715006,
+   "rsi": 36.945696609136576,
+   "rvol": 0.772330101952326,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04661,
+   "stop": 0.04732901104101073,
+   "takeProfit": 0.044812472397473185,
+   "stopDist": 0.0007190110410107251,
+   "tpDist": 0.0017975276025268127,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10430.994202060003,
+   "unit": "DOGE",
+   "notional": 486.18863975801673,
+   "note": "Spot OK",
+   "timeStop": "2026-12-12T02:32:32.683Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.05563196907765108,
+   "mae": 0.27815984538826505
+  }
+ },
+ {
+  "uid": "SHIB-SHORT-1796999553151",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1796999553151,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.4581588761001835e-8,
+   "rsi": 35.44366816436458,
+   "rvol": 0.519133566025509,
+   "bbPct": 0.17543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.000003194,
+   "stop": 0.0000032308723831415025,
+   "takeProfit": 0.000003101819042146243,
+   "stopDist": 3.687238314150275e-8,
+   "tpDist": 9.218095785375688e-8,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 203404265.22521576,
+   "unit": "SHIB",
+   "notional": 649.6732231293391,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-12T02:32:33.151Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.05424113739338346,
+   "mae": 0.24408511827026577
+  }
+ },
+ {
+  "uid": "ETH-SHORT-1796999552441",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1796999552441,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 21% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 15.386786768884681,
+   "rsi": 40.0372077545593,
+   "rvol": 0.44181108468762503,
+   "bbPct": 0.21052631578947367,
+   "funding": 0.0000211375791856,
+   "oiChg6h": 0.020082986070425635
+  },
+  "plan": {
+   "entry": 1436.26,
+   "stop": 1459.340180153327,
+   "takeProfit": 1378.5595496166825,
+   "stopDist": 23.08018015332702,
+   "tpDist": 57.70045038331755,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.3249541359805578,
+   "unit": "ETH",
+   "notional": 466.7186273434359,
+   "note": "Spot OK",
+   "timeStop": "2026-12-12T02:32:32.441Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.06152464974565543,
+   "mae": 0.372614075924369
   }
  }
 ]
