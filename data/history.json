@@ -58874,8 +58874,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.10515433477918065,
+   "mfe": 0.37680303295873474,
    "mae": 0.14020577970558068
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1796997753092",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796997753092,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00046157904729200906,
+   "rsi": 37.69756597698027,
+   "rvol": 1.1341270040663056,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04668,
+   "stop": 0.0473961579047292,
+   "takeProfit": 0.044889605238176984,
+   "stopDist": 0.0007161579047292048,
+   "tpDist": 0.001790394761823012,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10472.550746802015,
+   "unit": "DOGE",
+   "notional": 488.85866886071807,
+   "note": "Spot OK",
+   "timeStop": "2026-12-12T02:02:33.092Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11170720796588361,
+   "mae": 0.097743806970153
   }
  }
 ]
