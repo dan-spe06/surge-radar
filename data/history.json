@@ -58565,8 +58565,10 @@
    "timeStop": "2026-12-11T14:11:20.646Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.45,
+   "closedAt": 1796998280646,
+   "exit": 1439.83,
    "mfe": 0.8668477806253432,
    "mae": 0.6578826419411492
   }
@@ -58608,8 +58610,10 @@
    "timeStop": "2026-12-11T14:11:20.680Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.16,
+   "closedAt": 1796998280680,
+   "exit": 440.36,
    "mfe": 0.8232867025237269,
    "mae": 0.6452787668429277
   }
@@ -58786,7 +58790,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5892677548928499,
+   "mfe": 0.8579308650263651,
    "mae": 0.33224671286511887
   }
  },
@@ -58874,7 +58878,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.37680303295873474,
+   "mfe": 0.48195736773791537,
    "mae": 0.14020577970558068
   }
  },
@@ -58918,8 +58922,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.11170720796588361,
+   "mfe": 0.1675608119488351,
    "mae": 0.097743806970153
+  }
+ },
+ {
+  "uid": "PUMP-SHORT-1796998353811",
+  "id": "PUMP",
+  "name": "Pump.fun",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796998353811,
+  "factors": [
+   "Range moderately tight (40th percentile)",
+   "Volatility below average",
+   "Volume 4.4x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.000029655657940593002,
+   "rsi": 31.436933389366658,
+   "rvol": 4.434180753039691,
+   "bbPct": 0.40350877192982454,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.00231,
+   "stop": 0.0023544834869108893,
+   "takeProfit": 0.002198791282722776,
+   "stopDist": 0.000044483486910889504,
+   "tpDist": 0.00011120871727722376,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 168601.89074260744,
+   "unit": "PUMP",
+   "notional": 389.4703676154232,
+   "note": "Spot OK",
+   "timeStop": "2026-12-12T02:12:33.811Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08992100839605949,
+   "mae": 0.15736176469310165
+  }
+ },
+ {
+  "uid": "SHIB-SHORT-1796998353330",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796998353330,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 14% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.4390439671181502e-8,
+   "rsi": 36.62334966998711,
+   "rvol": 0.5278829956468989,
+   "bbPct": 0.14035087719298245,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0000032,
+   "stop": 0.000003237439043967118,
+   "takeProfit": 0.000003106402390082204,
+   "stopDist": 3.7439043967118237e-8,
+   "tpDist": 9.359760991779559e-8,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 200325628.14870647,
+   "unit": "SHIB",
+   "notional": 641.0420100758606,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-12T02:12:33.330Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13355041876580304,
+   "mae": 0.34723108879109466
   }
  }
 ]
