@@ -59199,5 +59199,51 @@
    "mfe": 1.0610835720218486,
    "mae": 0.6984347562675507
   }
+ },
+ {
+  "uid": "AAVE-SHORT-1797020576103",
+  "id": "AAVE",
+  "name": "Aave",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 64,
+  "at": 1797020576103,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 2.1x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 1.2019747984855687,
+   "rsi": 36.98527383990366,
+   "rvol": 2.1462034132455536,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 87.41,
+   "stop": 89.21296219772834,
+   "takeProfit": 82.90259450567912,
+   "stopDist": 1.802962197728353,
+   "tpDist": 4.507405494320882,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4.159820993168712,
+   "unit": "AAVE",
+   "notional": 363.60995301287704,
+   "note": "Spot OK",
+   "timeStop": "2026-12-12T08:22:56.103Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.15529998374496587,
+   "mae": 0
+  }
  }
 ]
