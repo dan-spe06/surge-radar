@@ -58426,7 +58426,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2104498542430746,
+   "mfe": 1.4179555435418867,
    "mae": 0.1383371261992081
   }
  },
@@ -58557,7 +58557,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.15930612283719653,
+   "mfe": 0.47990472914546806,
    "mae": 0.3682712615213996
   }
  },
@@ -58600,8 +58600,93 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.19549085793516643,
+   "mfe": 0.5022366756708447,
    "mae": 0.3830349330274559
+  }
+ },
+ {
+  "uid": "MORPHO-SHORT-1796958104134",
+  "id": "MORPHO",
+  "name": "Morpho",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1796958104134,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 33% of 5 days)",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.020353399383350658,
+   "rsi": 41.308976541154884,
+   "rvol": 0.610458457213621,
+   "bbPct": 0.3333333333333333,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.2521,
+   "stop": 1.282630099075026,
+   "takeProfit": 1.1757747523124351,
+   "stopDist": 0.030530099075025987,
+   "tpDist": 0.07632524768756496,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 245.65920934515069,
+   "unit": "MORPHO",
+   "notional": 307.58989602106317,
+   "note": "Spot OK",
+   "timeStop": "2026-12-11T15:01:44.134Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.032754561246016486,
+   "mae": 0.16049735010549532
+  }
+ },
+ {
+  "uid": "TRX-SHORT-1796958102159",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1796958102159,
+  "factors": [
+   "Volume 3.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0007348614206412916,
+   "rsi": 26.993992483736065,
+   "rvol": 3.093727041639786,
+   "bbPct": 0.8947368421052632,
+   "funding": -0.0001212661575455,
+   "oiChg6h": -0.013483413107216954
+  },
+  "plan": {
+   "entry": 0.2676,
+   "stop": 0.2687022921309619,
+   "takeProfit": 0.26484426967259517,
+   "stopDist": 0.0011022921309619374,
+   "tpDist": 0.0027557303274048433,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 6804.003938098491,
+   "unit": "TRX",
+   "notional": 1820.751453835156,
+   "note": "Needs ~3.6x leverage",
+   "timeStop": "2026-12-11T15:01:42.159Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.19051211026674683,
+   "mae": 0.26308815227315296
   }
  }
 ]
