@@ -59384,7 +59384,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1424647304768641,
+   "mfe": 0.2840864743828612,
    "mae": 0.3156984707904387
   }
  },
@@ -59427,7 +59427,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1738358570879096,
+   "mfe": 0.4056169998717991,
    "mae": 0.4201033212958067
   }
  },
@@ -59512,7 +59512,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7223644365198304,
+   "mfe": 2.494414694857538,
    "mae": 0.4740516614661362
   }
  },
@@ -59601,7 +59601,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.07011150091042569,
-   "mae": 0.7536986347870429
+   "mae": 0.9114495118355007
   }
  },
  {
@@ -59644,7 +59644,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7599655456351401,
+   "mfe": 0.8707938543735987,
    "mae": 0.09499569320438839
   }
  },
@@ -59691,6 +59691,52 @@
    "r": null,
    "mfe": 2.1103731191443638,
    "mae": 0.18369644559353768
+  }
+ },
+ {
+  "uid": "UNI-LONG-1797051198747",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 67,
+  "at": 1797051198747,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Volume 1.7x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.04145243707971449,
+   "rsi": 59.932061385391656,
+   "rvol": 1.6994637049034094,
+   "bbPct": 0.07142857142857142,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 3.826,
+   "stop": 3.7638213443804283,
+   "takeProfit": 3.9814466390489294,
+   "stopDist": 0.06217865561957173,
+   "tpDist": 0.1554466390489293,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 120.62016981980638,
+   "unit": "UNI",
+   "notional": 461.4927697305792,
+   "note": "Spot OK",
+   "timeStop": "2026-12-12T16:53:18.747Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2573230289489205,
+   "mae": 0.09649613585584876
   }
  }
 ]
