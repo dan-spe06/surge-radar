@@ -59250,7 +59250,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.15529998374496587,
+   "mfe": 0.30505353949903724,
    "mae": 0.9207070464880063
   }
  },
@@ -59293,7 +59293,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.008612468639955469,
-   "mae": 0.5289868896226959
+   "mae": 0.5983399265655155
   }
  },
  {
@@ -59336,7 +59336,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.14730467072235115,
-   "mae": 0.5008358804560143
+   "mae": 0.5597577487449651
   }
  },
  {
@@ -59552,7 +59552,52 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.10246070696748012,
-   "mae": 0.18052600751412776
+   "mae": 0.1951632513666259
+  }
+ },
+ {
+  "uid": "AAVE-SHORT-1797043997157",
+  "id": "AAVE",
+  "name": "Aave",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 74,
+  "at": 1797043997157,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 11% of 5 days)",
+   "Volatility below average",
+   "Volume 2.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.115594223737515,
+   "rsi": 35.705854116512526,
+   "rvol": 2.8119818638747214,
+   "bbPct": 0.10714285714285714,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 86.98,
+   "stop": 88.69155942237374,
+   "takeProfit": 82.70110144406564,
+   "stopDist": 1.7115594223737458,
+   "tpDist": 4.278898555934364,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4.3819688069014395,
+   "unit": "AAVE",
+   "notional": 381.1436468242872,
+   "note": "Spot OK",
+   "timeStop": "2026-12-12T14:53:17.157Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07011150091042569,
+   "mae": 0.3972985051590595
   }
  }
 ]
