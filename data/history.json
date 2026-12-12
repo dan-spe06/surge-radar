@@ -58883,7 +58883,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.9814404579390357,
-   "mae": 0.6922660372962864
+   "mae": 0.7448432046858816
   }
  },
  {
@@ -59198,10 +59198,12 @@
    "timeStop": "2026-12-12T02:32:32.441Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797038100000,
+   "exit": 1459.340180153327,
    "mfe": 1.0610835720218486,
-   "mae": 0.9830945793865166
+   "mae": 1.042452868225627
   }
  },
  {
@@ -59289,7 +59291,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.008612468639955469,
-   "mae": 0.5026961958796639
+   "mae": 0.51992113315958
   }
  },
  {
@@ -59332,7 +59334,180 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.14730467072235115,
-   "mae": 0.1473046707223614
+   "mae": 0.338800742661423
+  }
+ },
+ {
+  "uid": "BTC-LONG-1797039196601",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 67,
+  "at": 1797039196601,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 19% of 5 days)",
+   "Volatility below average",
+   "Volume 1.8x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 474.5034070799652,
+   "rsi": 58.6328698524347,
+   "rvol": 1.7889158445389448,
+   "bbPct": 0.19298245614035087,
+   "funding": -0.0000644214062064,
+   "oiChg6h": 0.021564651929051746
+  },
+  "plan": {
+   "entry": 47547.6,
+   "stop": 46835.84488938005,
+   "takeProfit": 49326.98777654987,
+   "stopDist": 711.7551106199478,
+   "tpDist": 1779.3877765498696,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.010537332135862578,
+   "unit": "BTC",
+   "notional": 501.0248534631395,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-12T13:33:16.601Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1424647304768641,
+   "mae": 0.11633214677991673
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1797039196879",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1797039196879,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 25% of 5 days)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0004602042486524536,
+   "rsi": 56.469075207104794,
+   "rvol": 0.4730472888898236,
+   "bbPct": 0.24561403508771928,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04771,
+   "stop": 0.047019693627021325,
+   "takeProfit": 0.0494357659324467,
+   "stopDist": 0.0006903063729786804,
+   "tpDist": 0.001725765932446701,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10864.741067994793,
+   "unit": "DOGE",
+   "notional": 518.3567963540316,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-12T13:33:16.879Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11589057139193974,
+   "mae": 0.11589057139194979
+  }
+ },
+ {
+  "uid": "BNB-LONG-1797039196616",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 58,
+  "at": 1797039196616,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (54th percentile)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 3.654924573919086,
+   "rsi": 61.019634448522844,
+   "rvol": 0.39097644841428203,
+   "bbPct": 0.543859649122807,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 449.17,
+   "stop": 443.68761313912137,
+   "takeProfit": 462.8759671521966,
+   "stopDist": 5.482386860878629,
+   "tpDist": 13.705967152196571,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.368017287054059,
+   "unit": "BNB",
+   "notional": 614.4723248260717,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-12T13:33:16.616Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.10396931381610723,
+   "mae": 0.08755310637146309
+  }
+ },
+ {
+  "uid": "AVAX-LONG-1797039197154",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 52,
+  "at": 1797039197154,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.055979386088501504,
+   "rsi": 63.5587417315498,
+   "rvol": 0.958160357744003,
+   "bbPct": 0.6842105263157895,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 5.762,
+   "stop": 5.67340206139115,
+   "takeProfit": 5.983494846522123,
+   "stopDist": 0.08859793860884944,
+   "tpDist": 0.22149484652212362,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 84.65208240466755,
+   "unit": "AVAX",
+   "notional": 487.7652988156944,
+   "note": "Spot OK",
+   "timeStop": "2026-12-12T13:33:17.154Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0677216659237366,
+   "mae": 0.1467302761680893
   }
  }
 ]
