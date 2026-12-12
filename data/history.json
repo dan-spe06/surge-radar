@@ -60156,5 +60156,91 @@
    "mfe": 0.2267444208505218,
    "mae": 1.1478936305558127
   }
+ },
+ {
+  "uid": "JUP-LONG-1797105864005",
+  "id": "JUP",
+  "name": "Jupiter",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 64,
+  "at": 1797105864005,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 10.5x normal",
+   "Trend, momentum, VWAP aligned",
+   "Open interest +6.6% in 6h"
+  ],
+  "stats": {
+   "atr1h": 0.002300436153464987,
+   "rsi": 71.56885044777846,
+   "rvol": 10.485138892714332,
+   "bbPct": 0.7719298245614035,
+   "funding": 0.0000369786230527,
+   "oiChg6h": 0.0660387737435768
+  },
+  "plan": {
+   "entry": 0.2041,
+   "stop": 0.20064934576980253,
+   "takeProfit": 0.2127266355754937,
+   "stopDist": 0.003450654230197481,
+   "tpDist": 0.008626635575493702,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2173.5008782872965,
+   "unit": "JUP",
+   "notional": 443.6115292584372,
+   "note": "Spot OK",
+   "timeStop": "2026-12-13T08:04:24.005Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2318400936839769,
+   "mae": 0.05796002342099624
+  }
+ },
+ {
+  "uid": "UNI-LONG-1797105862549",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797105862549,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.02914761845103078,
+   "rsi": 55.71258517209856,
+   "rvol": 0.31629578585875767,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 3.815,
+   "stop": 3.7712785723234536,
+   "takeProfit": 3.9243035691913652,
+   "stopDist": 0.043721427676546167,
+   "tpDist": 0.10930356919136541,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 171.54060145257526,
+   "unit": "UNI",
+   "notional": 654.4273945415746,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-13T08:04:22.549Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.0686162405810327
+  }
  }
 ]
