@@ -59425,7 +59425,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.14486321423992468,
+   "mfe": 0.1738358570879096,
    "mae": 0.4201033212958067
   }
  },
@@ -59510,7 +59510,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1918780534505837,
+   "mfe": 0.22573888641245202,
    "mae": 0.4740516614661362
   }
  },
@@ -59553,7 +59553,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6342805669415359,
+   "mfe": 0.892871875002318,
    "mae": 0.1951632513666259
   }
  },
@@ -59599,7 +59599,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.07011150091042569,
-   "mae": 0.41482638038666597
+   "mae": 0.5258362568281678
   }
  },
  {
@@ -59642,8 +59642,53 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.18999138640878777,
+   "mfe": 0.205824001942858,
    "mae": 0.09499569320438839
+  }
+ },
+ {
+  "uid": "ENA-LONG-1797047598039",
+  "id": "ENA",
+  "name": "Ethena",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1797047598039,
+  "factors": [
+   "Range moderately tight (48th percentile)",
+   "Volatility below average",
+   "Volume 5.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0015605455279247456,
+   "rsi": 71.52063935490864,
+   "rvol": 5.083127483663511,
+   "bbPct": 0.48214285714285715,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.10101,
+   "stop": 0.09866918170811288,
+   "takeProfit": 0.1068620457297178,
+   "stopDist": 0.0023408182918871184,
+   "tpDist": 0.005852045729717796,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3204.0077719803094,
+   "unit": "ENA",
+   "notional": 323.63682504773107,
+   "note": "Spot OK",
+   "timeStop": "2026-12-12T15:53:18.039Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2990407253848256,
+   "mae": 0.11107226942864917
   }
  }
 ]
