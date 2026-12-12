@@ -59291,5 +59291,48 @@
    "mfe": 0.008612468639955469,
    "mae": 0.5026961958796639
   }
+ },
+ {
+  "uid": "HBAR-SHORT-1797036797882",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1797036797882,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Volume 2.4x normal"
+  ],
+  "stats": {
+   "atr1h": 0.00045257673324100735,
+   "rsi": 45.75521224505626,
+   "rvol": 2.420825972037335,
+   "bbPct": 0.03571428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04656,
+   "stop": 0.047238865099861506,
+   "takeProfit": 0.04486283725034622,
+   "stopDist": 0.0006788650998615111,
+   "tpDist": 0.0016971627496537777,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11047.850304176787,
+   "unit": "HBAR",
+   "notional": 514.3879101624711,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-12T12:53:17.882Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.058921868288940464,
+   "mae": 0.1473046707223614
+  }
  }
 ]
