@@ -60196,7 +60196,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4347001756574597,
+   "mfe": 0.7245002927624329,
    "mae": 0.49266019907845593
   }
  },
@@ -60241,6 +60241,51 @@
    "r": null,
    "mfe": 0.0686162405810327,
    "mae": 0.29733704251779486
+  }
+ },
+ {
+  "uid": "JUP-LONG-1797108863703",
+  "id": "JUP",
+  "name": "Jupiter",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 80,
+  "at": 1797108863703,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 3.5x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Open interest +6.9% in 6h",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.002528888932680184,
+   "rsi": 74.71598186409258,
+   "rvol": 3.5420400185935073,
+   "bbPct": 0.8035714285714286,
+   "funding": 0.0000291464721396,
+   "oiChg6h": 0.06887752640853138
+  },
+  "plan": {
+   "entry": 0.2055,
+   "stop": 0.20170666660097972,
+   "takeProfit": 0.21498333349755067,
+   "stopDist": 0.003793333399020276,
+   "tpDist": 0.00948333349755069,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1977.1528655870493,
+   "unit": "JUP",
+   "notional": 406.3049138781386,
+   "note": "Spot OK",
+   "timeStop": "2026-12-13T08:54:23.703Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2899824202861052,
+   "mae": 0.105448152831305
   }
  }
 ]
