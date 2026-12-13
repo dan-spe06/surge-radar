@@ -61432,7 +61432,50 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.1383327895146187,
-   "mae": 0.28819331148879956
+   "mae": 0.3919429036247316
+  }
+ },
+ {
+  "uid": "ETH-LONG-1797196559963",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1797196559963,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 21% of 5 days)",
+   "Volatility below average",
+   "Volume 3.8x normal"
+  ],
+  "stats": {
+   "atr1h": 8.928307498992611,
+   "rsi": 53.76610665248473,
+   "rvol": 3.8002204842393255,
+   "bbPct": 0.21052631578947367,
+   "funding": -2.949100188e-7,
+   "oiChg6h": -0.011421463835143426
+  },
+  "plan": {
+   "entry": 1478.9,
+   "stop": 1465.5075387515112,
+   "takeProfit": 1512.3811531212223,
+   "stopDist": 13.392461248488917,
+   "tpDist": 33.48115312122229,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.560016554152526,
+   "unit": "ETH",
+   "notional": 828.2084819361709,
+   "note": "Needs ~1.7x leverage",
+   "timeStop": "2026-12-14T09:15:59.963Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07690894010361153,
+   "mae": 0.0328543045102856
   }
  }
 ]
