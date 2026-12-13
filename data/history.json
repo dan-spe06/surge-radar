@@ -61344,7 +61344,93 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.45614385741965213,
-   "mae": 0.8808295177758861
+   "mae": 0.9752041089661629
+  }
+ },
+ {
+  "uid": "SHIB-LONG-1797193560112",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797193560112,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 35% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.5564039173490395e-8,
+   "rsi": 58.742399640992744,
+   "rvol": 0.5200119039453903,
+   "bbPct": 0.3508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.000003269,
+   "stop": 0.0000032456539412397643,
+   "takeProfit": 0.000003327365146900589,
+   "stopDist": 2.3346058760235593e-8,
+   "tpDist": 5.836514690058898e-8,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 321253367.7322208,
+   "unit": "SHIB",
+   "notional": 1050.1772591166298,
+   "note": "Needs ~2.1x leverage",
+   "timeStop": "2026-12-14T08:26:00.112Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.08566756472859866
+  }
+ },
+ {
+  "uid": "TRX-LONG-1797193559014",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 42,
+  "at": 1797193559014,
+  "factors": [
+   "Range moderately tight (49th percentile)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0005783155264974381,
+   "rsi": 74.54897342847245,
+   "rvol": 0.3427569471808414,
+   "bbPct": 0.49122807017543857,
+   "funding": 0.0000298111001332,
+   "oiChg6h": -0.004922700435536951
+  },
+  "plan": {
+   "entry": 0.27677,
+   "stop": 0.27590252671025384,
+   "takeProfit": 0.27893868322436544,
+   "stopDist": 0.0008674732897461572,
+   "tpDist": 0.002168683224365393,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 8645.79934466302,
+   "unit": "TRX",
+   "notional": 2392.8978846223845,
+   "note": "Needs ~4.8x leverage",
+   "timeStop": "2026-12-14T08:25:59.014Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11527732459549424,
+   "mae": 0.09222185967643379
   }
  }
 ]
