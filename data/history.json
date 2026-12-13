@@ -61434,7 +61434,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.1383327895146187,
-   "mae": 0.6570807501944067
+   "mae": 0.7031916800325917
   }
  },
  {
@@ -61477,7 +61477,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.07989569505908896,
-   "mae": 0.804183771763026
+   "mae": 0.9550148970147886
   }
  },
  {
@@ -61517,10 +61517,141 @@
    "timeStop": "2026-12-14T09:25:59.661Z"
   },
   "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797200100000,
+   "exit": 0.7842858679228613,
+   "mfe": 0.24944918201836988,
+   "mae": 1.1537024668349218
+  }
+ },
+ {
+  "uid": "ETH-SHORT-1797200759591",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 57,
+  "at": 1797200759591,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 25% of 5 days)",
+   "Volatility below average",
+   "Volume 5.0x normal"
+  ],
+  "stats": {
+   "atr1h": 9.422992852893655,
+   "rsi": 44.44160327959658,
+   "rvol": 5.018759801263433,
+   "bbPct": 0.24561403508771928,
+   "funding": -0.0000100355759857,
+   "oiChg6h": -0.006235166648614307
+  },
+  "plan": {
+   "entry": 1467.77,
+   "stop": 1481.9044892793404,
+   "takeProfit": 1432.4337768016487,
+   "stopDist": 14.134489279340482,
+   "tpDist": 35.336223198351206,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.5306169789213602,
+   "unit": "ETH",
+   "notional": 778.8236831514048,
+   "note": "Needs ~1.6x leverage",
+   "timeStop": "2026-12-14T10:25:59.591Z"
+  },
+  "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.24944918201836988,
-   "mae": 0.7951192676835301
+   "mfe": 0.11744322466793351,
+   "mae": 0.17050492256006952
+  }
+ },
+ {
+  "uid": "SOL-SHORT-1797200759588",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1797200759588,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 19% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.4236080453795097,
+   "rsi": 42.45948604124984,
+   "rvol": 1.1764872174191678,
+   "bbPct": 0.19298245614035087,
+   "funding": -0.0000217245490084,
+   "oiChg6h": -0.015946079884682114
+  },
+  "plan": {
+   "entry": 57.31,
+   "stop": 57.94541206806927,
+   "takeProfit": 55.721469829826844,
+   "stopDist": 0.6354120680692645,
+   "tpDist": 1.5885301701731613,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11.803364111086486,
+   "unit": "SOL",
+   "notional": 676.4507972063666,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-14T10:25:59.588Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07868909407391661,
+   "mae": 0.22032946340694862
+  }
+ },
+ {
+  "uid": "AVAX-SHORT-1797200760335",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1797200760335,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Volume 1.6x normal"
+  ],
+  "stats": {
+   "atr1h": 0.040845590868752515,
+   "rsi": 40.32549168530759,
+   "rvol": 1.5835735073792203,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 5.738,
+   "stop": 5.79926838630313,
+   "takeProfit": 5.584829034242179,
+   "stopDist": 0.06126838630312877,
+   "tpDist": 0.15317096575782194,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 122.41223333177619,
+   "unit": "AVAX",
+   "notional": 702.4013948577318,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-14T10:26:00.335Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08160815555453022,
+   "mae": 0.11425141777631911
   }
  }
 ]
