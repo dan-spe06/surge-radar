@@ -60112,7 +60112,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8692047680863416,
+   "mfe": 0.9161888096045211,
    "mae": 0.5638084982181707
   }
  },
@@ -60380,7 +60380,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.189455864309095,
+   "mfe": 0.21174478952195155,
    "mae": 0.8246902328748879
   }
  },
@@ -60555,7 +60555,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.4478108476263067,
+   "mfe": 2.4340008452848094,
    "mae": 0.16786212726102134
   }
  },
@@ -60599,7 +60599,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.069264880018672,
+   "mfe": 2.0743738672362304,
    "mae": 0.1496970832026171
   }
  },
@@ -60644,7 +60644,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6234244402647304,
+   "mfe": 1.5908071923996585,
    "mae": 0.27946612839453305
   }
  },
@@ -60687,8 +60687,53 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.13517536477383293,
+   "mfe": 0.15770459223612798,
    "mae": 0.18023381969842306
+  }
+ },
+ {
+  "uid": "LTC-LONG-1797128702848",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1797128702848,
+  "factors": [
+   "Range moderately tight (53th percentile)",
+   "Volatility below average",
+   "Volume 2.5x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.5181742412650854,
+   "rsi": 65.72700843087603,
+   "rvol": 2.4730819214880673,
+   "bbPct": 0.5263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 40.31,
+   "stop": 39.53273863810237,
+   "takeProfit": 42.253153404744076,
+   "stopDist": 0.7772613618976281,
+   "tpDist": 1.9431534047440702,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.6492638997123,
+   "unit": "LTC",
+   "notional": 388.96182779740286,
+   "note": "Spot OK",
+   "timeStop": "2026-12-13T14:25:02.848Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.23158233359309482,
+   "mae": 0.0514627407984645
   }
  }
 ]
