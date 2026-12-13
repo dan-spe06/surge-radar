@@ -60339,7 +60339,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6733928252151996,
+   "mfe": 1.0353414687683764,
    "mae": 0.9890457120348256
   }
  },
@@ -60382,7 +60382,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.5267913770791266,
+   "mfe": 1.7385361666010781,
    "mae": 0.8246902328748879
   }
  },
@@ -60516,7 +60516,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3246694135664022,
+   "mfe": 1.2737030839912669,
    "mae": 0.6992879676814775
   }
  },
@@ -60697,7 +60697,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6758768238691177,
+   "mfe": 2.2529227462303822,
    "mae": 0.18023381969842306
   }
  },
@@ -60742,7 +60742,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.23158233359309482,
+   "mfe": 0.38597055598848834,
    "mae": 0.7719411119769858
   }
  },
@@ -60786,7 +60786,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.10819936657539982,
+   "mfe": 1.719167713364629,
    "mae": 0.46886392182671544
   }
  },
@@ -60831,7 +60831,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.06663304811113402,
+   "mfe": 1.6436151867411772,
    "mae": 0.7107525131853781
   }
  },
@@ -60875,8 +60875,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.44813232878544457,
+   "mfe": 2.2314131343275507,
    "mae": 0.052968736798289465
+  }
+ },
+ {
+  "uid": "HYPE-LONG-1797138303407",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 59,
+  "at": 1797138303407,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 37% of 5 days)",
+   "Volume 3.2x normal",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.5445588146448298,
+   "rsi": 67.28144165965026,
+   "rvol": 3.1760148550911937,
+   "bbPct": 0.3684210526315789,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 61.066,
+   "stop": 60.24916177803276,
+   "takeProfit": 63.108095554918116,
+   "stopDist": 0.8168382219672448,
+   "tpDist": 2.042095554918112,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.181744681262908,
+   "unit": "HYPE",
+   "notional": 560.6924207060007,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-13T17:05:03.407Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.3440093673913155,
+   "mae": 0.05876316596008484
+  }
+ },
+ {
+  "uid": "ETH-LONG-1797138303039",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 80,
+  "at": 1797138303039,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 21% of 5 days)",
+   "Volatility below average",
+   "Volume 4.5x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 9.176340837740582,
+   "rsi": 68.82862221666721,
+   "rvol": 4.496280588080153,
+   "bbPct": 0.21052631578947367,
+   "funding": -0.0000136802507514,
+   "oiChg6h": 0.015014570906998759
+  },
+  "plan": {
+   "entry": 1487.49,
+   "stop": 1473.7254887433892,
+   "takeProfit": 1521.9012781415272,
+   "stopDist": 13.764511256610874,
+   "tpDist": 34.411278141527184,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.5448794991829347,
+   "unit": "ETH",
+   "notional": 810.5028062396235,
+   "note": "Needs ~1.6x leverage",
+   "timeStop": "2026-12-13T17:05:03.039Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.7606517808593788,
+   "mae": 0.9153975586273236
   }
  }
 ]
