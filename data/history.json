@@ -60920,7 +60920,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.0528400567848126,
+   "mfe": 1.0663066156506598,
    "mae": 0.07712665532261134
   }
  },
@@ -60967,6 +60967,51 @@
    "r": null,
    "mfe": 0.7606517808593788,
    "mae": 0.9153975586273236
+  }
+ },
+ {
+  "uid": "ARB-LONG-1797144306154",
+  "id": "ARB",
+  "name": "Arbitrum",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 61,
+  "at": 1797144306154,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 32% of 5 days)",
+   "Volume 1.9x normal",
+   "Trend, momentum, VWAP aligned",
+   "Open interest +7.8% in 6h",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.00130721571063707,
+   "rsi": 62.87291629732869,
+   "rvol": 1.9453310732035727,
+   "bbPct": 0.32142857142857145,
+   "funding": 0.0000080531459522,
+   "oiChg6h": 0.07755891077010293
+  },
+  "plan": {
+   "entry": 0.10123,
+   "stop": 0.0992691764340444,
+   "takeProfit": 0.10613205891488901,
+   "stopDist": 0.001960823565955605,
+   "tpDist": 0.004902058914889013,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3824.923430244926,
+   "unit": "ARB",
+   "notional": 387.19699884369385,
+   "note": "Spot OK",
+   "timeStop": "2026-12-13T18:45:06.154Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
   }
  }
 ]
