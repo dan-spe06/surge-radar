@@ -61433,9 +61433,11 @@
    "timeStop": "2026-12-14T08:25:59.014Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 1.2219396407123797,
+   "result": "TIME",
+   "r": 1.31,
+   "closedAt": 1797236759014,
+   "exit": 0.27791,
+   "mfe": 1.394855627605621,
    "mae": 0.9452740616832064
   }
  },
@@ -62062,10 +62064,12 @@
    "timeStop": "2026-12-14T14:36:19.671Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797236100000,
+   "exit": 0.5608402921496578,
    "mfe": 0.6849543503629104,
-   "mae": 0.9817679021868306
+   "mae": 1.1301746780988036
   }
  },
  {
@@ -62109,7 +62113,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.9929576975755333,
-   "mae": 0.5478387296968424
+   "mae": 0.6505584915149941
   }
  },
  {
@@ -62242,6 +62246,134 @@
    "r": null,
    "mfe": 0.4937335463890454,
    "mae": 0.23234519830073513
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1797236803262",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 59,
+  "at": 1797236803262,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 1.9x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 357.48777277607314,
+   "rsi": 38.53677573447419,
+   "rvol": 1.8604785419177226,
+   "bbPct": 0.6491228070175439,
+   "funding": 0.0000031814235918,
+   "oiChg6h": 0.0000010620248023467905
+  },
+  "plan": {
+   "entry": 47105.2,
+   "stop": 47641.4316591641,
+   "takeProfit": 45764.62085208972,
+   "stopDist": 536.2316591641097,
+   "tpDist": 1340.5791479102743,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.013986492352374667,
+   "unit": "BTC",
+   "notional": 658.8365195570791,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-14T20:26:43.262Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.10144869119588007,
+   "mae": 0.4408542389468522
+  }
+ },
+ {
+  "uid": "ZEC-SHORT-1797236803547",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 54,
+  "at": 1797236803547,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (44th percentile)",
+   "Volume 4.6x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 8.926044927096783,
+   "rsi": 39.18572265346871,
+   "rvol": 4.5586860609807225,
+   "bbPct": 0.43859649122807015,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 710.65,
+   "stop": 724.0390673906452,
+   "takeProfit": 677.177331523387,
+   "stopDist": 13.389067390645174,
+   "tpDist": 33.47266847661294,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.5601585070249319,
+   "unit": "ZEC",
+   "notional": 398.0766430172678,
+   "note": "Spot OK",
+   "timeStop": "2026-12-14T20:26:43.547Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.032115754402759024,
+   "mae": 0.5377521667439379
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1797236803328",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 45,
+  "at": 1797236803328,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 23% of 5 days)",
+   "Volume 2.1x normal"
+  ],
+  "stats": {
+   "atr1h": 0.005340689894180495,
+   "rsi": 42.88338473557256,
+   "rvol": 2.1298850959282247,
+   "bbPct": 0.22807017543859648,
+   "funding": -0.0000099858196872,
+   "oiChg6h": 0.004810590948456249
+  },
+  "plan": {
+   "entry": 0.7804,
+   "stop": 0.7887340689894181,
+   "takeProfit": 0.7595648275264548,
+   "stopDist": 0.008334068989418079,
+   "tpDist": 0.020835172473545195,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 899.9205561560492,
+   "unit": "XRP",
+   "notional": 702.2980020241807,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-14T20:26:43.328Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.071993644492476,
+   "mae": 0.35996822246242
   }
  }
 ]
