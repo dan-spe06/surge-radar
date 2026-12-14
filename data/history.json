@@ -62749,7 +62749,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.9849066129329538,
+   "mfe": 2.1375917370047213,
    "mae": 0.19432652154588712
   }
  },
@@ -62792,7 +62792,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6482461161812763,
+   "mfe": 1.8379722878280338,
    "mae": 0.1660104001909145
   }
  },
@@ -62878,7 +62878,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8087132425519431,
+   "mfe": 0.9888721332194581,
    "mae": 0.3443036577201351
   }
  },
@@ -62922,7 +62922,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6973531847148233,
+   "mfe": 1.9677648440443922,
    "mae": 0.46802017960886527
   }
  },
@@ -62966,7 +62966,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.484506968126325,
+   "mfe": 1.698489954522913,
    "mae": 0.48146171939231713
   }
  },
@@ -63009,7 +63009,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.5056965607506203,
+   "mfe": 1.6215193731160478,
    "mae": 0.28955703091358054
   }
  },
@@ -63096,8 +63096,97 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2829311849054628,
+   "mfe": 1.5573153111569278,
    "mae": 0.2521367646635072
+  }
+ },
+ {
+  "uid": "ALGO-SHORT-1797289074464",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1797289074464,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 4.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0017455759207344926,
+   "rsi": 37.2969815731924,
+   "rvol": 4.056402508268035,
+   "bbPct": 0.6428571428571429,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.09041,
+   "stop": 0.09319455759207346,
+   "takeProfit": 0.08344860601981638,
+   "stopDist": 0.0027845575920734506,
+   "tpDist": 0.006961393980183627,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2693.426065723896,
+   "unit": "ALGO",
+   "notional": 243.51265060209747,
+   "note": "Spot OK",
+   "timeStop": "2026-12-15T10:57:54.464Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.3519410059212589,
+   "mae": 0.07182469508596764
+  }
+ },
+ {
+  "uid": "SKY-SHORT-1797289074147",
+  "id": "SKY",
+  "name": "Sky",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 61,
+  "at": 1797289074147,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 32% of 5 days)",
+   "Volume 1.6x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0005036133569940954,
+   "rsi": 33.71350048154892,
+   "rvol": 1.553034220274474,
+   "bbPct": 0.32142857142857145,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.042,
+   "stop": 0.04275542003549115,
+   "takeProfit": 0.04011144991127214,
+   "stopDist": 0.0007554200354911431,
+   "tpDist": 0.0018885500887278579,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9928.251366968057,
+   "unit": "SKY",
+   "notional": 416.98655741265844,
+   "note": "Spot OK",
+   "timeStop": "2026-12-15T10:57:54.147Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.27799103827510807,
+   "mae": 0.13237668489290202
   }
  }
 ]
