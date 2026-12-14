@@ -61656,7 +61656,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.08160815555453022,
+   "mfe": 0.09792978666542466,
    "mae": 0.9303329733214908
   }
  },
@@ -61744,7 +61744,49 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.05240141203462172,
-   "mae": 0.6550176504328412
+   "mae": 0.9301250636146343
+  }
+ },
+ {
+  "uid": "SUI-SHORT-1797210979685",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 49,
+  "at": 1797210979685,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (49th percentile)",
+   "Volume 2.1x normal"
+  ],
+  "stats": {
+   "atr1h": 0.004332313356230516,
+   "rsi": 39.97788839671894,
+   "rvol": 2.1036451814184405,
+   "bbPct": 0.49122807017543857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5773,
+   "stop": 0.5837984700343458,
+   "takeProfit": 0.5610538249141356,
+   "stopDist": 0.006498470034345775,
+   "tpDist": 0.016246175085864435,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1154.1178093244916,
+   "unit": "SUI",
+   "notional": 666.2722113230291,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-14T13:16:19.685Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.16927061203425722,
+   "mae": 0.015388237457658195
   }
  }
 ]
