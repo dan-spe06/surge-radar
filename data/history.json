@@ -62293,8 +62293,10 @@
    "timeStop": "2026-12-14T20:26:43.262Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.95,
+   "closedAt": 1797280003262,
+   "exit": 46596.8,
    "mfe": 1.2000410438337465,
    "mae": 0.4408542389468522
   }
@@ -62380,8 +62382,10 @@
    "timeStop": "2026-12-14T20:26:43.328Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 2.09,
+   "closedAt": 1797280003328,
+   "exit": 0.763,
    "mfe": 2.279798742261993,
    "mae": 0.35996822246242
   }
@@ -62558,7 +62562,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 2.3400813520290127,
+   "mfe": 2.3845132764346384,
    "mae": 0.8886384881122882
   }
  },
@@ -62602,7 +62606,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.928156988730894,
+   "mfe": 2.024564838167437,
    "mae": 0.5784470966192664
   }
  },
@@ -62688,8 +62692,51 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.40680287174454743,
+   "mfe": 0.42133154573542253,
    "mae": 0.305102153808409
+  }
+ },
+ {
+  "uid": "UNI-SHORT-1797280052660",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1797280052660,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 4.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.048029127774664414,
+   "rsi": 32.648985364468004,
+   "rvol": 4.0780158656567735,
+   "bbPct": 0.7017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 3.877,
+   "stop": 3.949043691661996,
+   "takeProfit": 3.696890770845008,
+   "stopDist": 0.07204369166199662,
+   "tpDist": 0.18010922915499156,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 104.10349368529494,
+   "unit": "UNI",
+   "notional": 403.60924501788844,
+   "note": "Spot OK",
+   "timeStop": "2026-12-15T08:27:32.660Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.041641397474113384,
+   "mae": 0.19432652154588712
   }
  }
 ]
