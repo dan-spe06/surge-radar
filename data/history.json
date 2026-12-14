@@ -61478,7 +61478,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2538741712158016,
+   "mfe": 0.3375033099692543,
    "mae": 0.9550148970147886
   }
  },
@@ -61609,10 +61609,12 @@
    "timeStop": "2026-12-14T10:25:59.588Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797207300000,
+   "exit": 57.94541206806927,
    "mfe": 0.07868909407391661,
-   "mae": 0.9914825853312577
+   "mae": 1.0072204041460477
   }
  },
  {
@@ -61655,7 +61657,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.08160815555453022,
-   "mae": 0.7997599244342628
+   "mae": 0.8650464488778841
   }
  },
  {
@@ -61699,7 +61701,50 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.07514354296118758,
-   "mae": 0.15028708592236475
+   "mae": 0.5260048007282923
+  }
+ },
+ {
+  "uid": "LINK-LONG-1797207978793",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797207978793,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.050889213918596334,
+   "rsi": 57.909669283733066,
+   "rvol": 1.1152751312285496,
+   "bbPct": 0.03508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 7.277,
+   "stop": 7.200666179122106,
+   "takeProfit": 7.467834552194736,
+   "stopDist": 0.0763338208778945,
+   "tpDist": 0.19083455219473627,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 98.25264756492653,
+   "unit": "LINK",
+   "notional": 714.9845163299703,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-14T12:26:18.793Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.013100353008649611,
+   "mae": 0.6550176504328412
   }
  }
 ]
