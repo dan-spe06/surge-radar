@@ -62612,9 +62612,11 @@
    "timeStop": "2026-12-15T00:27:11.954Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.217380537040523,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1797282000000,
+   "exit": 0.19082055045949708,
+   "mfe": 2.6994197842232466,
    "mae": 0.5784470966192664
   }
  },
@@ -62655,9 +62657,11 @@
    "timeStop": "2026-12-15T03:17:10.205Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 1.6396628728589904,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1797282000000,
+   "exit": 181.2581715859412,
+   "mfe": 2.5359416136500683,
    "mae": 0.21088911548025807
   }
  },
@@ -62700,7 +62704,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9007777874343518,
+   "mfe": 1.4238100511059129,
    "mae": 0.305102153808409
   }
  },
@@ -62743,7 +62747,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.49969676968940996,
+   "mfe": 0.9438716760800021,
    "mae": 0.19432652154588712
   }
  },
@@ -62786,7 +62790,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.23715771455845683,
+   "mfe": 0.7826204580429128,
    "mae": 0.1660104001909145
   }
  },
@@ -62829,7 +62833,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.106014551860972,
+   "mfe": 0.4417272994207192,
    "mae": 0.1766909197682892
   }
  },
@@ -62872,8 +62876,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.14412711253400978,
-   "mae": 0.07606708717073139
+   "mfe": 0.3362965959126876,
+   "mae": 0.08007061807445234
+  }
+ },
+ {
+  "uid": "BNB-SHORT-1797282471528",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1797282471528,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 3.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 3.2049900097333044,
+   "rsi": 32.386787809986984,
+   "rvol": 3.0962252795270437,
+   "bbPct": 1,
+   "funding": 0.0000555061263583,
+   "oiChg6h": -0.01457115882818075
+  },
+  "plan": {
+   "entry": 438.91,
+   "stop": 443.71748501459996,
+   "takeProfit": 426.89128746350013,
+   "stopDist": 4.807485014599957,
+   "tpDist": 12.01871253649989,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.5600672653628842,
+   "unit": "BNB",
+   "notional": 684.7291234404236,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-15T09:07:51.528Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.5158622424133309,
+   "mae": 0.19344834090498725
+  }
+ },
+ {
+  "uid": "AVAX-SHORT-1797282472284",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1797282472284,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 6.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.04984819983256742,
+   "rsi": 31.33712479877208,
+   "rvol": 6.828064585602978,
+   "bbPct": 0.7719298245614035,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 5.601,
+   "stop": 5.675772299748851,
+   "takeProfit": 5.414069250627872,
+   "stopDist": 0.07477229974885113,
+   "tpDist": 0.18693074937212784,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 100.30452487340055,
+   "unit": "AVAX",
+   "notional": 561.8056438159165,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-15T09:07:52.284Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.5483314026412612,
+   "mae": 0.267478732995741
   }
  }
 ]
