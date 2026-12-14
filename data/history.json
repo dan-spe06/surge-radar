@@ -62110,10 +62110,12 @@
    "timeStop": "2026-12-14T14:36:19.215Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797237000000,
+   "exit": 0.00000325579432480275,
    "mfe": 0.9929576975755333,
-   "mae": 0.6505584915149941
+   "mae": 1.0271976181815743
   }
  },
  {
@@ -62287,7 +62289,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.10144869119588007,
+   "mfe": 0.3049055332817678,
    "mae": 0.4408542389468522
   }
  },
@@ -62330,7 +62332,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.032115754402759024,
+   "mfe": 0.07916906899285295,
    "mae": 0.5377521667439379
   }
  },
@@ -62372,8 +62374,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.071993644492476,
+   "mfe": 0.19198305197994933,
    "mae": 0.35996822246242
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1797237404213",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 68,
+  "at": 1797237404213,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 25% of 5 days)",
+   "Volume 2.2x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.000368301323570343,
+   "rsi": 40.17123772716355,
+   "rvol": 2.2336783951399495,
+   "bbPct": 0.24561403508771928,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04754,
+   "stop": 0.048092451985355514,
+   "takeProfit": 0.04615887003661121,
+   "stopDist": 0.0005524519853555145,
+   "tpDist": 0.0013811299633887863,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 13575.840432854253,
+   "unit": "DOGE",
+   "notional": 645.3954541778911,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-14T20:36:44.213Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.21721344692567177
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1797237403980",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 58,
+  "at": 1797237403980,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 30% of 5 days)",
+   "Volume 2.6x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.005405948699084967,
+   "rsi": 41.21734340967215,
+   "rvol": 2.6330156295507505,
+   "bbPct": 0.2982456140350877,
+   "funding": -0.0000092471144989,
+   "oiChg6h": -0.0006556269631514884
+  },
+  "plan": {
+   "entry": 0.779,
+   "stop": 0.7871089230486275,
+   "takeProfit": 0.7587276923784314,
+   "stopDist": 0.00810892304862745,
+   "tpDist": 0.020272307621568626,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 924.9070382126122,
+   "unit": "XRP",
+   "notional": 720.5025827676249,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-14T20:36:43.980Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.02466418768566694,
+   "mae": 0.17264931379968226
   }
  }
 ]
