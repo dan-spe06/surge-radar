@@ -62520,8 +62520,10 @@
    "timeStop": "2026-12-14T20:46:43.874Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.79,
+   "closedAt": 1797281203874,
+   "exit": 0.7634,
    "mfe": 2.0302566536225597,
    "mae": 0.26586694273628453
   }
@@ -62612,7 +62614,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 2.12097268760398,
+   "mfe": 2.217380537040523,
    "mae": 0.5784470966192664
   }
  },
@@ -62698,7 +62700,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.610204307616818,
+   "mfe": 0.6537903295894496,
    "mae": 0.305102153808409
   }
  },
@@ -62741,7 +62743,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1665655898964659,
+   "mfe": 0.20820698737058543,
    "mae": 0.19432652154588712
   }
  },
@@ -62784,8 +62786,94 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.059289428639620785,
+   "mfe": 0.1660104001909145,
    "mae": 0.1660104001909145
+  }
+ },
+ {
+  "uid": "PUMP-SHORT-1797281253162",
+  "id": "PUMP",
+  "name": "Pump.fun",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1797281253162,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 5.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00003773066932590134,
+   "rsi": 28.61483198714828,
+   "rvol": 5.095907975866156,
+   "bbPct": 0.8214285714285714,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.002329,
+   "stop": 0.002385596003988852,
+   "takeProfit": 0.00218750999002787,
+   "stopDist": 0.000056596003988852005,
+   "tpDist": 0.00014149000997213,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 132518.18982621658,
+   "unit": "PUMP",
+   "notional": 308.6348641052584,
+   "note": "Spot OK",
+   "timeStop": "2026-12-15T08:47:33.162Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.106014551860972,
+   "mae": 0.053007275930486
+  }
+ },
+ {
+  "uid": "ENA-SHORT-1797281252425",
+  "id": "ENA",
+  "name": "Ethena",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1797281252425,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 38% of 5 days)",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0016651967543120417,
+   "rsi": 36.98374506448092,
+   "rvol": 1.0653677649306679,
+   "bbPct": 0.375,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.09978,
+   "stop": 0.10227779513146806,
+   "takeProfit": 0.09353551217132984,
+   "stopDist": 0.0024977951314680627,
+   "tpDist": 0.006244487828670157,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3002.648177791877,
+   "unit": "ENA",
+   "notional": 299.6042351800735,
+   "note": "Spot OK",
+   "timeStop": "2026-12-15T08:47:32.425Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14412711253400978,
+   "mae": 0.04403883994095268
   }
  }
 ]
