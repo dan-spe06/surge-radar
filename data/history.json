@@ -63557,7 +63557,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.114595529869761,
+   "mfe": 1.190937689449873,
    "mae": 0.30536863832048
   }
  },
@@ -63643,7 +63643,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.3016785979554892,
+   "mfe": 1.4200130159514408,
    "mae": 0.1577792239946094
   }
  },
@@ -63685,7 +63685,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.710031870510752,
+   "mfe": 0.9151521886583002,
    "mae": 0.047335458034053784
   }
  },
@@ -63728,7 +63728,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.14286376962494682,
+   "mfe": 0.3741670156843778,
    "mae": 0.3129396858451203
   }
  },
@@ -63770,7 +63770,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2795747172955455,
+   "mfe": 0.49258402571120496,
    "mae": 0.3328270443994673
   }
  },
@@ -63814,8 +63814,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.13907469614238177,
+   "mfe": 0.25828157855013917,
    "mae": 0.3178850197540344
+  }
+ },
+ {
+  "uid": "WLD-SHORT-1797377952217",
+  "id": "WLD",
+  "name": "Worldcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 70,
+  "at": 1797377952217,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (56th percentile)",
+   "Volume 3.2x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0029992048002285407,
+   "rsi": 34.50025273136299,
+   "rvol": 3.195986797296633,
+   "bbPct": 0.5614035087719298,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1872,
+   "stop": 0.19169880720034282,
+   "takeProfit": 0.17595298199914297,
+   "stopDist": 0.0044988072003428105,
+   "tpDist": 0.011247018000857027,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1667.108561449021,
+   "unit": "WLD",
+   "notional": 312.0827227032567,
+   "note": "Spot OK",
+   "timeStop": "2026-12-16T11:39:12.217Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.06668434245795966,
+   "mae": 0.35564982644245563
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1797377950724",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1797377950724,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (49th percentile)",
+   "Volume 4.8x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0005270349158990934,
+   "rsi": 32.67457849960584,
+   "rvol": 4.845104944631952,
+   "bbPct": 0.49122807017543857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04417,
+   "stop": 0.04496055237384864,
+   "takeProfit": 0.0421936190653784,
+   "stopDist": 0.0007905523738486401,
+   "tpDist": 0.0019763809346216004,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9487.037479234687,
+   "unit": "DOGE",
+   "notional": 419.04244545779613,
+   "note": "Spot OK",
+   "timeStop": "2026-12-16T11:39:10.724Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13914321636210744,
+   "mae": 0.2782864327242149
   }
  }
 ]
