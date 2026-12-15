@@ -63643,7 +63643,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8776469334699916,
+   "mfe": 1.1438993739608798,
    "mae": 0.1577792239946094
   }
  },
@@ -63685,8 +63685,93 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3313482062383546,
+   "mfe": 0.6311394404539994,
    "mae": 0.047335458034053784
+  }
+ },
+ {
+  "uid": "XLM-SHORT-1797376750706",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1797376750706,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0009799545424815283,
+   "rsi": 35.899219198266664,
+   "rvol": 0.670485713215766,
+   "bbPct": 0.17543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11738,
+   "stop": 0.11884993181372229,
+   "takeProfit": 0.11370517046569427,
+   "stopDist": 0.0014699318137222925,
+   "tpDist": 0.0036748295343057313,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 5102.277486605199,
+   "unit": "XLM",
+   "notional": 598.9053313777182,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-16T11:19:10.706Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.04081821989284465,
+   "mae": 0.3129396858451203
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1797376750528",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 41,
+  "at": 1797376750528,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (44th percentile)",
+   "Volume 2.9x normal"
+  ],
+  "stats": {
+   "atr1h": 0.0005007605886336247,
+   "rsi": 35.306363213885334,
+   "rvol": 2.9315931381595695,
+   "bbPct": 0.43859649122807015,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04443,
+   "stop": 0.04518114088295044,
+   "takeProfit": 0.0425521477926239,
+   "stopDist": 0.0007511408829504371,
+   "tpDist": 0.0018778522073760928,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9984.81133198401,
+   "unit": "DOGE",
+   "notional": 443.6251674800495,
+   "note": "Spot OK",
+   "timeStop": "2026-12-16T11:19:10.528Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.026626163551956277,
+   "mae": 0.3328270443994673
   }
  }
 ]
