@@ -63868,8 +63868,10 @@
    "timeStop": "2026-12-16T11:39:12.217Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": -0.16,
+   "closedAt": 1797421152217,
+   "exit": 0.1879,
    "mfe": 0.7779839953428771,
    "mae": 0.8224402236481795
   }
@@ -63959,8 +63961,10 @@
    "timeStop": "2026-12-16T11:39:43.244Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.53,
+   "closedAt": 1797421183244,
+   "exit": 0.5266,
    "mfe": 1.0303737526595933,
    "mae": 0.7556074186170235
   }
@@ -64221,8 +64225,8 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0,
-   "mae": 0
+   "mfe": 0.11058551890877456,
+   "mae": 0.02497092362456952
   }
  },
  {
@@ -64264,8 +64268,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0,
-   "mae": 0
+   "mfe": 0.16904654619881165,
+   "mae": 0.03756589915529959
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1797421218168",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 59,
+  "at": 1797421218168,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (42th percentile)",
+   "Volume 2.3x normal",
+   "High-impact news ≤4h: Core Retail Sales m/m",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0070986366002926205,
+   "rsi": 41.15241991282488,
+   "rvol": 2.2888805560096066,
+   "bbPct": 0.42105263157894735,
+   "funding": -0.0000514486623805,
+   "oiChg6h": -0.0035417557577187633
+  },
+  "plan": {
+   "entry": 0.738,
+   "stop": 0.7486479549004389,
+   "takeProfit": 0.7113801127489027,
+   "stopDist": 0.010647954900438931,
+   "tpDist": 0.02661988725109733,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 704.3606091617494,
+   "unit": "XRP",
+   "notional": 519.818129561371,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-16T23:40:18.168Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1314806470435225,
+   "mae": 0.07513179831058875
   }
  }
 ]
