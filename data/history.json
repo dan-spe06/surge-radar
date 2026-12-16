@@ -64054,7 +64054,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.5088871977944465,
+   "mfe": 1.5883023134678351,
    "mae": 0.4235472835914239
   }
  },
@@ -64098,7 +64098,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2234218593606272,
+   "mfe": 1.3015126163410893,
    "mae": 0.11062857238898573
   }
  },
@@ -64139,7 +64139,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.1023028953162846,
+   "mfe": 1.2962265528256336,
    "mae": 0.24495619895918316
   }
  },
@@ -64227,7 +64227,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7027531362912393,
+   "mfe": 0.927491448912294,
    "mae": 0.02497092362456952
   }
  },
@@ -64270,7 +64270,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.262961294087045,
+   "mfe": 0.4413993150746894,
    "mae": 0.03756589915529959
   }
  },
@@ -64314,7 +64314,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.22539539493175584,
+   "mfe": 0.4038334159194002,
    "mae": 0.07513179831058875
   }
  },
@@ -64358,7 +64358,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.0712371756431833,
+   "mfe": 0.23745725214395774,
    "mae": 0.14247435128637664
   }
  },
@@ -64401,8 +64401,54 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.04840364726429236,
-   "mae": 0.13714366724881766
+   "mfe": 0.1355302123400186,
+   "mae": 0.17748003996905976
+  }
+ },
+ {
+  "uid": "DOT-SHORT-1797423619448",
+  "id": "DOT",
+  "name": "Polkadot",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 61,
+  "at": 1797423619448,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Volume 1.9x normal",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Core Retail Sales m/m",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.008096391571362925,
+   "rsi": 43.80361049163738,
+   "rvol": 1.9123616874300364,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5368,
+   "stop": 0.5489445873570444,
+   "takeProfit": 0.506438531607389,
+   "stopDist": 0.012144587357044389,
+   "tpDist": 0.030361468392610974,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 617.5590639273285,
+   "unit": "DOT",
+   "notional": 331.50570551618995,
+   "note": "Spot OK",
+   "timeStop": "2026-12-17T00:20:19.448Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.12351181278547035,
+   "mae": 0.04117060426181736
   }
  }
 ]
