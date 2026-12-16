@@ -63822,8 +63822,10 @@
    "timeStop": "2026-12-16T11:29:10.865Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.55,
+   "closedAt": 1797420550865,
+   "exit": 0.5271,
    "mfe": 1.1026636622717751,
    "mae": 0.7053073875792432
   }
@@ -64176,6 +64178,94 @@
    "r": null,
    "mfe": 0.7640428908374477,
    "mae": 0.505127326879866
+  }
+ },
+ {
+  "uid": "BCH-SHORT-1797420619474",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 54,
+  "at": 1797420619474,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 25% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Core Retail Sales m/m",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 1.868840230673909,
+   "rsi": 44.5846129143862,
+   "rvol": 0.3063980164206835,
+   "bbPct": 0.24561403508771928,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 179.76,
+   "stop": 182.56326034601085,
+   "takeProfit": 172.75184913497284,
+   "stopDist": 2.8032603460108634,
+   "tpDist": 7.008150865027158,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.6754561026316233,
+   "unit": "BCH",
+   "notional": 480.9399890090606,
+   "note": "Spot OK",
+   "timeStop": "2026-12-16T23:30:19.474Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1797420619014",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 45,
+  "at": 1797420619014,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (42th percentile)",
+   "High-impact news ≤4h: Core Retail Sales m/m",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0070986366002926205,
+   "rsi": 41.66761841269209,
+   "rvol": 1.3177484993609814,
+   "bbPct": 0.42105263157894735,
+   "funding": -0.0000555744377192,
+   "oiChg6h": -0.0073593609367403464
+  },
+  "plan": {
+   "entry": 0.7384,
+   "stop": 0.7490479549004389,
+   "takeProfit": 0.7117801127489026,
+   "stopDist": 0.010647954900438931,
+   "tpDist": 0.02661988725109733,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 704.3606091617494,
+   "unit": "XRP",
+   "notional": 520.0998738050357,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-16T23:30:19.014Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
   }
  }
 ]
