@@ -63732,7 +63732,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6394854449878491,
+   "mfe": 0.7279249214223428,
    "mae": 0.5782581151485916
   }
  },
@@ -64040,8 +64040,93 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.21177364179571195,
+   "mfe": 0.39045765206084765,
    "mae": 0.4235472835914239
+  }
+ },
+ {
+  "uid": "XLM-SHORT-1797400795984",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 55,
+  "at": 1797400795984,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (55th percentile)",
+   "Volume 1.5x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.001024449026918926,
+   "rsi": 34.65845910078443,
+   "rvol": 1.5281653858521385,
+   "bbPct": 0.5535714285714286,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1165,
+   "stop": 0.11803667354037839,
+   "takeProfit": 0.11265831614905403,
+   "stopDist": 0.001536673540378389,
+   "tpDist": 0.003841683850945973,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4880.6723112790805,
+   "unit": "XLM",
+   "notional": 568.598324264013,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-16T17:59:55.984Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.12364369855240963,
+   "mae": 0.11062857238898573
+  }
+ },
+ {
+  "uid": "SUI-SHORT-1797400796217",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 43,
+  "at": 1797400796217,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.1x normal"
+  ],
+  "stats": {
+   "atr1h": 0.0065317799949478,
+   "rsi": 36.89929805842037,
+   "rvol": 2.1128282122053057,
+   "bbPct": 0.6428571428571429,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5317,
+   "stop": 0.5414976699924217,
+   "takeProfit": 0.5072058250189457,
+   "stopDist": 0.0097976699924217,
+   "tpDist": 0.024494174981054252,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 765.4881217474255,
+   "unit": "SUI",
+   "notional": 407.0100343331061,
+   "note": "Spot OK",
+   "timeStop": "2026-12-16T17:59:56.217Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.12247809947958592,
+   "mae": 0.20413016579931365
   }
  }
 ]
