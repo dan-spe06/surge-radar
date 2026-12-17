@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-17T14:52:12.711Z",
- "total": 1439,
+ "generated": "2026-12-17T15:02:13.543Z",
+ "total": 1442,
  "open": 6,
- "closed": 1433,
- "wins": 216,
+ "closed": 1436,
+ "wins": 219,
  "losses": 725,
  "timeouts": 492,
- "winRate": 0.151,
- "netR": 86.76,
- "avgR": 0.061,
+ "winRate": 0.153,
+ "netR": 94.26,
+ "avgR": 0.066,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1433,
-   "wins": 216,
-   "R": 86.76,
-   "winRate": 0.151
+   "n": 1436,
+   "wins": 219,
+   "R": 94.26,
+   "winRate": 0.153
   }
  },
  "bySymbol": {
@@ -86,10 +86,10 @@
    "winRate": 0.149
   },
   "SUI": {
-   "n": 45,
-   "wins": 6,
-   "R": -5.19,
-   "winRate": 0.133
+   "n": 46,
+   "wins": 7,
+   "R": -2.69,
+   "winRate": 0.152
   },
   "TAO": {
    "n": 25,
@@ -176,10 +176,10 @@
    "winRate": 0.176
   },
   "ONDO": {
-   "n": 16,
-   "wins": 1,
-   "R": 1.62,
-   "winRate": 0.063
+   "n": 17,
+   "wins": 2,
+   "R": 4.12,
+   "winRate": 0.118
   },
   "MORPHO": {
    "n": 22,
@@ -218,10 +218,10 @@
    "winRate": 0.071
   },
   "HBAR": {
-   "n": 48,
-   "wins": 3,
-   "R": -7.22,
-   "winRate": 0.063
+   "n": 49,
+   "wins": 4,
+   "R": -4.72,
+   "winRate": 0.082
   },
   "ARB": {
    "n": 12,
@@ -292,10 +292,10 @@
    "winRate": 0.173
   },
   "LONG": {
-   "n": 543,
-   "wins": 62,
-   "R": -115.43,
-   "winRate": 0.114
+   "n": 546,
+   "wins": 65,
+   "R": -107.93,
+   "winRate": 0.119
   }
  },
  "config": {

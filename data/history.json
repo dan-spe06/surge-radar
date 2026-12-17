@@ -65009,9 +65009,11 @@
    "timeStop": "2026-12-17T15:11:29.073Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 1.7391953134492382,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1797519600000,
+   "exit": 0.2130246782543655,
+   "mfe": 2.521833204501397,
    "mae": 0.34783906268984927
   }
  },
@@ -65144,9 +65146,11 @@
    "timeStop": "2026-12-17T20:31:50.348Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 1.7443406074378085,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1797519600000,
+   "exit": 0.57328473621377,
+   "mfe": 2.708318311548173,
    "mae": 0.2524703510765227
   }
  },
@@ -65186,9 +65190,11 @@
    "timeStop": "2026-12-17T21:21:50.616Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.0598876296461865,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1797518700000,
+   "exit": 0.04710707304564801,
+   "mfe": 2.9332799846161732,
    "mae": 0.13183280829735045
   }
  },
@@ -65231,7 +65237,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3781417705239394,
+   "mfe": 0.6512441603467889,
    "mae": 0.6932599126272387
   }
  },
@@ -65274,7 +65280,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5608864456173365,
+   "mfe": 2.389710853069779,
    "mae": 0.4922064726846038
   }
  },
@@ -65318,7 +65324,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.31442254794866026,
+   "mfe": 1.229106323799306,
    "mae": 0.886099907855323
   }
  },
@@ -65412,6 +65418,134 @@
    "exit": 40.71887036789727,
    "mfe": 0.320996894765226,
    "mae": 1.3196539007015036
+  }
+ },
+ {
+  "uid": "TRX-LONG-1797519729485",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1797519729485,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 30% of 5 days)",
+   "Volume 2.4x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0010296968808147081,
+   "rsi": 56.762426839682846,
+   "rvol": 2.3884445677668027,
+   "bbPct": 0.2982456140350877,
+   "funding": 0.0000446058124749,
+   "oiChg6h": -0.01107237033975441
+  },
+  "plan": {
+   "entry": 0.28095,
+   "stop": 0.2794054546787779,
+   "takeProfit": 0.2848113633030551,
+   "stopDist": 0.0015445453212220622,
+   "tpDist": 0.0038613633030551557,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4855.797947104532,
+   "unit": "TRX",
+   "notional": 1364.2364332390182,
+   "note": "Needs ~2.7x leverage",
+   "timeStop": "2026-12-18T03:02:09.485Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.03237198631406259,
+   "mae": 0.11006475346770499
+  }
+ },
+ {
+  "uid": "XRP-LONG-1797519729514",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1797519729514,
+  "factors": [
+   "Volume 4.0x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.007669515145590393,
+   "rsi": 75.77956837738202,
+   "rvol": 4.000744495092573,
+   "bbPct": 1,
+   "funding": 0.0001,
+   "oiChg6h": 0.029793277805776976
+  },
+  "plan": {
+   "entry": 0.7777,
+   "stop": 0.7661957272816143,
+   "takeProfit": 0.806460681795964,
+   "stopDist": 0.01150427271838559,
+   "tpDist": 0.028760681795963975,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 651.9316938665623,
+   "unit": "XRP",
+   "notional": 507.0072783200255,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-18T03:02:09.514Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11300149360354433,
+   "mae": 0.5650074680176831
+  }
+ },
+ {
+  "uid": "BNB-LONG-1797519729490",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797519729490,
+  "factors": [
+   "Range tight (bottom 25% of 5 days)",
+   "Volume 2.2x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 3.6720202898018237,
+   "rsi": 73.65741856884755,
+   "rvol": 2.187666172011432,
+   "bbPct": 0.24561403508771928,
+   "funding": 0.0001,
+   "oiChg6h": 0.031447418001218176
+  },
+  "plan": {
+   "entry": 444.56,
+   "stop": 439.05196956529727,
+   "takeProfit": 458.33007608675683,
+   "stopDist": 5.508030434702736,
+   "tpDist": 13.77007608675684,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.3616482495715856,
+   "unit": "BNB",
+   "notional": 605.3343458295441,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-18T03:02:09.490Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.023601902992573327,
+   "mae": 0.43391190886347614
   }
  }
 ]
