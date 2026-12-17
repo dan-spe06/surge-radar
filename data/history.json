@@ -64554,7 +64554,224 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.20676352119518662,
-   "mae": 0.14146977765988042
+   "mae": 0.38088017062273827
+  }
+ },
+ {
+  "uid": "ADA-LONG-1797468062709",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 43,
+  "at": 1797468062709,
+  "factors": [
+   "Range tight (bottom 26% of 5 days)",
+   "Volatility below average",
+   "Volume 3.1x normal",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0012545994567344145,
+   "rsi": 56.07411783599953,
+   "rvol": 3.0952428674951014,
+   "bbPct": 0.2631578947368421,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1207,
+   "stop": 0.11881810081489838,
+   "takeProfit": 0.12540474796275405,
+   "stopDist": 0.0018818991851016218,
+   "tpDist": 0.004704747962754054,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3985.335696712682,
+   "unit": "ADA",
+   "notional": 481.03001859322075,
+   "note": "Spot OK",
+   "timeStop": "2026-12-17T12:41:02.709Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.21255123715800842,
+   "mae": 0.05313780928950395
+  }
+ },
+ {
+  "uid": "PEPE-LONG-1797468063286",
+  "id": "PEPE",
+  "name": "Pepe",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1797468063286,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 4.7x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 6.09676560565883e-8,
+   "rsi": 63.36586693010958,
+   "rvol": 4.749143890242641,
+   "bbPct": 0.7017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0000036783,
+   "stop": 0.0000035868485159151175,
+   "takeProfit": 0.000003906928710212206,
+   "stopDist": 9.145148408488245e-8,
+   "tpDist": 2.2862871021220614e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 82010697.53049311,
+   "unit": "PEPE",
+   "notional": 301.65994872641284,
+   "note": "Spot OK",
+   "timeStop": "2026-12-17T12:41:03.286Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2744624677353834,
+   "mae": 0.2963319870768499
+  }
+ },
+ {
+  "uid": "PUMP-LONG-1797468063819",
+  "id": "PUMP",
+  "name": "Pump.fun",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 65,
+  "at": 1797468063819,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (51th percentile)",
+   "Volume 1.5x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00003942953910820129,
+   "rsi": 68.96686259586775,
+   "rvol": 1.5149335475278165,
+   "bbPct": 0.5087719298245614,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.002434,
+   "stop": 0.002374855691337698,
+   "takeProfit": 0.002581860771655755,
+   "stopDist": 0.00005914430866230194,
+   "tpDist": 0.00014786077165575485,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 126808.48199313613,
+   "unit": "PUMP",
+   "notional": 308.6518451712933,
+   "note": "Spot OK",
+   "timeStop": "2026-12-17T12:41:03.819Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1014467855945077,
+   "mae": 0.25361696398626926
+  }
+ },
+ {
+  "uid": "HYPE-LONG-1797468062683",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1797468062683,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (46th percentile)",
+   "Volume 2.9x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.0537724568396585,
+   "rsi": 61.45726298072169,
+   "rvol": 2.920194516513534,
+   "bbPct": 0.45614035087719296,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 64.599,
+   "stop": 63.01834131474052,
+   "takeProfit": 68.55064671314872,
+   "stopDist": 1.5806586852594877,
+   "tpDist": 3.9516467131487194,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4.744857362276643,
+   "unit": "HYPE",
+   "notional": 306.5130407457089,
+   "note": "Spot OK",
+   "timeStop": "2026-12-17T12:41:02.683Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.041122097139729474,
+   "mae": 0.44791453499891865
+  }
+ },
+ {
+  "uid": "MORPHO-LONG-1797468063561",
+  "id": "MORPHO",
+  "name": "Morpho",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1797468063561,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 33% of 5 days)",
+   "Volume 2.1x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.023275406486037785,
+   "rsi": 60.16634403977503,
+   "rvol": 2.0588718682149896,
+   "bbPct": 0.3333333333333333,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.3521,
+   "stop": 1.3171868902709434,
+   "takeProfit": 1.4393827743226417,
+   "stopDist": 0.034913109729056674,
+   "tpDist": 0.08728277432264168,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 214.81901950882576,
+   "unit": "MORPHO",
+   "notional": 290.4567962778833,
+   "note": "Spot OK",
+   "timeStop": "2026-12-17T12:41:03.561Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14321267967254744,
+   "mae": 0.14607693326600452
   }
  }
 ]
