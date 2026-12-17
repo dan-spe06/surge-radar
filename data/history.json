@@ -64556,7 +64556,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.20676352119518662,
-   "mae": 0.6529374353532552
+   "mae": 0.9576415718514435
   }
  },
  {
@@ -64598,7 +64598,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.21255123715800842,
+   "mfe": 0.42510247431601683,
    "mae": 0.3188268557370163
   }
  },
@@ -64641,7 +64641,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5106532766232028,
+   "mfe": 1.0759803516000719,
    "mae": 0.2963319870768499
   }
  },
@@ -64685,7 +64685,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2028935711890154,
+   "mfe": 0.5410495231707126,
    "mae": 0.2705247615853563
   }
  },
@@ -64729,7 +64729,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.46436337385480414,
+   "mfe": 0.6307497053586417,
    "mae": 0.44791453499891865
   }
  },
@@ -64774,6 +64774,95 @@
    "r": null,
    "mfe": 0.16612670842015936,
    "mae": 0.2549185698171436
+  }
+ },
+ {
+  "uid": "POL-LONG-1797471663867",
+  "id": "POL",
+  "name": "POL (ex-MATIC)",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 64,
+  "at": 1797471663867,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 21% of 5 days)",
+   "Volatility below average",
+   "Volume 2.0x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0005914419068811065,
+   "rsi": 57.73512807094809,
+   "rvol": 2.0198269501412507,
+   "bbPct": 0.21052631578947367,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.05814,
+   "stop": 0.05725283713967834,
+   "takeProfit": 0.06035790715080415,
+   "stopDist": 0.0008871628603216598,
+   "tpDist": 0.0022179071508041494,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 8453.915662430589,
+   "unit": "POL",
+   "notional": 491.5106566137144,
+   "note": "Spot OK",
+   "timeStop": "2026-12-17T13:41:03.867Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.4959630521959233
+  }
+ },
+ {
+  "uid": "TAO-LONG-1797471663064",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1797471663064,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 11% of 5 days)",
+   "Volatility below average",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.3673550928081157,
+   "rsi": 63.23721720508899,
+   "rvol": 1.1929409523064733,
+   "bbPct": 0.10526315789473684,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 153.72,
+   "stop": 149.96326449071918,
+   "takeProfit": 163.11183877320207,
+   "stopDist": 3.756735509280822,
+   "tpDist": 9.391838773202055,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.9964141690229817,
+   "unit": "TAO",
+   "notional": 306.8887860622128,
+   "note": "Spot OK",
+   "timeStop": "2026-12-17T13:41:03.064Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.05589959673264561,
+   "mae": 0.4844631716829084
   }
  }
 ]
