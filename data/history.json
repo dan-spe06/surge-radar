@@ -65503,7 +65503,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9909361746771815,
+   "mfe": 1.06916797794117,
    "mae": 0.9735513295073988
   }
  },
@@ -65591,8 +65591,92 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.04928137035752992,
+   "mfe": 0.09856274071506985,
    "mae": 0.21472597084354894
+  }
+ },
+ {
+  "uid": "HBAR-LONG-1797539550155",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1797539550155,
+  "factors": [
+   "Volume 3.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0005690578846947002,
+   "rsi": 73.45345172229699,
+   "rvol": 3.440774703459375,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.048,
+   "stop": 0.04714641317295795,
+   "takeProfit": 0.050133967067605124,
+   "stopDist": 0.0008535868270420502,
+   "tpDist": 0.0021339670676051256,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 8786.452370627467,
+   "unit": "HBAR",
+   "notional": 421.7497137901184,
+   "note": "Spot OK",
+   "timeStop": "2026-12-18T08:32:30.155Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0351458094825125,
+   "mae": 0.10543742844752937
+  }
+ },
+ {
+  "uid": "XRP-LONG-1797539549505",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797539549505,
+  "factors": [
+   "Volume 2.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.008172497997482491,
+   "rsi": 75.4128551673364,
+   "rvol": 2.06553373190626,
+   "bbPct": 0.8596491228070176,
+   "funding": 0.0001,
+   "oiChg6h": -0.013412393950163672
+  },
+  "plan": {
+   "entry": 0.7862,
+   "stop": 0.7736827502002517,
+   "takeProfit": 0.8174931244993707,
+   "stopDist": 0.012517249799748293,
+   "tpDist": 0.03129312449937073,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 599.1731506509374,
+   "unit": "XRP",
+   "notional": 471.06993104176695,
+   "note": "Spot OK",
+   "timeStop": "2026-12-18T08:32:29.505Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.13581258081421527
   }
  }
 ]
