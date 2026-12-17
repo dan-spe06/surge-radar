@@ -64778,9 +64778,11 @@
    "timeStop": "2026-12-17T12:41:03.561Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.474715104741667,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1797508800000,
+   "exit": 1.4393827743226417,
+   "mfe": 2.5320001766106874,
    "mae": 0.2549185698171436
   }
  },
@@ -64825,7 +64827,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6006080320868632,
+   "mfe": 1.6344236947365804,
    "mae": 0.4959630521959233
   }
  },
@@ -65180,7 +65182,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.384244487122237,
+   "mfe": 1.680868305791287,
    "mae": 0.13183280829735045
   }
  },
@@ -65268,6 +65270,50 @@
    "r": null,
    "mfe": 0.11138482789731906,
    "mae": 0.4922064726846038
+  }
+ },
+ {
+  "uid": "SHIB-LONG-1797509510556",
+  "id": "SHIB",
+  "name": "Shiba Inu",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1797509510556,
+  "factors": [
+   "Volatility below average",
+   "Volume 6.5x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 2.332317889151743e-8,
+   "rsi": 73.14247634260849,
+   "rvol": 6.501827020981181,
+   "bbPct": 0.8947368421052632,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.000003208,
+   "stop": 0.000003173015231662724,
+   "takeProfit": 0.0000032954619208431904,
+   "stopDist": 3.498476833727614e-8,
+   "tpDist": 8.746192084319035e-8,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 214379009.96499604,
+   "unit": "SHIB",
+   "notional": 687.7278639677073,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-18T00:11:50.556Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14291933997666265,
+   "mae": 0.028583867995334952
   }
  }
 ]
