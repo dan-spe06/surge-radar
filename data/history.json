@@ -66401,7 +66401,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.3187896050971146,
-   "mae": 0.033120997932163915
+   "mae": 0.15200172265297757
   }
  },
  {
@@ -66528,8 +66528,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.07309616756489071,
-   "mae": 0
+   "mfe": 0.12182694594147887,
+   "mae": 0.09746155675317633
+  }
+ },
+ {
+  "uid": "MORPHO-LONG-1797626640358",
+  "id": "MORPHO",
+  "name": "Morpho",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1797626640358,
+  "factors": [
+   "Range tight (bottom 35% of 5 days)",
+   "Volatility below average",
+   "Volume 2.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.018351829556050796,
+   "rsi": 68.85081867607049,
+   "rvol": 2.114610323396345,
+   "bbPct": 0.3508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.4973,
+   "stop": 1.4686648170443948,
+   "takeProfit": 1.568887957389013,
+   "stopDist": 0.028635182955605236,
+   "tpDist": 0.0715879573890131,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 261.9155607152111,
+   "unit": "MORPHO",
+   "notional": 392.1661690588856,
+   "note": "Spot OK",
+   "timeStop": "2026-12-19T08:44:00.358Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.17461037381013697,
+   "mae": 0.034922074762032046
+  }
+ },
+ {
+  "uid": "WLD-LONG-1797626640735",
+  "id": "WLD",
+  "name": "Worldcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1797626640735,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 30% of 5 days)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00445539839645248,
+   "rsi": 68.16777830741212,
+   "rvol": 1.1803179832845156,
+   "bbPct": 0.2982456140350877,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.2344,
+   "stop": 0.22771690240532128,
+   "takeProfit": 0.2511077439866968,
+   "stopDist": 0.00668309759467872,
+   "tpDist": 0.0167077439866968,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1122.2340978488362,
+   "unit": "WLD",
+   "notional": 263.0516725357672,
+   "note": "Spot OK",
+   "timeStop": "2026-12-19T08:44:00.735Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.029926242609303152,
+   "mae": 0.3591149113116254
   }
  }
 ]
