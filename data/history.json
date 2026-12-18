@@ -65821,7 +65821,48 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.18994449748323813,
-   "mae": 0.220718272257521
+   "mae": 0.2909101405629171
+  }
+ },
+ {
+  "uid": "ZEC-SHORT-1797562968871",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 43,
+  "at": 1797562968871,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.1x normal"
+  ],
+  "stats": {
+   "atr1h": 12.210821040428696,
+   "rsi": 44.74656749457264,
+   "rvol": 2.066748185388211,
+   "bbPct": 0.631578947368421,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 650.52,
+   "stop": 668.836231560643,
+   "takeProfit": 604.7294210983923,
+   "stopDist": 18.316231560643043,
+   "tpDist": 45.79057890160761,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.40947287520188413,
+   "unit": "ZEC",
+   "notional": 266.3702947763297,
+   "note": "Spot OK",
+   "timeStop": "2026-12-18T15:02:48.871Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.17252457141839211,
+   "mae": 0.00928138517124668
   }
  }
 ]
