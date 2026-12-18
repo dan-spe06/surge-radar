@@ -65778,7 +65778,50 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.027096627088087247,
-   "mae": 0.2574179573368361
+   "mae": 0.3929010927772723
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1797561168635",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 47,
+  "at": 1797561168635,
+  "factors": [
+   "Range tight (bottom 26% of 5 days)",
+   "Volume 1.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 578.4145796398441,
+   "rsi": 40.90548787465096,
+   "rvol": 1.7657290408758124,
+   "bbPct": 0.2631578947368421,
+   "funding": 0.0000434841932651,
+   "oiChg6h": -0.049968861410776055
+  },
+  "plan": {
+   "entry": 44508.5,
+   "stop": 45376.12186945976,
+   "takeProfit": 42339.445326350586,
+   "stopDist": 867.6218694597661,
+   "tpDist": 2169.0546736494152,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.008644318756821971,
+   "unit": "BTC",
+   "notional": 384.7456613880107,
+   "note": "Spot OK",
+   "timeStop": "2026-12-18T14:32:48.635Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11813902300990027,
+   "mae": 0.220718272257521
   }
  }
 ]
