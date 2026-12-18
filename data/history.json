@@ -66317,7 +66317,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.7305070945209269,
+   "mfe": 2.4027904262053146,
    "mae": 0.4481888877895917
   }
  },
@@ -66359,7 +66359,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2593720532346597,
+   "mfe": 1.4167935598889914,
    "mae": 0.41229442218991585
   }
  },
@@ -66402,7 +66402,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3584165133373836,
+   "mfe": 0.9800266709571628,
    "mae": 0.3708368875619417
   }
  },
@@ -66444,7 +66444,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.34867926568204766,
+   "mfe": 0.8264990001352153,
    "mae": 0.1033123750168996
   }
  },
@@ -66486,7 +66486,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.280342255038651,
+   "mfe": 1.862316007328943,
    "mae": 0.17459212568708454
   }
  },
@@ -66530,7 +66530,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.40202892160687353,
+   "mfe": 0.9380674837493602,
    "mae": 0.18274041891220985
   }
  },
@@ -66575,7 +66575,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7124103251453732,
+   "mfe": 1.257194691433014,
    "mae": 0.4435103494777628
   }
  },
@@ -66618,7 +66618,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.20948369826511792,
+   "mfe": 0.583561730881397,
    "mae": 0.3591149113116254
   }
  },
@@ -66661,8 +66661,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.06976955846859172,
+   "mfe": 0.853846501258473,
    "mae": 0.6445378258526978
+  }
+ },
+ {
+  "uid": "AVAX-LONG-1797631472889",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1797631472889,
+  "factors": [
+   "Range moderately tight (60th percentile)",
+   "Volatility below average",
+   "Volume 3.6x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.056462581088758276,
+   "rsi": 66.35368590690373,
+   "rvol": 3.628878822010792,
+   "bbPct": 0.5964912280701754,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 6.07,
+   "stop": 5.982353741891124,
+   "takeProfit": 6.289115645272189,
+   "stopDist": 0.08764625810887568,
+   "tpDist": 0.21911564527218919,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 85.57125154942008,
+   "unit": "AVAX",
+   "notional": 519.4174969049799,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-19T10:04:32.889Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.228190004131782,
+   "mae": 0.022819000413186307
   }
  }
 ]
