@@ -66360,5 +66360,90 @@
    "mfe": 1.2593720532346597,
    "mae": 0.41229442218991585
   }
+ },
+ {
+  "uid": "ZEC-LONG-1797624238570",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1797624238570,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 37% of 5 days)",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 11.271802078486038,
+   "rsi": 57.85674378471847,
+   "rvol": 0.7237430782061138,
+   "bbPct": 0.3684210526315789,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 665.31,
+   "stop": 648.4022968822709,
+   "takeProfit": 707.5792577943225,
+   "stopDist": 16.907703117729056,
+   "tpDist": 42.26925779432264,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.44358479373438137,
+   "unit": "ZEC",
+   "notional": 295.12139911942126,
+   "note": "Spot OK",
+   "timeStop": "2026-12-19T08:03:58.570Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.05500451442306705,
+   "mae": 0.022474962882541718
+  }
+ },
+ {
+  "uid": "LTC-LONG-1797624238921",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1797624238921,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 21% of 5 days)",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.5162337360321844,
+   "rsi": 62.749810392397784,
+   "rvol": 0.38140104978252404,
+   "bbPct": 0.21052631578947367,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 41.72,
+   "stop": 40.94564939595172,
+   "takeProfit": 43.65587651012069,
+   "stopDist": 0.7743506040482766,
+   "tpDist": 1.9358765101206914,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.685535157834545,
+   "unit": "LTC",
+   "notional": 404.0805267848572,
+   "note": "Spot OK",
+   "timeStop": "2026-12-19T08:03:58.921Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09039832813978946,
+   "mae": 0.1033123750168996
+  }
  }
 ]
