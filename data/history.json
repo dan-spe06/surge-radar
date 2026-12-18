@@ -65822,7 +65822,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.35556964486394377,
+   "mfe": 0.5649926739458807,
    "mae": 0.6926980763800006
   }
  },
@@ -65948,7 +65948,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.49574183766271346,
+   "mfe": 0.5399168528999816,
    "mae": 0.30922510666090414
   }
  },
@@ -66077,8 +66077,94 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.0727491518710236,
+   "mfe": 0.12124858645169573,
    "mae": 0.6304926495488198
+  }
+ },
+ {
+  "uid": "XLM-SHORT-1797599614873",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 43,
+  "at": 1797599614873,
+  "factors": [
+   "Volatility below average",
+   "Volume 1.6x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0012293434932283789,
+   "rsi": 38.58114423729162,
+   "rvol": 1.617528922488716,
+   "bbPct": 0.8070175438596491,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11551,
+   "stop": 0.11735401523984257,
+   "takeProfit": 0.11089996190039358,
+   "stopDist": 0.0018440152398425682,
+   "tpDist": 0.004610038099606421,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4067.2115056057282,
+   "unit": "XLM",
+   "notional": 469.8036010125177,
+   "note": "Spot OK",
+   "timeStop": "2026-12-19T01:13:34.873Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0921901274603984,
+   "mae": 0.07592128143797426
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1797599614445",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 42,
+  "at": 1797599614445,
+  "factors": [
+   "Range moderately tight (60th percentile)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 442.6630996887986,
+   "rsi": 37.57142660321393,
+   "rvol": 0.9127588273224376,
+   "bbPct": 0.5964912280701754,
+   "funding": 0.0000618697897914,
+   "oiChg6h": -0.006185802975071659
+  },
+  "plan": {
+   "entry": 44149.9,
+   "stop": 44813.8946495332,
+   "takeProfit": 42489.91337616701,
+   "stopDist": 663.9946495331978,
+   "tpDist": 1659.9866238329946,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.011295271739422384,
+   "unit": "BTC",
+   "notional": 498.6851177683243,
+   "note": "Spot OK",
+   "timeStop": "2026-12-19T01:13:34.445Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1981943681210626,
+   "mae": 0.3117495000080578
   }
  }
 ]
