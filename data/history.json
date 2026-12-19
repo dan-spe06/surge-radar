@@ -67439,7 +67439,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.040361531155731066,
-   "mae": 0.10659583869334592
+   "mae": 0.27321651859264107
   }
  },
  {
@@ -67482,8 +67482,97 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.20120630707655157,
+   "mfe": 0.4024126141531121,
    "mae": 0.5231363983990501
+  }
+ },
+ {
+  "uid": "ICP-LONG-1797715273968",
+  "id": "ICP",
+  "name": "Internet Computer",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 74,
+  "at": 1797715273968,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Volume 2.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.016916174414455542,
+   "rsi": 71.40199941657966,
+   "rvol": 2.398706608586391,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.573,
+   "stop": 1.5476257383783167,
+   "takeProfit": 1.6364356540542082,
+   "stopDist": 0.02537426162168331,
+   "tpDist": 0.06343565405420828,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 295.57510330038343,
+   "unit": "ICP",
+   "notional": 464.9396374915031,
+   "note": "Spot OK",
+   "timeStop": "2026-12-20T09:21:13.968Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11823004132015787,
+   "mae": 0.11823004132014911
+  }
+ },
+ {
+  "uid": "ENA-LONG-1797715273285",
+  "id": "ENA",
+  "name": "Ethena",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1797715273285,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (47th percentile)",
+   "Volume 2.9x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.002498711953722621,
+   "rsi": 76.8355299319489,
+   "rvol": 2.858102573270891,
+   "bbPct": 0.47368421052631576,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.13189,
+   "stop": 0.12814193206941607,
+   "takeProfit": 0.14126016982645984,
+   "stopDist": 0.003748067930583932,
+   "tpDist": 0.009370169826459829,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2001.0309681958017,
+   "unit": "ENA",
+   "notional": 263.9159743953443,
+   "note": "Spot OK",
+   "timeStop": "2026-12-20T09:21:13.285Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.30949278974761585,
+   "mae": 0.06136494969134005
   }
  }
 ]
