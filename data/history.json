@@ -67084,8 +67084,10 @@
    "timeStop": "2026-12-19T20:50:21.434Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.62,
+   "closedAt": 1797713421434,
+   "exit": 0.28351,
    "mfe": 0.7675511403903751,
    "mae": 0.4672050419767071
   }
@@ -67218,7 +67220,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2668487857695243,
+   "mfe": 0.7115967620520612,
    "mae": 0.3706233135687843
   }
  },
@@ -67304,7 +67306,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.014103798554088203,
+   "mfe": 0.43721775517681444,
    "mae": 0.29617976963591236
   }
  },
@@ -67347,8 +67349,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.08704336412129615,
+   "mfe": 0.11963305969278613,
    "mae": 0.06270422439069898
+  }
+ },
+ {
+  "uid": "LTC-LONG-1797713473457",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 82,
+  "at": 1797713473457,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 7% of 5 days)",
+   "Volume 3.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.4963510085112827,
+   "rsi": 70.43528307461023,
+   "rvol": 3.4377352319025203,
+   "bbPct": 0.07142857142857142,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 44.19,
+   "stop": 43.44547348723307,
+   "takeProfit": 46.05131628191731,
+   "stopDist": 0.744526512766924,
+   "tpDist": 1.8613162819173101,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10.073516350851422,
+   "unit": "LTC",
+   "notional": 445.1486875441243,
+   "note": "Spot OK",
+   "timeStop": "2026-12-20T08:51:13.457Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09401948594128033,
+   "mae": 0.2954898129583069
   }
  }
 ]
