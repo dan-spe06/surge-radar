@@ -67218,7 +67218,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.044474797628255805,
+   "mfe": 0.2668487857695243,
    "mae": 0.3706233135687843
   }
  },
@@ -67263,6 +67263,92 @@
    "r": null,
    "mfe": 0.36548644392464397,
    "mae": 0.42304336422773947
+  }
+ },
+ {
+  "uid": "LTC-LONG-1797712873111",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1797712873111,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 5% of 5 days)",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.4726858967177254,
+   "rsi": 68.32636346036098,
+   "rvol": 1.4244646271214232,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 43.95,
+   "stop": 43.240971154923415,
+   "takeProfit": 45.72257211269147,
+   "stopDist": 0.709028845076588,
+   "tpDist": 1.7725721126914702,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10.577848915568257,
+   "unit": "LTC",
+   "notional": 464.8964598392249,
+   "note": "Spot OK",
+   "timeStop": "2026-12-20T08:41:13.111Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.014103798554088203,
+   "mae": 0.29617976963591236
+  }
+ },
+ {
+  "uid": "ETH-LONG-1797712872592",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797712872592,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 2.1x normal"
+  ],
+  "stats": {
+   "atr1h": 16.160527351704722,
+   "rsi": 55.98207959385089,
+   "rvol": 2.0658419017658,
+   "bbPct": 0.017543859649122806,
+   "funding": 0.0000180809009643,
+   "oiChg6h": -0.007531319168532958
+  },
+  "plan": {
+   "entry": 1548.25,
+   "stop": 1524.0092089724428,
+   "takeProfit": 1608.8519775688926,
+   "stopDist": 24.240791027557083,
+   "tpDist": 60.60197756889271,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.30939584403305787,
+   "unit": "ETH",
+   "notional": 479.02211552418186,
+   "note": "Spot OK",
+   "timeStop": "2026-12-20T08:41:12.592Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08704336412129615,
+   "mae": 0.06270422439069898
   }
  }
 ]
