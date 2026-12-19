@@ -67265,7 +67265,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.5713039242744598,
+   "mfe": 1.8303100656383853,
    "mae": 0.42304336422773947
   }
  },
@@ -67438,7 +67438,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.040361531155731066,
+   "mfe": 0.2090520331655716,
    "mae": 0.27321651859264107
   }
  },
@@ -67482,7 +67482,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4024126141531121,
+   "mfe": 0.563377659814357,
    "mae": 0.5231363983990501
   }
  },
@@ -67527,7 +67527,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.11823004132015787,
+   "mfe": 0.27587009641369586,
    "mae": 0.11823004132014911
   }
  },
@@ -67571,8 +67571,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.46957526720327714,
+   "mfe": 0.7070309420958462,
    "mae": 0.07470515614597725
+  }
+ },
+ {
+  "uid": "TRX-LONG-1797716472774",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797716472774,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 1.6x normal",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0005288213774230482,
+   "rsi": 60.65751534241327,
+   "rvol": 1.6301772183154544,
+   "bbPct": 0.017543859649122806,
+   "funding": 0.0001,
+   "oiChg6h": 0.0033334806592361715
+  },
+  "plan": {
+   "entry": 0.28324,
+   "stop": 0.2824467679338654,
+   "takeProfit": 0.28522308016533643,
+   "stopDist": 0.0007932320661345723,
+   "tpDist": 0.0019830801653364307,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9454.988420409647,
+   "unit": "TRX",
+   "notional": 2678.0309201968284,
+   "note": "Needs ~5.4x leverage",
+   "timeStop": "2026-12-20T09:41:12.774Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.5925126076790372,
+   "mae": 0.12606651227211474
   }
  }
 ]
