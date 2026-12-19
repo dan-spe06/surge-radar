@@ -67178,7 +67178,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 1.7928728563011598,
-   "mae": 0.43245174423344696
+   "mae": 0.6396682050119741
   }
  },
  {
@@ -67263,7 +67263,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.36548644392464397,
+   "mfe": 0.7396064258947527,
    "mae": 0.42304336422773947
   }
  },
@@ -67394,7 +67394,50 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.09401948594128033,
-   "mae": 0.2954898129583069
+   "mae": 0.34921523349618
+  }
+ },
+ {
+  "uid": "HYPE-LONG-1797714072720",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797714072720,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 11% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.6441777419117848,
+   "rsi": 62.33257197954758,
+   "rvol": 0.587222591226167,
+   "bbPct": 0.10526315789473684,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 66.84,
+   "stop": 65.87373338713233,
+   "takeProfit": 69.2556665321692,
+   "stopDist": 0.9662666128676771,
+   "tpDist": 2.415666532169193,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7.761832914563373,
+   "unit": "HYPE",
+   "notional": 518.8009120094158,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-20T09:01:12.720Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.040361531155731066,
+   "mae": 0.08693252864311306
   }
  }
 ]
