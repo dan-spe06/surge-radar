@@ -66802,7 +66802,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.6511301533416959,
-   "mae": 0.03427000807061156
+   "mae": 0.1370800322824615
   }
  },
  {
@@ -66846,6 +66846,48 @@
    "r": null,
    "mfe": 0.2867932701785208,
    "mae": 0.21915334796660568
+  }
+ },
+ {
+  "uid": "XLM-LONG-1797649799562",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 55,
+  "at": 1797649799562,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (46th percentile)",
+   "Volume 3.7x normal"
+  ],
+  "stats": {
+   "atr1h": 0.0014200250579537888,
+   "rsi": 61.126830119192036,
+   "rvol": 3.732614427869546,
+   "bbPct": 0.45614035087719296,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.12042,
+   "stop": 0.11828996241306931,
+   "takeProfit": 0.1257450939673267,
+   "stopDist": 0.0021300375869306833,
+   "tpDist": 0.005325093967326708,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3521.0646262854275,
+   "unit": "XLM",
+   "notional": 424.0066022972912,
+   "note": "Spot OK",
+   "timeStop": "2026-12-19T15:09:59.562Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.21595863041217386,
+   "mae": 0.04225277551542178
   }
  }
 ]
