@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-20T21:33:37.050Z",
- "total": 1522,
- "open": 9,
- "closed": 1513,
+ "generated": "2026-12-20T21:43:36.904Z",
+ "total": 1523,
+ "open": 3,
+ "closed": 1520,
  "wins": 228,
- "losses": 776,
+ "losses": 783,
  "timeouts": 509,
- "winRate": 0.151,
- "netR": 76.81,
- "avgR": 0.051,
+ "winRate": 0.15,
+ "netR": 69.81,
+ "avgR": 0.046,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1513,
+   "n": 1520,
    "wins": 228,
-   "R": 76.81,
-   "winRate": 0.151
+   "R": 69.81,
+   "winRate": 0.15
   }
  },
  "bySymbol": {
@@ -26,10 +26,10 @@
    "winRate": 0.208
   },
   "HYPE": {
-   "n": 67,
+   "n": 68,
    "wins": 7,
-   "R": -2.01,
-   "winRate": 0.104
+   "R": -3.01,
+   "winRate": 0.103
   },
   "XLM": {
    "n": 70,
@@ -38,10 +38,10 @@
    "winRate": 0.114
   },
   "UNI": {
-   "n": 53,
+   "n": 54,
    "wins": 11,
-   "R": 8.81,
-   "winRate": 0.208
+   "R": 7.81,
+   "winRate": 0.204
   },
   "TRX": {
    "n": 59,
@@ -50,10 +50,10 @@
    "winRate": 0.271
   },
   "BNB": {
-   "n": 59,
+   "n": 60,
    "wins": 13,
-   "R": 6.87,
-   "winRate": 0.22
+   "R": 5.87,
+   "winRate": 0.217
   },
   "BTC": {
    "n": 71,
@@ -62,22 +62,22 @@
    "winRate": 0.141
   },
   "LINK": {
-   "n": 50,
+   "n": 51,
    "wins": 10,
-   "R": 7.53,
-   "winRate": 0.2
+   "R": 6.53,
+   "winRate": 0.196
   },
   "ADA": {
-   "n": 50,
+   "n": 51,
    "wins": 7,
-   "R": -0.42,
-   "winRate": 0.14
+   "R": -1.42,
+   "winRate": 0.137
   },
   "BCH": {
-   "n": 74,
+   "n": 75,
    "wins": 13,
-   "R": 0.75,
-   "winRate": 0.176
+   "R": -0.25,
+   "winRate": 0.173
   },
   "AVAX": {
    "n": 52,
@@ -248,10 +248,10 @@
    "winRate": 0.222
   },
   "ETC": {
-   "n": 7,
+   "n": 8,
    "wins": 1,
-   "R": 0.91,
-   "winRate": 0.143
+   "R": -0.09,
+   "winRate": 0.125
   },
   "WLD": {
    "n": 15,
@@ -292,10 +292,10 @@
    "winRate": 0.17
   },
   "LONG": {
-   "n": 602,
+   "n": 609,
    "wins": 73,
-   "R": -111.28,
-   "winRate": 0.121
+   "R": -118.28,
+   "winRate": 0.12
   }
  },
  "config": {
