@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-20T13:02:42.633Z",
- "total": 1503,
- "open": 8,
- "closed": 1495,
+ "generated": "2026-12-20T13:12:42.274Z",
+ "total": 1505,
+ "open": 6,
+ "closed": 1499,
  "wins": 228,
- "losses": 758,
+ "losses": 762,
  "timeouts": 509,
- "winRate": 0.153,
- "netR": 94.81,
- "avgR": 0.063,
+ "winRate": 0.152,
+ "netR": 90.81,
+ "avgR": 0.061,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1495,
+   "n": 1499,
    "wins": 228,
-   "R": 94.81,
-   "winRate": 0.153
+   "R": 90.81,
+   "winRate": 0.152
   }
  },
  "bySymbol": {
@@ -56,10 +56,10 @@
    "winRate": 0.224
   },
   "BTC": {
-   "n": 70,
+   "n": 71,
    "wins": 10,
-   "R": 0.81,
-   "winRate": 0.143
+   "R": -0.19,
+   "winRate": 0.141
   },
   "LINK": {
    "n": 48,
@@ -80,10 +80,10 @@
    "winRate": 0.176
   },
   "AVAX": {
-   "n": 50,
+   "n": 51,
    "wins": 7,
-   "R": -0.02,
-   "winRate": 0.14
+   "R": -1.02,
+   "winRate": 0.137
   },
   "SUI": {
    "n": 46,
@@ -98,10 +98,10 @@
    "winRate": 0.231
   },
   "SOL": {
-   "n": 41,
+   "n": 42,
    "wins": 12,
-   "R": 11.43,
-   "winRate": 0.293
+   "R": 10.43,
+   "winRate": 0.286
   },
   "ZEC": {
    "n": 74,
@@ -116,10 +116,10 @@
    "winRate": 0.106
   },
   "XRP": {
-   "n": 65,
+   "n": 66,
    "wins": 7,
-   "R": 2.76,
-   "winRate": 0.108
+   "R": 1.76,
+   "winRate": 0.106
   },
   "LTC": {
    "n": 58,
@@ -286,15 +286,15 @@
  },
  "byDirection": {
   "SHORT": {
-   "n": 905,
+   "n": 908,
    "wins": 155,
-   "R": 194.09,
+   "R": 191.09,
    "winRate": 0.171
   },
   "LONG": {
-   "n": 590,
+   "n": 591,
    "wins": 73,
-   "R": -99.28,
+   "R": -100.28,
    "winRate": 0.124
   }
  },

@@ -67813,10 +67813,12 @@
    "timeStop": "2026-12-20T15:11:36.884Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797771600000,
+   "exit": 0.7883746404687955,
    "mfe": 0.2644732877575395,
-   "mae": 0.7603607023029413
+   "mae": 2.148845463030042
   }
  },
  {
@@ -67903,10 +67905,12 @@
    "timeStop": "2026-12-20T15:11:37.528Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797771600000,
+   "exit": 6.063916628717039,
    "mfe": 0.2972622364692233,
-   "mae": 0.7979144242068597
+   "mae": 2.205998702218958
   }
  },
  {
@@ -67995,10 +67999,12 @@
    "timeStop": "2026-12-20T15:11:36.877Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797771600000,
+   "exit": 46828.48785780826,
    "mfe": 0.2968611876915787,
-   "mae": 0.8082686271475709
+   "mae": 2.161473431954884
   }
  },
  {
@@ -68136,7 +68142,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 1.3052545640451134,
-   "mae": 0.23709212922425732
+   "mae": 0.6064567094894117
   }
  },
  {
@@ -68179,7 +68185,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.612666563115683,
-   "mae": 0.8636384082474144
+   "mae": 0.8747106955326385
   }
  },
  {
@@ -68221,7 +68227,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.20170950890272699,
+   "mfe": 1.303353749833024,
    "mae": 0.760289687402593
   }
  },
@@ -68265,7 +68271,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6159240732368884,
+   "mfe": 2.1557342563291093,
    "mae": 0.08982226068037528
   }
  },
@@ -68308,8 +68314,99 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.181101331892827,
+   "mfe": 1.5936917206567716,
    "mae": 0.41653306335346835
+  }
+ },
+ {
+  "uid": "SOL-LONG-1797772358118",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 80,
+  "at": 1797772358118,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 30% of 5 days)",
+   "Volatility below average",
+   "Volume 3.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.5139896432359138,
+   "rsi": 68.32085506993403,
+   "rvol": 3.4493901270646705,
+   "bbPct": 0.2982456140350877,
+   "funding": 0.0000913398154121,
+   "oiChg6h": 0.006443751153561046
+  },
+  "plan": {
+   "entry": 60.87,
+   "stop": 60.09901553514613,
+   "takeProfit": 62.797461162134674,
+   "stopDist": 0.7709844648538706,
+   "tpDist": 1.9274611621346764,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.727822468409297,
+   "unit": "SOL",
+   "notional": 592.1325536520739,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-21T01:12:38.118Z"
+  },
+  "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797771600000,
+   "exit": 60.09901553514613,
+   "mfe": 0.6355510679360766,
+   "mae": 1.1024865464197129
+  }
+ },
+ {
+  "uid": "ETC-LONG-1797772360267",
+  "id": "ETC",
+  "name": "Ethereum Classic",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 76,
+  "at": 1797772360267,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 18% of 5 days)",
+   "Volume 2.2x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.04118326893921097,
+   "rsi": 69.4102705725247,
+   "rvol": 2.186698407677526,
+   "bbPct": 0.17543859649122806,
+   "funding": 0.0001,
+   "oiChg6h": 0.01792948790145115
+  },
+  "plan": {
+   "entry": 5.097,
+   "stop": 5.035225096591184,
+   "takeProfit": 5.251437258522041,
+   "stopDist": 0.06177490340881645,
+   "tpDist": 0.15443725852204113,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 121.40852653975348,
+   "unit": "ETC",
+   "notional": 618.8192597731236,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-21T01:12:40.267Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.4856341061590036,
+   "mae": 0.8579535875476046
   }
  }
 ]
