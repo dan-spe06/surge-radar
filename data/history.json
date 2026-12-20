@@ -69002,5 +69002,132 @@
    "mfe": 0.45672167081944987,
    "mae": 0.7058425821755252
   }
+ },
+ {
+  "uid": "ADA-LONG-1797796988106",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1797796988106,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 11% of 5 days)",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0011186961709582829,
+   "rsi": 58.010534207126,
+   "rvol": 0.7835294363240258,
+   "bbPct": 0.10526315789473684,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.134,
+   "stop": 0.1323219557435626,
+   "takeProfit": 0.13819511064109358,
+   "stopDist": 0.0016780442564374243,
+   "tpDist": 0.00419511064109356,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4469.488794010053,
+   "unit": "ADA",
+   "notional": 598.9114983973471,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-21T08:03:08.106Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.11918636784027149
+  }
+ },
+ {
+  "uid": "LINK-LONG-1797796988109",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1797796988109,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 28% of 5 days)",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.06286094892759801,
+   "rsi": 55.973022391119144,
+   "rvol": 0.21321513581550633,
+   "bbPct": 0.2807017543859649,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 7.961,
+   "stop": 7.866708576608604,
+   "takeProfit": 8.196728558478492,
+   "stopDist": 0.09429142339139701,
+   "tpDist": 0.23572855847849253,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 79.54063827065195,
+   "unit": "LINK",
+   "notional": 633.2230212726603,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-21T08:03:08.109Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.12726502123304795
+  }
+ },
+ {
+  "uid": "BNB-LONG-1797796987727",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797796987727,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 16% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.816089246339042,
+   "rsi": 55.30919611065587,
+   "rvol": 0.17830602373535617,
+   "bbPct": 0.15789473684210525,
+   "funding": 0.0000579966903032,
+   "oiChg6h": -0.013693800165003031
+  },
+  "plan": {
+   "entry": 453.8,
+   "stop": 449.5758661304915,
+   "takeProfit": 464.36033467377143,
+   "stopDist": 4.224133869508563,
+   "tpDist": 10.560334673771408,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.7755119112436064,
+   "unit": "BNB",
+   "notional": 805.7273053223486,
+   "note": "Needs ~1.6x leverage",
+   "timeStop": "2026-12-21T08:03:07.727Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.01420409528994939,
+   "mae": 0.06865312723475762
+  }
  }
 ]
