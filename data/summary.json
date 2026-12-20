@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-20T02:01:38.590Z",
+ "generated": "2026-12-20T02:11:39.407Z",
  "total": 1491,
- "open": 9,
- "closed": 1482,
+ "open": 6,
+ "closed": 1485,
  "wins": 228,
- "losses": 747,
+ "losses": 750,
  "timeouts": 507,
  "winRate": 0.154,
- "netR": 104.31,
- "avgR": 0.07,
+ "netR": 101.31,
+ "avgR": 0.068,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1482,
+   "n": 1485,
    "wins": 228,
-   "R": 104.31,
+   "R": 101.31,
    "winRate": 0.154
   }
  },
@@ -104,10 +104,10 @@
    "winRate": 0.3
   },
   "ZEC": {
-   "n": 73,
+   "n": 74,
    "wins": 8,
-   "R": 1.95,
-   "winRate": 0.11
+   "R": 0.95,
+   "winRate": 0.108
   },
   "DOGE": {
    "n": 46,
@@ -122,10 +122,10 @@
    "winRate": 0.108
   },
   "LTC": {
-   "n": 57,
+   "n": 58,
    "wins": 8,
-   "R": 9.74,
-   "winRate": 0.14
+   "R": 8.74,
+   "winRate": 0.138
   },
   "RENDER": {
    "n": 1,
@@ -164,10 +164,10 @@
    "winRate": 0.176
   },
   "ICP": {
-   "n": 17,
+   "n": 18,
    "wins": 3,
-   "R": 7.09,
-   "winRate": 0.176
+   "R": 6.09,
+   "winRate": 0.167
   },
   "SKY": {
    "n": 19,
@@ -292,10 +292,10 @@
    "winRate": 0.172
   },
   "LONG": {
-   "n": 581,
+   "n": 584,
    "wins": 73,
-   "R": -93.78,
-   "winRate": 0.126
+   "R": -96.78,
+   "winRate": 0.125
   }
  },
  "config": {
