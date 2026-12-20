@@ -68778,5 +68778,91 @@
    "mfe": 0.0867884447688689,
    "mae": 0.5455273671186033
   }
+ },
+ {
+  "uid": "ETH-SHORT-1797777758814",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 54,
+  "at": 1797777758814,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 33% of 5 days)",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 15.813367967384988,
+   "rsi": 38.82747146751436,
+   "rvol": 1.0782465259981373,
+   "bbPct": 0.3333333333333333,
+   "funding": 0.0000301731288524,
+   "oiChg6h": -0.06282554345555931
+  },
+  "plan": {
+   "entry": 1528.71,
+   "stop": 1552.4300519510775,
+   "takeProfit": 1469.4098701223063,
+   "stopDist": 23.72005195107748,
+   "tpDist": 59.3001298776937,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.31618817764264273,
+   "unit": "ETH",
+   "notional": 483.3600290440844,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T02:42:38.814Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.24451885737697512,
+   "mae": 0.40472086738257884
+  }
+ },
+ {
+  "uid": "TAO-SHORT-1797777759889",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 46,
+  "at": 1797777759889,
+  "factors": [
+   "Range tight (bottom 16% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.1097058588140762,
+   "rsi": 42.38257274716592,
+   "rvol": 0.7478531463212971,
+   "bbPct": 0.15789473684210525,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 172.41,
+   "stop": 175.5745587882211,
+   "takeProfit": 164.49860302944722,
+   "stopDist": 3.1645587882211146,
+   "tpDist": 7.9113969705527865,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.369998632326232,
+   "unit": "TAO",
+   "notional": 408.6114641993657,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T02:42:39.889Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09795994346948499,
+   "mae": 0.2211998723504537
+  }
  }
 ]
