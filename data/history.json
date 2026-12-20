@@ -67223,7 +67223,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.7412466271375686,
-   "mae": 0.5040477064535518
+   "mae": 0.7412466271375686
   }
  },
  {
@@ -67311,7 +67311,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.46542535228500087,
-   "mae": 0.7192937262586486
+   "mae": 0.9449545031241
   }
  },
  {
@@ -67709,6 +67709,50 @@
    "r": null,
    "mfe": 0.13278502264109024,
    "mae": 0.5007892282463993
+  }
+ },
+ {
+  "uid": "VVV-LONG-1797727296502",
+  "id": "VVV",
+  "name": "Venice Token",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 78,
+  "at": 1797727296502,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (47th percentile)",
+   "Volume 3.0x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.5027742776836978,
+   "rsi": 67.5001953736514,
+   "rvol": 3.043845092094225,
+   "bbPct": 0.47368421052631576,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 29.5,
+   "stop": 28.745838583474452,
+   "takeProfit": 31.385403541313867,
+   "stopDist": 0.7541614165255466,
+   "tpDist": 1.8854035413138663,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.944820612214313,
+   "unit": "VVV",
+   "notional": 293.37220806032224,
+   "note": "Spot OK",
+   "timeStop": "2026-12-20T12:41:36.502Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.4906111502025741,
+   "mae": 0.4640916285700032
   }
  }
 ]
