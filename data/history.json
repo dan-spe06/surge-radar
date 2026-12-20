@@ -68408,5 +68408,93 @@
    "mfe": 0.4856341061590036,
    "mae": 0.8579535875476046
   }
+ },
+ {
+  "uid": "AVAX-LONG-1797772958926",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1797772958926,
+  "factors": [
+   "Range tight (bottom 28% of 5 days)",
+   "Volatility below average",
+   "Volume 6.2x normal",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.039277923451000084,
+   "rsi": 55.64174407870995,
+   "rvol": 6.17141813697068,
+   "bbPct": 0.2807017543859649,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 6.092,
+   "stop": 6.0330831148235,
+   "takeProfit": 6.23929221294125,
+   "stopDist": 0.05891688517650012,
+   "tpDist": 0.1472922129412503,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 127.29797200805665,
+   "unit": "AVAX",
+   "notional": 775.499245473081,
+   "note": "Needs ~1.6x leverage",
+   "timeStop": "2026-12-21T01:22:38.926Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13578450347526055,
+   "mae": 0.20367675521288328
+  }
+ },
+ {
+  "uid": "LINK-LONG-1797772958505",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1797772958505,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 9% of 5 days)",
+   "Volume 4.5x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.05671202444888298,
+   "rsi": 68.39878034354658,
+   "rvol": 4.4830439477036474,
+   "bbPct": 0.08771929824561403,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 8.03,
+   "stop": 7.944931963326675,
+   "takeProfit": 8.24267009168331,
+   "stopDist": 0.08506803667332447,
+   "tpDist": 0.21267009168331116,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 88.16472429945995,
+   "unit": "LINK",
+   "notional": 707.9627361246634,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-21T01:22:38.505Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.29388241433153733,
+   "mae": 0.1998400417454362
+  }
  }
 ]
