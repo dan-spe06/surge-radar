@@ -67814,7 +67814,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.2644732877575395,
-   "mae": 0.6501634990706312
+   "mae": 0.7603607023029413
   }
  },
  {
@@ -67904,7 +67904,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.2972622364692233,
-   "mae": 0.7353329007396481
+   "mae": 0.7666236624732609
   }
  },
  {
@@ -68133,8 +68133,94 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7911389996219916,
+   "mfe": 1.162999286510559,
    "mae": 0.0823583185726382
+  }
+ },
+ {
+  "uid": "ALGO-LONG-1797759733409",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 66,
+  "at": 1797759733409,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.5x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0018063115131316603,
+   "rsi": 69.7872848460448,
+   "rvol": 2.492890577186201,
+   "bbPct": 0.8947368421052632,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11002,
+   "stop": 0.10731053273030251,
+   "takeProfit": 0.11679366817424373,
+   "stopDist": 0.0027094672696974906,
+   "tpDist": 0.006773668174243726,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2768.0718213058053,
+   "unit": "ALGO",
+   "notional": 304.5432617800647,
+   "note": "Spot OK",
+   "timeStop": "2026-12-20T21:42:13.409Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1660843092783454,
+   "mae": 0.450273016265749
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1797759732423",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797759732423,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volatility below average",
+   "Volume 1.6x normal"
+  ],
+  "stats": {
+   "atr1h": 0.00042966078861686116,
+   "rsi": 62.32593711302566,
+   "rvol": 1.5585852422990925,
+   "bbPct": 0.17543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.05026,
+   "stop": 0.04961550881707471,
+   "takeProfit": 0.05187122795731323,
+   "stopDist": 0.0006444911829252917,
+   "tpDist": 0.0016112279573132294,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11637.087052080566,
+   "unit": "DOGE",
+   "notional": 584.8799952375692,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-20T21:42:12.423Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.20170950890272699,
+   "mae": 0.24825785711105272
   }
  }
 ]
