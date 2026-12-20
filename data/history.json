@@ -68605,5 +68605,136 @@
    "mfe": 0.43268682298783095,
    "mae": 2.4724961313591125
   }
+ },
+ {
+  "uid": "NIGHT-LONG-1797775960785",
+  "id": "NIGHT",
+  "name": "Midnight",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 78,
+  "at": 1797775960785,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (44th percentile)",
+   "Volume 4.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0007314801004424627,
+   "rsi": 77.22896200064157,
+   "rvol": 4.428238153677514,
+   "bbPct": 0.43859649122807015,
+   "funding": 0.0000254646634415,
+   "oiChg6h": 0.03159420927678483
+  },
+  "plan": {
+   "entry": 0.041634,
+   "stop": 0.040536779849336305,
+   "takeProfit": 0.04437705037665923,
+   "stopDist": 0.001097220150663694,
+   "tpDist": 0.0027430503766592354,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 6835.455943334023,
+   "unit": "NIGHT",
+   "notional": 284.5873727447687,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T02:12:40.785Z"
+  },
+  "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797775200000,
+   "exit": 0.040536779849336305,
+   "mfe": 0.017316488389784196,
+   "mae": 1.2668378348312348
+  }
+ },
+ {
+  "uid": "BCH-LONG-1797775959323",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 58,
+  "at": 1797775959323,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volume 11.3x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.953755763280672,
+   "rsi": 58.309886846176006,
+   "rvol": 11.329324032988715,
+   "bbPct": 0.17543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 185.91,
+   "stop": 182.80462442367192,
+   "takeProfit": 193.67343894082015,
+   "stopDist": 3.105375576328064,
+   "tpDist": 7.76343894082016,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.4151668021000985,
+   "unit": "BCH",
+   "notional": 449.0036601784293,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T02:12:39.323Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.6826871493936293,
+   "mae": 0.937084719214837
+  }
+ },
+ {
+  "uid": "UNI-LONG-1797775959368",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 51,
+  "at": 1797775959368,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 23% of 5 days)",
+   "Volume 13.0x normal"
+  ],
+  "stats": {
+   "atr1h": 0.05427361495293275,
+   "rsi": 56.446015658181736,
+   "rvol": 13.03941279649211,
+   "bbPct": 0.22807017543859648,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.516,
+   "stop": 4.434589577570601,
+   "takeProfit": 4.719526056073498,
+   "stopDist": 0.08141042242939912,
+   "tpDist": 0.2035260560734978,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 92.12579638072953,
+   "unit": "UNI",
+   "notional": 416.04009645537457,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T02:12:39.368Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.6387388549063865,
+   "mae": 0.8844076452550043
+  }
  }
 ]
