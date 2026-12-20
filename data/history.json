@@ -69232,5 +69232,311 @@
    "mfe": 0.45781296902645785,
    "mae": 0.5789987549452313
   }
+ },
+ {
+  "uid": "XLM-SHORT-1797803612795",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 67,
+  "at": 1797803612795,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Volume 1.6x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0011258652053508273,
+   "rsi": 37.57269309725188,
+   "rvol": 1.5543014273905087,
+   "bbPct": 0.03571428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11643,
+   "stop": 0.11811879780802624,
+   "takeProfit": 0.1122080054799344,
+   "stopDist": 0.0016887978080262409,
+   "tpDist": 0.004221994520065602,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4441.028975970499,
+   "unit": "XLM",
+   "notional": 517.0690036722452,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-21T09:53:32.795Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.005921371967966587,
+   "mae": 0.13027018329513343
+  }
+ },
+ {
+  "uid": "SUI-SHORT-1797803613229",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 64,
+  "at": 1797803613229,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Volume 2.1x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.006014568578787944,
+   "rsi": 36.61561797750532,
+   "rvol": 2.12433535259891,
+   "bbPct": 0.03571428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5865,
+   "stop": 0.5955218528681819,
+   "takeProfit": 0.5639453678295452,
+   "stopDist": 0.009021852868181916,
+   "tpDist": 0.022554632170454787,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 831.3148207560384,
+   "unit": "SUI",
+   "notional": 487.56614237341654,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T09:53:33.229Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.011084197610079291,
+   "mae": 0.243852347421769
+  }
+ },
+ {
+  "uid": "DOT-SHORT-1797803613938",
+  "id": "DOT",
+  "name": "Polkadot",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1797803613938,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (48th percentile)",
+   "Volume 3.2x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.006104200222525112,
+   "rsi": 38.75019344457029,
+   "rvol": 3.232769310263247,
+   "bbPct": 0.48214285714285715,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5833,
+   "stop": 0.5924563003337877,
+   "takeProfit": 0.5604092491655309,
+   "stopDist": 0.009156300333787667,
+   "tpDist": 0.02289075083446917,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 819.1081251806745,
+   "unit": "DOT",
+   "notional": 477.7857694178875,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T09:53:33.938Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07645009168353332,
+   "mae": 0.1092144166907567
+  }
+ },
+ {
+  "uid": "ICP-SHORT-1797803614331",
+  "id": "ICP",
+  "name": "Internet Computer",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1797803614331,
+  "factors": [
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Volume 2.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.016607086685256196,
+   "rsi": 38.60058996869816,
+   "rvol": 2.140182374811784,
+   "bbPct": 0.07142857142857142,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.495,
+   "stop": 1.5199106300278844,
+   "takeProfit": 1.4327234249302894,
+   "stopDist": 0.024910630027884295,
+   "tpDist": 0.06227657506971074,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 301.0762871755833,
+   "unit": "ICP",
+   "notional": 450.109049327497,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T09:53:34.331Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.24086102974045792
+  }
+ },
+ {
+  "uid": "BCH-SHORT-1797803613117",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 57,
+  "at": 1797803613117,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 29% of 5 days)",
+   "Volatility below average",
+   "Volume 5.1x normal"
+  ],
+  "stats": {
+   "atr1h": 1.7972629468049655,
+   "rsi": 43.536633674482815,
+   "rvol": 5.125706684139933,
+   "bbPct": 0.2857142857142857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 182.24,
+   "stop": 184.93589442020746,
+   "takeProfit": 175.5002639494814,
+   "stopDist": 2.6958944202074484,
+   "tpDist": 6.739736050518621,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.7820080578017876,
+   "unit": "BCH",
+   "notional": 506.9931484537978,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-21T09:53:33.117Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.17062982754516873
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1797803612434",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1797803612434,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 11% of 5 days)",
+   "Volatility below average",
+   "Volume 2.0x normal"
+  ],
+  "stats": {
+   "atr1h": 0.006694104269010482,
+   "rsi": 42.453047523060384,
+   "rvol": 1.968171919397794,
+   "bbPct": 0.10714285714285714,
+   "funding": 0.0000921382742681,
+   "oiChg6h": 0.008807283450080538
+  },
+  "plan": {
+   "entry": 0.7791,
+   "stop": 0.7891411564035158,
+   "takeProfit": 0.7539971089912108,
+   "stopDist": 0.010041156403515723,
+   "tpDist": 0.025102891008789308,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 746.9259215376842,
+   "unit": "XRP",
+   "notional": 581.9299854700098,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-21T09:53:32.434Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.039836049148683154,
+   "mae": 0.16930320888187855
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1797803612756",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 42,
+  "at": 1797803612756,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (48th percentile)",
+   "Volume 1.9x normal"
+  ],
+  "stats": {
+   "atr1h": 0.0005450449578723869,
+   "rsi": 40.44184158425968,
+   "rvol": 1.8872762051926248,
+   "bbPct": 0.48214285714285715,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04881,
+   "stop": 0.04962756743680858,
+   "takeProfit": 0.04676608140797855,
+   "stopDist": 0.0008175674368085804,
+   "tpDist": 0.002043918592021451,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9173.555186195605,
+   "unit": "DOGE",
+   "notional": 447.76122863820746,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T09:53:32.756Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.03669422074478517,
+   "mae": 0.1467768829791322
+  }
  }
 ]
