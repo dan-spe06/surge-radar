@@ -69325,8 +69325,10 @@
    "timeStop": "2026-12-21T09:53:33.229Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.05,
+   "closedAt": 1797846813229,
+   "exit": 0.577,
    "mfe": 1.4741982821407056,
    "mae": 0.243852347421769
   }
@@ -69369,8 +69371,10 @@
    "timeStop": "2026-12-21T09:53:33.938Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 2.16,
+   "closedAt": 1797846813938,
+   "exit": 0.5635,
    "mfe": 2.3481099588512753,
    "mae": 0.1092144166907567
   }
@@ -69413,8 +69417,10 @@
    "timeStop": "2026-12-21T09:53:34.331Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 2.25,
+   "closedAt": 1797846814331,
+   "exit": 1.439,
    "mfe": 2.3283232874911794,
    "mae": 0.24086102974045792
   }
@@ -69456,8 +69462,10 @@
    "timeStop": "2026-12-21T09:53:33.117Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.72,
+   "closedAt": 1797846813117,
+   "exit": 177.61,
    "mfe": 1.9325682641529782,
    "mae": 0.30787555839672526
   }
@@ -69499,8 +69507,10 @@
    "timeStop": "2026-12-21T09:53:32.434Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.57,
+   "closedAt": 1797846812434,
+   "exit": 0.7633,
    "mfe": 1.882253322274967,
    "mae": 0.16930320888187855
   }
@@ -69541,8 +69551,10 @@
    "timeStop": "2026-12-21T09:53:32.756Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.78,
+   "closedAt": 1797846812756,
+   "exit": 0.04817,
    "mfe": 1.2353720984076713,
    "mae": 0.23239673138362527
   }
@@ -69676,6 +69688,49 @@
    "r": null,
    "mfe": 0.13640766963568066,
    "mae": 0.37024938901112164
+  }
+ },
+ {
+  "uid": "NEAR-SHORT-1797846876487",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 46,
+  "at": 1797846876487,
+  "factors": [
+   "Range tight (bottom 14% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.030853606366284498,
+   "rsi": 35.88052802999431,
+   "rvol": 1.0308462507172609,
+   "bbPct": 0.14285714285714285,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.263,
+   "stop": 2.3092804095494266,
+   "takeProfit": 2.147298976126433,
+   "stopDist": 0.04628040954942675,
+   "tpDist": 0.11570102387356687,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 162.05560998742067,
+   "unit": "NEAR",
+   "notional": 366.73184540153295,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T21:54:36.487Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.021607414664987043,
+   "mae": 0.06482224399497072
   }
  }
 ]
