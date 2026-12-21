@@ -69630,5 +69630,50 @@
    "mfe": 0.6562544218802524,
    "mae": 0.7906679781689805
   }
+ },
+ {
+  "uid": "CRO-SHORT-1797844476961",
+  "id": "CRO",
+  "name": "Cronos",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 63,
+  "at": 1797844476961,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (49th percentile)",
+   "Volatility below average",
+   "Volume 1.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00033167626035671827,
+   "rsi": 37.15565556717449,
+   "rvol": 1.7983154289017398,
+   "bbPct": 0.49122807017543857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0325,
+   "stop": 0.03301316762603568,
+   "takeProfit": 0.031217080934910817,
+   "stopDist": 0.0005131676260356731,
+   "tpDist": 0.0012829190650891827,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 14615.107460965657,
+   "unit": "CRO",
+   "notional": 474.9909924813839,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T21:14:36.961Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13640766963568066,
+   "mae": 0.21435490942749433
+  }
  }
 ]
