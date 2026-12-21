@@ -69005,8 +69005,10 @@
    "timeStop": "2026-12-21T02:52:39.780Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.37,
+   "closedAt": 1797821559780,
+   "exit": 2.305,
    "mfe": 1.224844480833994,
    "mae": 0.913443341638909
   }
@@ -69539,6 +69541,50 @@
    "r": null,
    "mfe": 1.1008266223434702,
    "mae": 0.23239673138362527
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1797821650470",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 65,
+  "at": 1797821650470,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (57th percentile)",
+   "Volume 1.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 432.4313094455279,
+   "rsi": 38.005170567829666,
+   "rvol": 1.8425783495517671,
+   "bbPct": 0.5714285714285714,
+   "funding": 0.0000164795215749,
+   "oiChg6h": -0.007105587299534643
+  },
+  "plan": {
+   "entry": 45704.8,
+   "stop": 46353.446964168295,
+   "takeProfit": 44083.18258957927,
+   "stopDist": 648.6469641682919,
+   "tpDist": 1621.6174104207298,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.01156253002681767,
+   "unit": "BTC",
+   "notional": 528.4631223696963,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-21T14:54:10.470Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.059816822005407895,
+   "mae": 0.2511381521824708
   }
  }
 ]
