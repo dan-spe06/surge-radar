@@ -69815,8 +69815,51 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.044030873932869224,
-   "mae": 0.058707831910488825
+   "mfe": 0.11741566382097765,
+   "mae": 0.08806174786573845
+  }
+ },
+ {
+  "uid": "NIGHT-SHORT-1797849878345",
+  "id": "NIGHT",
+  "name": "Midnight",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1797849878345,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 35% of 5 days)",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0006596816288616838,
+   "rsi": 38.28886609646067,
+   "rvol": 0.5131082804397449,
+   "bbPct": 0.3508771929824561,
+   "funding": 0.0000125239507552,
+   "oiChg6h": -0.035112790846977146
+  },
+  "plan": {
+   "entry": 0.039097,
+   "stop": 0.04011696816288617,
+   "takeProfit": 0.03654707959278457,
+   "stopDist": 0.0010199681628861718,
+   "tpDist": 0.0025499204072154296,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7353.170689933582,
+   "unit": "NIGHT",
+   "notional": 287.48691446433327,
+   "note": "Spot OK",
+   "timeStop": "2026-12-21T22:44:38.345Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.005882536551945945,
+   "mae": 0.1313766496601488
   }
  }
 ]
