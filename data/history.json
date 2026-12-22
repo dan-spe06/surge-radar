@@ -71363,7 +71363,222 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.7353670361753317,
-   "mae": 0.7703845140884356
+   "mae": 0.8871094404654736
+  }
+ },
+ {
+  "uid": "ZEC-LONG-1797970033474",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1797970033474,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 19.9x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 15.744146750645399,
+   "rsi": 73.92224389637263,
+   "rvol": 19.881575559128944,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 682.98,
+   "stop": 659.3637798740319,
+   "takeProfit": 742.0205503149202,
+   "stopDist": 23.6162201259681,
+   "tpDist": 59.040550314920246,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.3175783406487262,
+   "unit": "ZEC",
+   "notional": 216.89965509626703,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T08:07:13.474Z"
+  },
+  "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797969600000,
+   "exit": 659.3637798740319,
+   "mfe": 0.1913938799642982,
+   "mae": 1.1746164226127556
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1797970033485",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1797970033485,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 6.8x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0005056208800803286,
+   "rsi": 60.31745119578264,
+   "rvol": 6.82761595096277,
+   "bbPct": 0.7017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04853,
+   "stop": 0.0477715686798795,
+   "takeProfit": 0.05042607830030123,
+   "stopDist": 0.000758431320120493,
+   "tpDist": 0.0018960783003012325,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9888.832121026417,
+   "unit": "DOGE",
+   "notional": 479.905022833412,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T08:07:13.485Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.10548087595761996,
+   "mae": 0.21096175191522162
+  }
+ },
+ {
+  "uid": "SOL-LONG-1797970033103",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 51,
+  "at": 1797970033103,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 14% of 5 days)",
+   "Volume 5.2x normal"
+  ],
+  "stats": {
+   "atr1h": 0.5751811851472954,
+   "rsi": 55.403398369672736,
+   "rvol": 5.22504300114695,
+   "bbPct": 0.14035087719298245,
+   "funding": 0.0000275485099242,
+   "oiChg6h": -0.0065642731463733195
+  },
+  "plan": {
+   "entry": 58.1,
+   "stop": 57.23722822227906,
+   "takeProfit": 60.25692944430236,
+   "stopDist": 0.8627717777209432,
+   "tpDist": 2.156929444302358,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 8.692912997005585,
+   "unit": "SOL",
+   "notional": 505.05824512602453,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-23T08:07:13.103Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.12749605728941457,
+   "mae": 0.1854488106027901
+  }
+ },
+ {
+  "uid": "LTC-LONG-1797970033835",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1797970033835,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 35% of 5 days)",
+   "Volatility below average",
+   "Volume 4.4x normal"
+  ],
+  "stats": {
+   "atr1h": 0.4505063165899847,
+   "rsi": 53.504323654262734,
+   "rvol": 4.358948845382009,
+   "bbPct": 0.3508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 42.13,
+   "stop": 41.454240525115026,
+   "takeProfit": 43.81939868721245,
+   "stopDist": 0.675759474884977,
+   "tpDist": 1.6893986872124425,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11.098623517304876,
+   "unit": "LTC",
+   "notional": 467.5850087840545,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T08:07:13.835Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07399082344869497,
+   "mae": 0.16277981158713736
+  }
+ },
+ {
+  "uid": "BNB-LONG-1797970033105",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 49,
+  "at": 1797970033105,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (42th percentile)",
+   "Volume 2.1x normal"
+  ],
+  "stats": {
+   "atr1h": 3.1806629180861874,
+   "rsi": 57.06277950658337,
+   "rvol": 2.077551937238598,
+   "bbPct": 0.42105263157894735,
+   "funding": 0.0000217137599239,
+   "oiChg6h": -0.016726232292408657
+  },
+  "plan": {
+   "entry": 446.16,
+   "stop": 441.38900562287074,
+   "takeProfit": 458.0874859428232,
+   "stopDist": 4.770994377129281,
+   "tpDist": 11.927485942823202,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.5719993374867,
+   "unit": "BNB",
+   "notional": 701.3632244130662,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-23T08:07:13.105Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.01676799293318813,
+   "mae": 0.22427190548144635
   }
  }
 ]
