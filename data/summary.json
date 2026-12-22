@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-22T22:07:42.555Z",
- "total": 1583,
+ "generated": "2026-12-22T22:17:43.529Z",
+ "total": 1584,
  "open": 9,
- "closed": 1574,
- "wins": 234,
+ "closed": 1575,
+ "wins": 235,
  "losses": 807,
  "timeouts": 533,
  "winRate": 0.149,
- "netR": 82.02,
- "avgR": 0.052,
+ "netR": 84.52,
+ "avgR": 0.054,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1574,
-   "wins": 234,
-   "R": 82.02,
+   "n": 1575,
+   "wins": 235,
+   "R": 84.52,
    "winRate": 0.149
   }
  },
@@ -98,10 +98,10 @@
    "winRate": 0.207
   },
   "SOL": {
-   "n": 45,
-   "wins": 13,
-   "R": 10.93,
-   "winRate": 0.289
+   "n": 46,
+   "wins": 14,
+   "R": 13.43,
+   "winRate": 0.304
   },
   "ZEC": {
    "n": 77,
@@ -292,10 +292,10 @@
    "winRate": 0.165
   },
   "LONG": {
-   "n": 624,
-   "wins": 77,
-   "R": -119.28,
-   "winRate": 0.123
+   "n": 625,
+   "wins": 78,
+   "R": -116.78,
+   "winRate": 0.125
   }
  },
  "config": {
