@@ -72043,5 +72043,91 @@
    "mfe": 0.3990535808098702,
    "mae": 0.22803061760564242
   }
+ },
+ {
+  "uid": "BCH-LONG-1797979661819",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1797979661819,
+  "factors": [
+   "Volume 10.7x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 2.600851968445769,
+   "rsi": 69.18753539036632,
+   "rvol": 10.68071340984664,
+   "bbPct": 0.7678571428571429,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 187.02,
+   "stop": 183.11872204733135,
+   "takeProfit": 196.77319488167166,
+   "stopDist": 3.9012779526686536,
+   "tpDist": 9.753194881671634,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.9224469753224465,
+   "unit": "BCH",
+   "notional": 359.53603332480395,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T10:47:41.819Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.10509376798429287,
+   "mae": 0.043575464773979534
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1797979661625",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1797979661625,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 5.0x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0007471052291944663,
+   "rsi": 77.51469530373134,
+   "rvol": 4.975532353864442,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.05146,
+   "stop": 0.0503393421562083,
+   "takeProfit": 0.05426164460947925,
+   "stopDist": 0.0011206578437916994,
+   "tpDist": 0.0028016446094792486,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 6692.497662465878,
+   "unit": "DOGE",
+   "notional": 344.3959297104941,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T10:47:41.625Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07138664173297266,
+   "mae": 0.1338499532493152
+  }
  }
 ]
