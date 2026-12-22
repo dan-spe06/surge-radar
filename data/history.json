@@ -71180,8 +71180,137 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.40099808630388406,
+   "mfe": 0.5303523076922342,
    "mae": 0.11641879924951658
+  }
+ },
+ {
+  "uid": "PUMP-SHORT-1797941808777",
+  "id": "PUMP",
+  "name": "Pump.fun",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1797941808777,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 14% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.000027639817255921666,
+   "rsi": 32.218377277503805,
+   "rvol": 0.5564741951306105,
+   "bbPct": 0.14035087719298245,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.00257,
+   "stop": 0.0026114597258838825,
+   "takeProfit": 0.0024663506852902937,
+   "stopDist": 0.0000414597258838825,
+   "tpDist": 0.00010364931470970625,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 180898.44638639136,
+   "unit": "PUMP",
+   "notional": 464.90900721302575,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T00:16:48.777Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.04823958570303363,
+   "mae": 0.0482395857030441
+  }
+ },
+ {
+  "uid": "HBAR-SHORT-1797941808016",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 51,
+  "at": 1797941808016,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volume 3.6x normal"
+  ],
+  "stats": {
+   "atr1h": 0.0003771359353700951,
+   "rsi": 42.792113523659445,
+   "rvol": 3.64009831893574,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04481,
+   "stop": 0.04537570390305515,
+   "takeProfit": 0.043395740242362146,
+   "stopDist": 0.0005657039030551427,
+   "tpDist": 0.0014142597576378567,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 13257.819080786736,
+   "unit": "HBAR",
+   "notional": 594.0828730100536,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-23T00:16:48.016Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.01767709210772106,
+   "mae": 0.03535418421542985
+  }
+ },
+ {
+  "uid": "ZEC-SHORT-1797941807310",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1797941807310,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volatility below average",
+   "Volume 1.7x normal"
+  ],
+  "stats": {
+   "atr1h": 9.376988087903843,
+   "rsi": 43.79699545898661,
+   "rvol": 1.727814848420873,
+   "bbPct": 0.17543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 614.53,
+   "stop": 628.5954821318558,
+   "takeProfit": 579.3662946703605,
+   "stopDist": 14.065482131855765,
+   "tpDist": 35.16370532963941,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.5332202572007013,
+   "unit": "ZEC",
+   "notional": 327.679844657547,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T00:16:47.310Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.029860334403236367,
+   "mae": 0.04407954126192497
   }
  }
 ]
