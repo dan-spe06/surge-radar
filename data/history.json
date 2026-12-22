@@ -71043,7 +71043,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.2792304213968457,
-   "mae": 0.26593373466365805
+   "mae": 0.4919774091277769
   }
  },
  {
@@ -71086,7 +71086,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0,
-   "mae": 0.20641013466891622
+   "mae": 0.41282026933783245
   }
  },
  {
@@ -71128,8 +71128,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.0038938669815567544,
-   "mae": 0.12070987642837006
+   "mfe": 0.01168160094468133,
+   "mae": 0.22973815191205876
+  }
+ },
+ {
+  "uid": "ONDO-SHORT-1797938807415",
+  "id": "ONDO",
+  "name": "Ondo",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 65,
+  "at": 1797938807415,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 26% of 5 days)",
+   "Volatility below average",
+   "Volume 7.1x normal",
+   "Open interest +6.1% in 6h"
+  ],
+  "stats": {
+   "atr1h": 0.005153806806700073,
+   "rsi": 42.805752290562886,
+   "rvol": 7.122754005881733,
+   "bbPct": 0.2631578947368421,
+   "funding": -0.000228475245214,
+   "oiChg6h": 0.0610492545387826
+  },
+  "plan": {
+   "entry": 0.1565,
+   "stop": 0.16423071021005012,
+   "takeProfit": 0.13717322447487473,
+   "stopDist": 0.00773071021005011,
+   "tpDist": 0.019326775525125274,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 970.1566604126253,
+   "unit": "ONDO",
+   "notional": 151.82951735457587,
+   "note": "Spot OK",
+   "timeStop": "2026-12-22T23:26:47.415Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.12935422138835015,
+   "mae": 0.11641879924951658
   }
  }
 ]
