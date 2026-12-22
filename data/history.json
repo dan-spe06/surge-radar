@@ -70363,5 +70363,90 @@
    "mfe": 0.2469012350453032,
    "mae": 0.3720702128118546
   }
+ },
+ {
+  "uid": "BTC-LONG-1797912355078",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 55,
+  "at": 1797912355078,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (53th percentile)",
+   "Volume 4.2x normal"
+  ],
+  "stats": {
+   "atr1h": 359.58457613831376,
+   "rsi": 57.830846140531705,
+   "rvol": 4.156645975674844,
+   "bbPct": 0.5263157894736842,
+   "funding": 0.0000236070006315,
+   "oiChg6h": 0.011019712411811503
+  },
+  "plan": {
+   "entry": 45774,
+   "stop": 45234.62313579253,
+   "takeProfit": 47122.44216051868,
+   "stopDist": 539.3768642074706,
+   "tpDist": 1348.4421605186765,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.013904934560031732,
+   "unit": "BTC",
+   "notional": 636.4844745508925,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-22T16:05:55.078Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.20634922887087628,
+   "mae": 0.013163338050160674
+  }
+ },
+ {
+  "uid": "SOL-LONG-1797912355108",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797912355108,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 21% of 5 days)",
+   "Volatility below average",
+   "Volume 2.7x normal"
+  ],
+  "stats": {
+   "atr1h": 0.5000398968702899,
+   "rsi": 48.81822219089543,
+   "rvol": 2.6818654848575614,
+   "bbPct": 0.21052631578947367,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 58.05,
+   "stop": 57.29994015469456,
+   "takeProfit": 59.925149613263585,
+   "stopDist": 0.7500598453054349,
+   "tpDist": 1.8751496132635872,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.999202126259531,
+   "unit": "SOL",
+   "notional": 580.4536834293658,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-22T16:05:55.108Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.18665177302351202,
+   "mae": 0
+  }
  }
 ]
