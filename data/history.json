@@ -70229,8 +70229,10 @@
    "timeStop": "2026-12-22T10:55:27.890Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": -0.75,
+   "closedAt": 1797936927890,
+   "exit": 0.27907,
    "mfe": 0.9410140753265934,
    "mae": 0.9565680269848129
   }
@@ -70549,7 +70551,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.8382956034752,
-   "mae": 0.4995025616562062
+   "mae": 0.582029071842888
   }
  },
  {
@@ -70997,8 +70999,51 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.045705481610103724,
+   "mfe": 0.21329224751384987,
    "mae": 0.19805708697715946
+  }
+ },
+ {
+  "uid": "ETC-LONG-1797937006903",
+  "id": "ETC",
+  "name": "Ethereum Classic",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 66,
+  "at": 1797937006903,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.05013780350280304,
+   "rsi": 62.826010601041496,
+   "rvol": 2.0649286305195003,
+   "bbPct": 0.6607142857142857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.933,
+   "stop": 4.857793294745795,
+   "takeProfit": 5.121016763135511,
+   "stopDist": 0.07520670525420456,
+   "tpDist": 0.1880167631355114,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 99.7251504988739,
+   "unit": "ETC",
+   "notional": 491.94416741094494,
+   "note": "Spot OK",
+   "timeStop": "2026-12-22T22:56:46.903Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.10637349386546559,
+   "mae": 0.1728569275313801
   }
  }
 ]
