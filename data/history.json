@@ -70678,7 +70678,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.5760927148654821,
-   "mae": 0.7361184689947747
+   "mae": 0.7787920034292496
   }
  },
  {
@@ -70719,10 +70719,12 @@
    "timeStop": "2026-12-22T17:36:21.899Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797930000000,
+   "exit": 7.648104846087372,
    "mfe": 0.6243705499112613,
-   "mae": 0.9893871790901663
+   "mae": 1.0085985806258955
   }
  },
  {
@@ -70810,8 +70812,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.11254833628106888,
+   "mfe": 0.168822504421609,
    "mae": 0.1688225044215976
+  }
+ },
+ {
+  "uid": "ALGO-LONG-1797930982921",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1797930982921,
+  "factors": [
+   "Range tight (bottom 28% of 5 days)",
+   "Volume 6.3x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0018609153926737473,
+   "rsi": 60.5450792133329,
+   "rvol": 6.328638750462542,
+   "bbPct": 0.2807017543859649,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.10252,
+   "stop": 0.09972862691098938,
+   "takeProfit": 0.10949843272252656,
+   "stopDist": 0.002791373089010621,
+   "tpDist": 0.006978432722526553,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2686.84971906006,
+   "unit": "ALGO",
+   "notional": 275.45583319803734,
+   "note": "Spot OK",
+   "timeStop": "2026-12-22T21:16:22.921Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1934531797723239,
+   "mae": 0.06090192696536261
   }
  }
 ]
