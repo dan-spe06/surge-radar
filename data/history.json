@@ -70094,7 +70094,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.3202780311414581,
+   "mfe": 1.326545173694347,
    "mae": 0.21308284679814252
   }
  },
@@ -70269,6 +70269,50 @@
    "r": null,
    "mfe": 0.45241030342414623,
    "mae": 0.4820765528289968
+  }
+ },
+ {
+  "uid": "ALGO-SHORT-1797897957872",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1797897957872,
+  "factors": [
+   "Range moderately tight (56th percentile)",
+   "Volatility below average",
+   "Volume 3.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0016908749266553707,
+   "rsi": 29.740821689217583,
+   "rvol": 3.8072796438878083,
+   "bbPct": 0.5614035087719298,
+   "funding": -0.0001588889940487,
+   "oiChg6h": -0.03512758700004478
+  },
+  "plan": {
+   "entry": 0.09612,
+   "stop": 0.09865631238998306,
+   "takeProfit": 0.08977921902504235,
+   "stopDist": 0.002536312389983056,
+   "tpDist": 0.00634078097495764,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2957.0489934996153,
+   "unit": "ALGO",
+   "notional": 284.23154925518304,
+   "note": "Spot OK",
+   "timeStop": "2026-12-22T12:05:57.872Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.023656391947993224,
+   "mae": 0.18530840359264186
   }
  }
 ]
