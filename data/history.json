@@ -71815,5 +71815,134 @@
    "mfe": 0.4038611526736529,
    "mae": 0.3210178393046964
   }
+ },
+ {
+  "uid": "XRP-LONG-1797974274491",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1797974274491,
+  "factors": [
+   "Volume 5.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.007731169730321611,
+   "rsi": 68.75776894210532,
+   "rvol": 5.359554168476749,
+   "bbPct": 1,
+   "funding": 0.0000598989429262,
+   "oiChg6h": 0.009545180522176136
+  },
+  "plan": {
+   "entry": 0.7754,
+   "stop": 0.7638032454045176,
+   "takeProfit": 0.804391886488706,
+   "stopDist": 0.011596754595482416,
+   "tpDist": 0.02899188648870604,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 646.7326645785597,
+   "unit": "XRP",
+   "notional": 501.47650811421516,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-23T09:17:54.491Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14659273730447653,
+   "mae": 0.034492408777519384
+  }
+ },
+ {
+  "uid": "NEAR-LONG-1797974274942",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797974274942,
+  "factors": [
+   "Volume 2.6x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0377809230028446,
+   "rsi": 61.25855624655775,
+   "rvol": 2.591708287282449,
+   "bbPct": 0.8771929824561403,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.213,
+   "stop": 2.1563286154957333,
+   "takeProfit": 2.3546784612606673,
+   "stopDist": 0.0566713845042669,
+   "tpDist": 0.14167846126066724,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 132.34192292294026,
+   "unit": "NEAR",
+   "notional": 292.8726754284668,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T09:17:54.942Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.15881030750752648,
+   "mae": 0.052936769169178104
+  }
+ },
+ {
+  "uid": "BTC-LONG-1797974274443",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1797974274443,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 6.0x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 508.6114866103788,
+   "rsi": 71.21246341515436,
+   "rvol": 5.950646464401539,
+   "bbPct": 1,
+   "funding": 0.0000829347493547,
+   "oiChg6h": 0.0016547419951162862
+  },
+  "plan": {
+   "entry": 47277.2,
+   "stop": 46514.28277008443,
+   "takeProfit": 49184.493074788916,
+   "stopDist": 762.9172299155682,
+   "tpDist": 1907.2930747889204,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.009830686352214148,
+   "unit": "BTC",
+   "notional": 464.7673248108987,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T09:17:54.443Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2997703958335225,
+   "mae": 0.002097213088470444
+  }
  }
 ]
