@@ -70824,10 +70824,12 @@
    "timeStop": "2026-12-22T21:06:22.653Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797970500000,
+   "exit": 168.29781998252514,
    "mfe": 1.7324404620407325,
-   "mae": 0.8561712724238401
+   "mae": 1.049111277477096
   }
  },
  {
@@ -71189,7 +71191,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 1.3194130581611687,
-   "mae": 0.11641879924951658
+   "mae": 0.34925639774854617
   }
  },
  {
@@ -71274,10 +71276,12 @@
    "timeStop": "2026-12-23T00:16:48.016Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797971400000,
+   "exit": 0.04537570390305515,
    "mfe": 1.8207404870947173,
-   "mae": 0.2828334737234511
+   "mae": 1.0959797106783622
   }
  },
  {
@@ -71454,7 +71458,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6988108032192036,
+   "mfe": 1.6085833583536382,
    "mae": 0.3559979563569502
   }
  },
@@ -71496,7 +71500,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6606613877724248,
+   "mfe": 1.3445038768701931,
    "mae": 0.24340156391615736
   }
  },
@@ -71539,7 +71543,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5475320935203701,
+   "mfe": 1.0506696929715296,
    "mae": 0.17757797627688476
   }
  },
@@ -71581,7 +71585,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.643471728811221,
+   "mfe": 1.3288634399554184,
    "mae": 0.22427190548144635
   }
  },
@@ -71625,8 +71629,53 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.011825261962527521,
+   "mfe": 0.6563020389202494,
    "mae": 0.7962343054768269
+  }
+ },
+ {
+  "uid": "ICP-LONG-1797971835878",
+  "id": "ICP",
+  "name": "Internet Computer",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 82,
+  "at": 1797971835878,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 35% of 5 days)",
+   "Volume 3.7x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.01621201812889099,
+   "rsi": 59.77442802983148,
+   "rvol": 3.6665645773756,
+   "bbPct": 0.3508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.458,
+   "stop": 1.4336819728066634,
+   "takeProfit": 1.518795067983341,
+   "stopDist": 0.024318027193336485,
+   "tpDist": 0.06079506798334121,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 308.4131759691064,
+   "unit": "ICP",
+   "notional": 449.66641056295714,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T08:37:15.878Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2878522975711708,
+   "mae": 0.16448702718352357
   }
  }
 ]
