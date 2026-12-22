@@ -70361,7 +70361,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.25666875643171344,
-   "mae": 0.3720702128118546
+   "mae": 0.4028198171764711
   }
  },
  {
@@ -70403,7 +70403,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.2603003749637967,
-   "mae": 0.30349837166362054
+   "mae": 0.4156648437812098
   }
  },
  {
@@ -70446,7 +70446,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.27997765953526804,
-   "mae": 0.27997765953525855
+   "mae": 0.46662943255877054
   }
  },
  {
@@ -70491,7 +70491,51 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.150042929263219,
-   "mae": 0.37510732315801276
+   "mae": 0.5001430975440228
+  }
+ },
+ {
+  "uid": "ENA-SHORT-1797915956623",
+  "id": "ENA",
+  "name": "Ethena",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1797915956623,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0015348603300944451,
+   "rsi": 35.218819974607655,
+   "rvol": 0.5864787142332962,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11917,
+   "stop": 0.12147229049514166,
+   "takeProfit": 0.11341427376214583,
+   "stopDist": 0.0023022904951416675,
+   "tpDist": 0.005755726237854169,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3257.6254021056975,
+   "unit": "ENA",
+   "notional": 388.21121916893594,
+   "note": "Spot OK",
+   "timeStop": "2026-12-22T17:05:56.623Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.23889252948774894,
+   "mae": 0.19980102466248367
   }
  }
 ]
