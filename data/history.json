@@ -70232,7 +70232,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.9410140753265934,
-   "mae": 0.8476903653768019
+   "mae": 0.9565680269848129
   }
  },
  {
@@ -70549,7 +70549,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.8382956034752,
-   "mae": 0.29535803645758324
+   "mae": 0.4995025616562062
   }
  },
  {
@@ -70635,10 +70635,12 @@
    "timeStop": "2026-12-22T17:36:23.012Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1797935400000,
+   "exit": 0.11995566627669856,
    "mfe": 0.11039936338513212,
-   "mae": 0.9567944826711204
+   "mae": 1.1489711522674564
   }
  },
  {
@@ -70908,7 +70910,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.17474173726959918,
+   "mfe": 0.27958677963135675,
    "mae": 0.5941219067166295
   }
  },
@@ -70952,6 +70954,51 @@
    "r": null,
    "mfe": 0.09463340611503422,
    "mae": 0.7414253636119827
+  }
+ },
+ {
+  "uid": "LTC-LONG-1797936406249",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 70,
+  "at": 1797936406249,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 14% of 5 days)",
+   "Volatility below average",
+   "Volume 9.7x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.437584274258578,
+   "rsi": 58.30451450599542,
+   "rvol": 9.651091932470514,
+   "bbPct": 0.14285714285714285,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 42.34,
+   "stop": 41.683623588612136,
+   "takeProfit": 43.98094102846967,
+   "stopDist": 0.656376411387867,
+   "tpDist": 1.6409410284696673,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11.426370402528205,
+   "unit": "LTC",
+   "notional": 483.79252284304425,
+   "note": "Spot OK",
+   "timeStop": "2026-12-22T22:46:46.249Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.045705481610103724,
+   "mae": 0.19805708697715946
   }
  }
 ]
