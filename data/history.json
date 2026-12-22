@@ -70999,7 +70999,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.21329224751384987,
+   "mfe": 0.30470321073407897,
    "mae": 0.19805708697715946
   }
  },
@@ -71043,7 +71043,93 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.2792304213968457,
-   "mae": 0.1728569275313801
+   "mae": 0.26593373466365805
+  }
+ },
+ {
+  "uid": "HBAR-LONG-1797938206925",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1797938206925,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Volume 4.7x normal"
+  ],
+  "stats": {
+   "atr1h": 0.00035527971265054406,
+   "rsi": 48.973112525013214,
+   "rvol": 4.732434774367998,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04523,
+   "stop": 0.04469708043102418,
+   "takeProfit": 0.046562298922439536,
+   "stopDist": 0.0005329195689758161,
+   "tpDist": 0.00133229892243954,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 14073.418272880781,
+   "unit": "HBAR",
+   "notional": 636.5407084823977,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-22T23:16:46.925Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.20641013466891622
+  }
+ },
+ {
+  "uid": "TAO-LONG-1797938206921",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1797938206921,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 12% of 5 days)",
+   "Volatility below average",
+   "Volume 2.4x normal"
+  ],
+  "stats": {
+   "atr1h": 1.7120940952110524,
+   "rsi": 49.96211689276959,
+   "rvol": 2.4411849646957258,
+   "bbPct": 0.12280701754385964,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 167.19,
+   "stop": 164.6218588571834,
+   "takeProfit": 173.61035285704145,
+   "stopDist": 2.568141142816579,
+   "tpDist": 6.420352857041447,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.920400236170222,
+   "unit": "TAO",
+   "notional": 488.2617154852994,
+   "note": "Spot OK",
+   "timeStop": "2026-12-22T23:16:46.921Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0038938669815567544,
+   "mae": 0.12070987642837006
   }
  }
 ]
