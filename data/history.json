@@ -71458,7 +71458,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6085833583536382,
+   "mfe": 2.1755430666258193,
    "mae": 0.3559979563569502
   }
  },
@@ -71500,7 +71500,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.3445038768701931,
+   "mfe": 1.993574713979946,
    "mae": 0.24340156391615736
   }
  },
@@ -71543,7 +71543,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.0506696929715296,
+   "mfe": 1.2874403280073619,
    "mae": 0.17757797627688476
   }
  },
@@ -71585,7 +71585,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.3288634399554184,
+   "mfe": 2.039407140499404,
    "mae": 0.22427190548144635
   }
  },
@@ -71629,7 +71629,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6563020389202494,
+   "mfe": 1.3244293398030265,
    "mae": 0.7962343054768269
   }
  },
@@ -71674,8 +71674,96 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2878522975711708,
+   "mfe": 0.5757045951423325,
    "mae": 0.16448702718352357
+  }
+ },
+ {
+  "uid": "SOL-LONG-1797972434170",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 78,
+  "at": 1797972434170,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (59th percentile)",
+   "Volume 6.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.6917860006391672,
+   "rsi": 65.6999600083945,
+   "rvol": 6.056531398380497,
+   "bbPct": 0.5892857142857143,
+   "funding": 0.0000406340906981,
+   "oiChg6h": -0.029442910705426244
+  },
+  "plan": {
+   "entry": 59.38,
+   "stop": 58.34232099904125,
+   "takeProfit": 61.974197502396876,
+   "stopDist": 1.0376790009587507,
+   "tpDist": 2.5941975023968764,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7.227668665425886,
+   "unit": "SOL",
+   "notional": 429.17896535298917,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T08:47:14.170Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1927378310780195,
+   "mae": 0.019273783107805375
+  }
+ },
+ {
+  "uid": "LTC-LONG-1797972434872",
+  "id": "LTC",
+  "name": "Litecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 74,
+  "at": 1797972434872,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 36% of 5 days)",
+   "Volume 3.7x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.5087123217339818,
+   "rsi": 60.532459378579006,
+   "rvol": 3.7204153334577454,
+   "bbPct": 0.35714285714285715,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 42.76,
+   "stop": 41.99693151739903,
+   "takeProfit": 44.66767120650243,
+   "stopDist": 0.7630684826009728,
+   "tpDist": 1.9076712065024322,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.82873774898384,
+   "unit": "LTC",
+   "notional": 420.276826146549,
+   "note": "Spot OK",
+   "timeStop": "2026-12-23T08:47:14.872Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.19657475497967494,
+   "mae": 0.01310498366530918
   }
  }
 ]
