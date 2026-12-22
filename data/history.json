@@ -70317,7 +70317,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.15376654766198058,
+   "mfe": 0.6466080465785836,
    "mae": 0.6978635624659123
   }
  },
@@ -70542,7 +70542,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.23889252948774894,
+   "mfe": 0.8382956034752,
    "mae": 0.20414452519862292
   }
  },
@@ -70586,8 +70586,185 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7679599910373515,
+   "mfe": 1.2020243337975878,
    "mae": 0
+  }
+ },
+ {
+  "uid": "ENA-SHORT-1797917783012",
+  "id": "ENA",
+  "name": "Ethena",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 80,
+  "at": 1797917783012,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 9% of 5 days)",
+   "Volatility below average",
+   "Volume 4.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0016304441844657003,
+   "rsi": 30.314893992651577,
+   "rvol": 3.9537603362044274,
+   "bbPct": 0.08771929824561403,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11751,
+   "stop": 0.11995566627669856,
+   "takeProfit": 0.11139583430825363,
+   "stopDist": 0.0024456662766985503,
+   "tpDist": 0.006114165691746376,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3066.6489829202646,
+   "unit": "ENA",
+   "notional": 360.3619219829603,
+   "note": "Spot OK",
+   "timeStop": "2026-12-22T17:36:23.012Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11039936338513212,
+   "mae": 0.26577624518642207
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1797917781458",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 74,
+  "at": 1797917781458,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volume 4.3x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.006248994141230634,
+   "rsi": 32.01965002218101,
+   "rvol": 4.2654897432641725,
+   "bbPct": 0.17543859649122806,
+   "funding": 0.0000719911255259,
+   "oiChg6h": -0.0031438378276746988
+  },
+  "plan": {
+   "entry": 0.7426,
+   "stop": 0.751973491211846,
+   "takeProfit": 0.7191662719703852,
+   "stopDist": 0.009373491211845952,
+   "tpDist": 0.02343372802961488,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 800.1287706464923,
+   "unit": "XRP",
+   "notional": 594.1756250820852,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-22T17:36:21.458Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.19203090495516068,
+   "mae": 0.3840618099103095
+  }
+ },
+ {
+  "uid": "LINK-SHORT-1797917781899",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 74,
+  "at": 1797917781899,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 32% of 5 days)",
+   "Volume 4.9x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.06940323072491449,
+   "rsi": 32.14501081936618,
+   "rvol": 4.8721953946382,
+   "bbPct": 0.3157894736842105,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 7.544,
+   "stop": 7.648104846087372,
+   "takeProfit": 7.28373788478157,
+   "stopDist": 0.10410484608737172,
+   "tpDist": 0.2602621152184293,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 72.04275575899224,
+   "unit": "LINK",
+   "notional": 543.4905494458375,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-22T17:36:21.899Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.15369121228585025,
+   "mae": 0.38422803071462563
+  }
+ },
+ {
+  "uid": "XLM-SHORT-1797917782034",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 74,
+  "at": 1797917782034,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volume 3.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0009319903292556042,
+   "rsi": 34.24123697575706,
+   "rvol": 3.0258149391427254,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11049,
+   "stop": 0.11188798549388342,
+   "takeProfit": 0.10699503626529148,
+   "stopDist": 0.0013979854938834062,
+   "tpDist": 0.0034949637347085156,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 5364.86253456469,
+   "unit": "XLM",
+   "notional": 592.7636614440526,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-22T17:36:22.034Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.15021615096781263,
+   "mae": 0.4220358527190841
   }
  }
 ]
