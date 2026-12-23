@@ -72320,7 +72320,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1650358416942555,
+   "mfe": 0.27885366355236646,
    "mae": 0.4609621785253332
   }
  },
@@ -72404,7 +72404,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8131707349814217,
+   "mfe": 0.87477457854063,
    "mae": 0.23409460552495687
   }
  },
@@ -72447,8 +72447,138 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.22517209484133616,
+   "mfe": 0.31259184930914746,
    "mae": 0.5863304744103643
+  }
+ },
+ {
+  "uid": "BCH-LONG-1798064366418",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798064366418,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 1.925092210601042,
+   "rsi": 57.41694024354371,
+   "rvol": 0.9094825628130548,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 183.24,
+   "stop": 180.35236168409844,
+   "takeProfit": 190.45909578975392,
+   "stopDist": 2.887638315901563,
+   "tpDist": 7.219095789753908,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.5972781835935677,
+   "unit": "BCH",
+   "notional": 475.92525436168535,
+   "note": "Spot OK",
+   "timeStop": "2026-12-24T10:19:26.418Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0657977139843696,
+   "mae": 0.024241263046880776
+  }
+ },
+ {
+  "uid": "BNB-LONG-1798064365682",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 64,
+  "at": 1798064365682,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Volume 3.5x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 3.431011893497377,
+   "rsi": 59.938729969994846,
+   "rvol": 3.465068466672549,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 456.04,
+   "stop": 450.89348215975394,
+   "takeProfit": 468.9062946006152,
+   "stopDist": 5.146517840246065,
+   "tpDist": 12.866294600615163,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.4572960267133575,
+   "unit": "BNB",
+   "notional": 664.5852800223596,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-24T10:19:25.682Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09326694570964736,
+   "mae": 0.009715306844757925
+  }
+ },
+ {
+  "uid": "ADA-LONG-1798064366045",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 45,
+  "at": 1798064366045,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 9% of 5 days)",
+   "Volume 2.2x normal"
+  ],
+  "stats": {
+   "atr1h": 0.0014114958183125141,
+   "rsi": 55.97375119700004,
+   "rvol": 2.2327952353487026,
+   "bbPct": 0.08771929824561403,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1277,
+   "stop": 0.12558275627253124,
+   "takeProfit": 0.13299310931867195,
+   "stopDist": 0.0021172437274687714,
+   "tpDist": 0.005293109318671928,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3542.3413481859625,
+   "unit": "ADA",
+   "notional": 452.35699016334746,
+   "note": "Spot OK",
+   "timeStop": "2026-12-24T10:19:26.045Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09446243595162837,
+   "mae": 0.047231217975820736
   }
  }
 ]
