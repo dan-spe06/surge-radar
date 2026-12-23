@@ -72183,10 +72183,55 @@
    "timeStop": "2026-12-23T19:08:06.072Z"
   },
   "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798029000000,
+   "exit": 0.28336573119761393,
+   "mfe": 0.1482211305973254,
+   "mae": 1.1049211553618734
+  }
+ },
+ {
+  "uid": "ASTER-LONG-1798030110580",
+  "id": "ASTER",
+  "name": "Aster",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1798030110580,
+  "factors": [
+   "Volume 7.7x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: Core PCE Price Index m/m"
+  ],
+  "stats": {
+   "atr1h": 0.004115357872162962,
+   "rsi": 68.67563560986892,
+   "rvol": 7.729941549164669,
+   "bbPct": 0.6607142857142857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.4078,
+   "stop": 0.40162696319175556,
+   "takeProfit": 0.4232325920206111,
+   "stopDist": 0.0061730368082444425,
+   "tpDist": 0.015432592020611107,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1214.9611662744862,
+   "unit": "ASTER",
+   "notional": 495.46116360673545,
+   "note": "Spot OK",
+   "timeStop": "2026-12-24T00:48:30.580Z"
+  },
+  "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1482211305973254,
-   "mae": 0.963437348882615
+   "mfe": 0.032398964433982734,
+   "mae": 0.29159067990587156
   }
  }
 ]
