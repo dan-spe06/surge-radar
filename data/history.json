@@ -72499,8 +72499,10 @@
    "timeStop": "2026-12-24T10:19:26.418Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 0.04,
+   "closedAt": 1798107566418,
+   "exit": 183.35,
    "mfe": 0.7203118162499439,
    "mae": 0.4259536221093514
   }
@@ -72543,8 +72545,10 @@
    "timeStop": "2026-12-24T10:19:25.682Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.1,
+   "closedAt": 1798107565682,
+   "exit": 461.71,
    "mfe": 1.7973317662798074,
    "mae": 0.7364202588324873
   }
@@ -72585,8 +72589,10 @@
    "timeStop": "2026-12-24T10:19:26.045Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": 1.42,
+   "closedAt": 1798107566045,
+   "exit": 0.1307,
    "mfe": 1.7475550651050658,
    "mae": 0.4723121797581287
   }
@@ -72675,7 +72681,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.103552371188796,
+   "mfe": 1.1136767048694263,
    "mae": 0.4353463482671516
   }
  },
@@ -72721,7 +72727,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.7216615875757725,
-   "mae": 0.04870108873210094
+   "mae": 0.22579595684885795
   }
  },
  {
@@ -72854,6 +72860,51 @@
    "r": null,
    "mfe": 0.957468382016223,
    "mae": 0.1870260746207343
+  }
+ },
+ {
+  "uid": "CRO-LONG-1798107615720",
+  "id": "CRO",
+  "name": "Cronos",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 80,
+  "at": 1798107615720,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 28% of 5 days)",
+   "Volatility below average",
+   "Volume 3.8x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00023194602971330684,
+   "rsi": 62.74820196365939,
+   "rvol": 3.7595980691305355,
+   "bbPct": 0.2807017543859649,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.03281,
+   "stop": 0.03246208095543004,
+   "takeProfit": 0.0336797976114249,
+   "stopDist": 0.00034791904456996027,
+   "tpDist": 0.0008697976114249007,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 21556.73889387186,
+   "unit": "CRO",
+   "notional": 707.2766031079358,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-24T22:20:15.720Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.20119622967613915,
+   "mae": 0
   }
  }
 ]
