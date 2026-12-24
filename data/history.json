@@ -72995,7 +72995,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.11898461989424285,
-   "mae": 0.5949230994712248
+   "mae": 0.7377046433443141
   }
  },
  {
@@ -73084,6 +73084,51 @@
    "r": null,
    "mfe": 0.451723989063562,
    "mae": 0.13232318871560078
+  }
+ },
+ {
+  "uid": "ETC-LONG-1798119641625",
+  "id": "ETC",
+  "name": "Ethereum Classic",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1798119641625,
+  "factors": [
+   "Range moderately tight (42th percentile)",
+   "Volatility below average",
+   "Volume 3.2x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.03876075078816581,
+   "rsi": 65.10372884795461,
+   "rvol": 3.2420314705028708,
+   "bbPct": 0.42105263157894735,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 5.047,
+   "stop": 4.988858873817751,
+   "takeProfit": 5.192352815455622,
+   "stopDist": 0.05814112618224871,
+   "tpDist": 0.1453528154556218,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 128.99646932346235,
+   "unit": "ETC",
+   "notional": 651.0451806755144,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-25T01:40:41.625Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2235938801606664,
+   "mae": 0.06879811697250568
   }
  }
 ]
