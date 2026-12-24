@@ -72637,7 +72637,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9439732446720368,
+   "mfe": 0.9510178211248201,
    "mae": 0.4719866223360184
   }
  },
@@ -72727,7 +72727,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.7216615875757725,
-   "mae": 0.22579595684885795
+   "mae": 0.2479328153634573
   }
  },
  {
@@ -72905,6 +72905,93 @@
    "r": null,
    "mfe": 0.20119622967613915,
    "mae": 0.48861941492775224
+  }
+ },
+ {
+  "uid": "BTC-LONG-1798108814364",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 43,
+  "at": 1798108814364,
+  "factors": [
+   "Volatility below average",
+   "Volume 1.7x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 376.55645118997666,
+   "rsi": 73.05703968797647,
+   "rvol": 1.7275577406737632,
+   "bbPct": 0.6491228070175439,
+   "funding": 0.0000391237410375,
+   "oiChg6h": 0.017769162158910026
+  },
+  "plan": {
+   "entry": 48379.4,
+   "stop": 47814.565323215036,
+   "takeProfit": 49791.48669196241,
+   "stopDist": 564.834676784965,
+   "tpDist": 1412.0866919624127,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.013278221589881746,
+   "unit": "BTC",
+   "notional": 642.3923935855249,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-24T22:40:14.364Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.03470041908822172,
+   "mae": 0.20643208498402563
+  }
+ },
+ {
+  "uid": "NEAR-LONG-1798108814939",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 43,
+  "at": 1798108814939,
+  "factors": [
+   "Range tight (bottom 32% of 5 days)",
+   "Volatility below average",
+   "Volume 1.7x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.02801482524628839,
+   "rsi": 68.87216994323717,
+   "rvol": 1.731573219700809,
+   "bbPct": 0.3157894736842105,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.271,
+   "stop": 2.2289777621305675,
+   "takeProfit": 2.3760555946735815,
+   "stopDist": 0.042022237869432585,
+   "tpDist": 0.10505559467358147,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 178.47692984136808,
+   "unit": "NEAR",
+   "notional": 405.3211076697469,
+   "note": "Spot OK",
+   "timeStop": "2026-12-24T22:40:14.939Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09518769591539639,
+   "mae": 0.09518769591539639
   }
  }
 ]
