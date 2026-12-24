@@ -73225,5 +73225,93 @@
    "mfe": 0.7846254452220213,
    "mae": 0.35664792964637243
   }
+ },
+ {
+  "uid": "BCH-LONG-1798126240220",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 64,
+  "at": 1798126240220,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 32% of 5 days)",
+   "Volume 3.5x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.6239185186272476,
+   "rsi": 65.71735721100504,
+   "rvol": 3.53073585264472,
+   "bbPct": 0.3157894736842105,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 186.15,
+   "stop": 183.71412222205913,
+   "takeProfit": 192.23969444485218,
+   "stopDist": 2.4358777779408713,
+   "tpDist": 6.089694444852178,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3.0789722160608566,
+   "unit": "BCH",
+   "notional": 573.1506780197285,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-25T03:30:40.220Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14779066637091506,
+   "mae": 0.09442181462587373
+  }
+ },
+ {
+  "uid": "PEPE-LONG-1798126240991",
+  "id": "PEPE",
+  "name": "Pepe",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 61,
+  "at": 1798126240991,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volume 1.7x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 3.7715711518753426e-8,
+   "rsi": 60.24706904586038,
+   "rvol": 1.7241723005990497,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0000039549,
+   "stop": 0.00000389832643272187,
+   "takeProfit": 0.0000040963339181953254,
+   "stopDist": 5.657356727813014e-8,
+   "tpDist": 1.4143391819532536e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 132570745.68283947,
+   "unit": "PEPE",
+   "notional": 524.3040421010618,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-25T03:30:40.991Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.17676099424378428,
+   "mae": 0.051260688330705524
+  }
  }
 ]
