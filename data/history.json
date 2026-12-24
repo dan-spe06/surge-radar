@@ -72453,7 +72453,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.7925464805015752,
+   "mfe": 1.803584328287915,
    "mae": 0.791634443236287
   }
  },
@@ -72497,7 +72497,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5644751252343337,
+   "mfe": 0.7203118162499439,
    "mae": 0.4259536221093514
   }
  },
@@ -72583,7 +72583,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.700323847129258,
+   "mfe": 1.7475550651050658,
    "mae": 0.4723121797581287
   }
  },
@@ -72716,7 +72716,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5224298609444288,
+   "mfe": 0.7216615875757725,
    "mae": 0.04870108873210094
   }
  },
@@ -72760,7 +72760,52 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.0999434757328771,
-   "mae": 0.04877624174523027
+   "mae": 0.14680692368417847
+  }
+ },
+ {
+  "uid": "SOL-LONG-1798104014106",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1798104014106,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (60th percentile)",
+   "Volume 2.0x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.5432446311902471,
+   "rsi": 67.59792755108273,
+   "rvol": 2.041507866655623,
+   "bbPct": 0.5964912280701754,
+   "funding": 0.0000937808659036,
+   "oiChg6h": 0.03776945300874118
+  },
+  "plan": {
+   "entry": 60.39,
+   "stop": 59.57513305321463,
+   "takeProfit": 62.427167366963424,
+   "stopDist": 0.8148669467853706,
+   "tpDist": 2.0371673669634265,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.203956584062354,
+   "unit": "SOL",
+   "notional": 555.8269381115256,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-24T21:20:14.106Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07363165267250163,
+   "mae": 0.04908776844833151
   }
  }
 ]
