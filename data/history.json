@@ -72322,7 +72322,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2121598027888332,
+   "mfe": 1.233026403462822,
    "mae": 0.5577073271047222
   }
  },
@@ -72406,7 +72406,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 2.2177383681311627,
+   "mfe": 2.303983749114037,
    "mae": 0.23409460552495687
   }
  },
@@ -72537,7 +72537,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.0764559983989264,
+   "mfe": 1.0978296734573916,
    "mae": 0.7364202588324873
   }
  },
@@ -72579,7 +72579,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.0390867954678726,
+   "mfe": 1.275242885346937,
    "mae": 0.4723121797581287
   }
  },
@@ -72667,8 +72667,53 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6985790239635461,
+   "mfe": 0.8099466944504887,
    "mae": 0.4353463482671516
+  }
+ },
+ {
+  "uid": "BCH-LONG-1798100415342",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 58,
+  "at": 1798100415342,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 25% of 5 days)",
+   "Volatility below average",
+   "Volume 2.2x normal",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 1.5057842697669792,
+   "rsi": 57.36643843632943,
+   "rvol": 2.2420543109521467,
+   "bbPct": 0.24561403508771928,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 183.69,
+   "stop": 181.43132359534954,
+   "takeProfit": 189.33669101162616,
+   "stopDist": 2.258676404650469,
+   "tpDist": 5.646691011626173,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3.3205287771891467,
+   "unit": "BCH",
+   "notional": 609.9479310818743,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-24T20:20:15.342Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.03984634532627127,
+   "mae": 0.022136858514599345
   }
  }
 ]
