@@ -72637,7 +72637,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9580623975775645,
+   "mfe": 0.9651069740303478,
    "mae": 0.4719866223360184
   }
  },
@@ -72991,7 +72991,52 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.09518769591539639,
-   "mae": 0.09518769591539639
+   "mae": 0.11898461989424285
+  }
+ },
+ {
+  "uid": "ASTER-LONG-1798109440609",
+  "id": "ASTER",
+  "name": "Aster",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 64,
+  "at": 1798109440609,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Volume 3.4x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0030461906022212883,
+   "rsi": 61.9646932679758,
+   "rvol": 3.4435482090706047,
+   "bbPct": 0.03571428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.4063,
+   "stop": 0.40173071409666805,
+   "takeProfit": 0.41772321475832985,
+   "stopDist": 0.004569285903331933,
+   "tpDist": 0.011423214758329832,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1641.3943357168753,
+   "unit": "ASTER",
+   "notional": 666.8985186017665,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-24T22:50:40.609Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.35016412495293125,
+   "mae": 0.08754103123823585
   }
  }
 ]
