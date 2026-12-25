@@ -74233,5 +74233,49 @@
    "mfe": 0.08511904906535883,
    "mae": 1.114654213951236
   }
+ },
+ {
+  "uid": "TAO-LONG-1798240986105",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 62,
+  "at": 1798240986105,
+  "factors": [
+   "Range moderately tight (53th percentile)",
+   "Volatility below average",
+   "Volume 3.0x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.6458879903494983,
+   "rsi": 65.69186686271406,
+   "rvol": 3.0375686681413896,
+   "bbPct": 0.5263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 173.11,
+   "stop": 170.64116801447577,
+   "takeProfit": 179.28207996381065,
+   "stopDist": 2.4688319855242473,
+   "tpDist": 6.172079963810618,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3.037873797802163,
+   "unit": "TAO",
+   "notional": 525.8863331375325,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-26T11:23:06.105Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.4050498397069551,
+   "mae": 0.0688584727501888
+  }
  }
 ]
