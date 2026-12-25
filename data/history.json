@@ -73506,5 +73506,47 @@
    "mfe": 0.2298748797329908,
    "mae": 0.3119730510662085
   }
+ },
+ {
+  "uid": "SOL-LONG-1798162890667",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798162890667,
+  "factors": [
+   "Range tight (bottom 39% of 5 days)",
+   "Volume 3.6x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.6261040548603337,
+   "rsi": 63.24592112935135,
+   "rvol": 3.559655540755343,
+   "bbPct": 0.38596491228070173,
+   "funding": 0.0000055077406437,
+   "oiChg6h": 0.02955605739782593
+  },
+  "plan": {
+   "entry": 61.34,
+   "stop": 60.4008439177095,
+   "takeProfit": 63.687890205726255,
+   "stopDist": 0.9391560822905005,
+   "tpDist": 2.347890205726251,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7.985893017599703,
+   "unit": "SOL",
+   "notional": 489.8546776995658,
+   "note": "Spot OK",
+   "timeStop": "2026-12-25T13:41:30.667Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.03194357207039246,
+   "mae": 0.13842214563839758
+  }
  }
 ]
