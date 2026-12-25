@@ -73634,5 +73634,48 @@
    "mfe": 0.48819295125177686,
    "mae": 0.03741624808864113
   }
+ },
+ {
+  "uid": "UNI-LONG-1798171312729",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798171312729,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.04928279506570203,
+   "rsi": 64.70350975439217,
+   "rvol": 0.5362196554208625,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.522,
+   "stop": 4.448075807401447,
+   "takeProfit": 4.706810481496383,
+   "stopDist": 0.07392419259855304,
+   "tpDist": 0.1848104814963826,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 101.45528461472573,
+   "unit": "UNI",
+   "notional": 458.7807970277898,
+   "note": "Spot OK",
+   "timeStop": "2026-12-25T16:01:52.729Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.10821897025570754
+  }
  }
 ]
