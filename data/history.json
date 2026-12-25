@@ -73417,8 +73417,10 @@
    "timeStop": "2026-12-25T10:31:31.143Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "TIME",
+   "r": -0.42,
+   "closedAt": 1798194691143,
+   "exit": 70.049,
    "mfe": 0.2902986223212139,
    "mae": 0.6381900008134146
   }
@@ -73460,9 +73462,11 @@
    "timeStop": "2026-12-25T10:31:31.145Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 0.7306171179718665,
+   "result": "TIME",
+   "r": 0.6,
+   "closedAt": 1798194691145,
+   "exit": 823.05,
+   "mfe": 0.7348031129183777,
    "mae": 0.6346612338133782
   }
  },
@@ -73505,7 +73509,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2298748797329908,
+   "mfe": 0.47616939373262046,
    "mae": 0.6567853706656946
   }
  },
@@ -73547,7 +73551,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.0967293077503528,
+   "mfe": 1.2351514533887504,
    "mae": 0.1703657177087976
   }
  },
@@ -73590,7 +73594,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5429476334759379,
+   "mfe": 0.9938702443288295,
    "mae": 0.6993901719351011
   }
  },
@@ -73676,7 +73680,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6628411928162012,
+   "mfe": 0.8251696481997685,
    "mae": 0.40582113845890627
   }
  },
@@ -73806,8 +73810,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.33719761262279824,
+   "mfe": 0.5057964189342036,
    "mae": 0.42149701577848847
+  }
+ },
+ {
+  "uid": "PEPE-LONG-1798194740450",
+  "id": "PEPE",
+  "name": "Pepe",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1798194740450,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 5.9x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 4.1296533705635285e-8,
+   "rsi": 72.0602897375976,
+   "rvol": 5.874765152887801,
+   "bbPct": 0.7017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0000040254,
+   "stop": 0.0000039634551994415465,
+   "takeProfit": 0.000004180262001396132,
+   "stopDist": 6.194480055845293e-8,
+   "tpDist": 1.5486200139613233e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 121075537.12958975,
+   "unit": "PEPE",
+   "notional": 487.3774671614505,
+   "note": "Spot OK",
+   "timeStop": "2026-12-25T22:32:20.450Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.24376541475424193,
+   "mae": 0.07425966277281379
   }
  }
 ]
