@@ -74822,7 +74822,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.1669104584261952,
-   "mae": 0.6918317552158292
+   "mae": 0.89139860768193
   }
  },
  {
@@ -74864,7 +74864,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.4798203621631882,
-   "mae": 0.35464983290323443
+   "mae": 0.6336758043785687
   }
  },
  {
@@ -74907,8 +74907,140 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.20822295885499958,
+   "mfe": 0.333156734167997,
    "mae": 0.20822295885499958
+  }
+ },
+ {
+  "uid": "ASTER-SHORT-1798320927396",
+  "id": "ASTER",
+  "name": "Aster",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 64,
+  "at": 1798320927396,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 3.6x normal",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.001985399972339154,
+   "rsi": 38.00164788221515,
+   "rvol": 3.6114602056659955,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.3967,
+   "stop": 0.3996780999585087,
+   "takeProfit": 0.3892547501037282,
+   "stopDist": 0.0029780999585087313,
+   "tpDist": 0.007445249896271829,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2518.3842397807184,
+   "unit": "ASTER",
+   "notional": 999.043027921011,
+   "note": "Needs ~2.0x leverage",
+   "timeStop": "2026-12-27T09:35:27.396Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13431382612164217,
+   "mae": 0.10073536959123627
+  }
+ },
+ {
+  "uid": "HBAR-SHORT-1798320927069",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1798320927069,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0003700877730613665,
+   "rsi": 38.311026154119446,
+   "rvol": 1.1014427566227658,
+   "bbPct": 0.03508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04623,
+   "stop": 0.04678513165959205,
+   "takeProfit": 0.04484217085101987,
+   "stopDist": 0.0005551316595920498,
+   "tpDist": 0.0013878291489801244,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 13510.308537458544,
+   "unit": "HBAR",
+   "notional": 624.5815636867085,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-27T09:35:27.069Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.19815119188272348
+  }
+ },
+ {
+  "uid": "NEAR-SHORT-1798320926827",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798320926827,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.022759293107695283,
+   "rsi": 43.31828655077865,
+   "rvol": 0.8658198988829651,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.218,
+   "stop": 2.2521389396615428,
+   "takeProfit": 2.1326526508461425,
+   "stopDist": 0.034138939661542925,
+   "tpDist": 0.0853473491538573,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 219.69047880091756,
+   "unit": "NEAR",
+   "notional": 487.2734819804351,
+   "note": "Spot OK",
+   "timeStop": "2026-12-27T09:35:26.827Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.29292063840123017
   }
  }
 ]
