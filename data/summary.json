@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-26T15:54:40.440Z",
+ "generated": "2026-12-26T16:04:40.897Z",
  "total": 1647,
- "open": 10,
- "closed": 1637,
+ "open": 3,
+ "closed": 1644,
  "wins": 242,
  "losses": 842,
- "timeouts": 553,
- "winRate": 0.148,
- "netR": 80.76,
- "avgR": 0.049,
+ "timeouts": 560,
+ "winRate": 0.147,
+ "netR": 77.79,
+ "avgR": 0.047,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1637,
+   "n": 1644,
    "wins": 242,
-   "R": 80.76,
-   "winRate": 0.148
+   "R": 77.79,
+   "winRate": 0.147
   }
  },
  "bySymbol": {
@@ -32,16 +32,16 @@
    "winRate": 0.097
   },
   "XLM": {
-   "n": 73,
+   "n": 74,
    "wins": 9,
-   "R": 3.65,
-   "winRate": 0.123
+   "R": 3.5,
+   "winRate": 0.122
   },
   "UNI": {
-   "n": 59,
+   "n": 60,
    "wins": 11,
-   "R": 5.47,
-   "winRate": 0.186
+   "R": 4.67,
+   "winRate": 0.183
   },
   "TRX": {
    "n": 67,
@@ -56,10 +56,10 @@
    "winRate": 0.231
   },
   "BTC": {
-   "n": 76,
+   "n": 77,
    "wins": 12,
-   "R": 4.08,
-   "winRate": 0.158
+   "R": 3.4,
+   "winRate": 0.156
   },
   "LINK": {
    "n": 54,
@@ -98,16 +98,16 @@
    "winRate": 0.219
   },
   "SOL": {
-   "n": 48,
+   "n": 49,
    "wins": 14,
-   "R": 13.19,
-   "winRate": 0.292
+   "R": 12.8,
+   "winRate": 0.286
   },
   "ZEC": {
-   "n": 82,
+   "n": 83,
    "wins": 9,
-   "R": 2.26,
-   "winRate": 0.11
+   "R": 1.99,
+   "winRate": 0.108
   },
   "DOGE": {
    "n": 55,
@@ -116,10 +116,10 @@
    "winRate": 0.109
   },
   "XRP": {
-   "n": 70,
+   "n": 71,
    "wins": 8,
-   "R": 3.83,
-   "winRate": 0.114
+   "R": 3.52,
+   "winRate": 0.113
   },
   "LTC": {
    "n": 64,
@@ -218,10 +218,10 @@
    "winRate": 0.059
   },
   "HBAR": {
-   "n": 53,
+   "n": 54,
    "wins": 4,
-   "R": -5.7,
-   "winRate": 0.075
+   "R": -6.07,
+   "winRate": 0.074
   },
   "ARB": {
    "n": 12,
@@ -286,10 +286,10 @@
  },
  "byDirection": {
   "SHORT": {
-   "n": 953,
+   "n": 960,
    "wins": 157,
-   "R": 198.3,
-   "winRate": 0.165
+   "R": 195.33,
+   "winRate": 0.164
   },
   "LONG": {
    "n": 684,
