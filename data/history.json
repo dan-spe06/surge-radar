@@ -75223,7 +75223,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.08682392053539309,
-   "mae": 0.7690118675992353
+   "mae": 0.8062221192572641
   }
  },
  {
@@ -75309,8 +75309,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.23183393171855252,
+   "mfe": 0.46366786343710503,
    "mae": 0.13247653241059934
+  }
+ },
+ {
+  "uid": "NEAR-LONG-1798328726670",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798328726670,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Volume 1.5x normal",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.02264683523173361,
+   "rsi": 56.45065263212994,
+   "rvol": 1.5178948984436422,
+   "bbPct": 0.05357142857142857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.253,
+   "stop": 2.2190297471524,
+   "takeProfit": 2.337925632119001,
+   "stopDist": 0.03397025284760041,
+   "tpDist": 0.08492563211900103,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 220.78140052848573,
+   "unit": "NEAR",
+   "notional": 497.42049539067835,
+   "note": "Spot OK",
+   "timeStop": "2026-12-27T11:45:26.670Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
   }
  }
 ]
