@@ -74819,10 +74819,12 @@
    "timeStop": "2026-12-27T02:04:37.023Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798323300000,
+   "exit": 796.2041877685549,
    "mfe": 0.1669104584261952,
-   "mae": 0.914983781155196
+   "mae": 1.153859256076747
   }
  },
  {
@@ -74864,7 +74866,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.4798203621631882,
-   "mae": 0.6336758043785687
+   "mae": 0.7849235272343691
   }
  },
  {
@@ -75088,7 +75090,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.06187958412855747,
+   "mfe": 0.43536707404731806,
    "mae": 0.6563655887921475
   }
  },
@@ -75131,8 +75133,138 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0,
+   "mfe": 0.42857854958774944,
    "mae": 0.36735304250378115
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1798324527036",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1798324527036,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00034139131167454096,
+   "rsi": 32.479337950820465,
+   "rvol": 0.35310927644411855,
+   "bbPct": 0.03508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04867,
+   "stop": 0.04918208696751181,
+   "takeProfit": 0.047389782581220466,
+   "stopDist": 0.0005120869675118115,
+   "tpDist": 0.0012802174187795286,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 14645.949762091943,
+   "unit": "DOGE",
+   "notional": 712.8183749210149,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-27T10:35:27.036Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.058583799048358615,
+   "mae": 0.2929189952418473
+  }
+ },
+ {
+  "uid": "LINK-SHORT-1798324527031",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798324527031,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.05374862869460172,
+   "rsi": 39.22330448949291,
+   "rvol": 0.5673242942490716,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 7.763,
+   "stop": 7.843622943041902,
+   "takeProfit": 7.561442642395243,
+   "stopDist": 0.08062294304190258,
+   "tpDist": 0.20155735760475646,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 93.02562914506836,
+   "unit": "LINK",
+   "notional": 722.1579590531657,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-27T10:35:27.031Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08682392053539309,
+   "mae": 0.18605125829013278
+  }
+ },
+ {
+  "uid": "SUI-SHORT-1798324527304",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798324527304,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.004639696517056267,
+   "rsi": 34.91350844493223,
+   "rvol": 0.458202409012663,
+   "bbPct": 0.017543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5675,
+   "stop": 0.5744595447755844,
+   "takeProfit": 0.550101138061039,
+   "stopDist": 0.0069595447755844,
+   "tpDist": 0.017398861938961,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1077.656691901981,
+   "unit": "SUI",
+   "notional": 611.5701726543742,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-27T10:35:27.304Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07184377946014012,
+   "mae": 0.08621253535216494
   }
  }
 ]
