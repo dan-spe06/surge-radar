@@ -74137,10 +74137,12 @@
    "timeStop": "2026-12-26T08:03:04.096Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798256700000,
+   "exit": 0.28593300219274626,
    "mfe": 0.5151930378964242,
-   "mae": 0.8190248294763762
+   "mae": 1.505948880004893
   }
  },
  {
@@ -74319,10 +74321,356 @@
    "timeStop": "2026-12-26T14:43:38.609Z"
   },
   "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798256700000,
+   "exit": 0.28590936445508164,
+   "mfe": 0.148521092127876,
+   "mae": 1.48521092127876
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1798257818008",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 69,
+  "at": 1798257818008,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 37% of 5 days)",
+   "Volume 1.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.007110295947554293,
+   "rsi": 38.16645190634225,
+   "rvol": 1.8195008611084567,
+   "bbPct": 0.3684210526315789,
+   "funding": 0.0000560716473168,
+   "oiChg6h": -0.03254975149076686
+  },
+  "plan": {
+   "entry": 0.8017,
+   "stop": 0.8123654439213314,
+   "takeProfit": 0.7750363901966714,
+   "stopDist": 0.010665443921331438,
+   "tpDist": 0.026663609803328596,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 703.2056101293274,
+   "unit": "XRP",
+   "notional": 563.7599376406818,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-26T16:03:38.008Z"
+  },
+  "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.148521092127876,
-   "mae": 0.7156016257070866
+   "mfe": 0.13126504722413707,
+   "mae": 0.23440187004311455
+  }
+ },
+ {
+  "uid": "SOL-SHORT-1798257818006",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1798257818006,
+  "factors": [
+   "Volume 3.5x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.5298537310714325,
+   "rsi": 30.72230903085935,
+   "rvol": 3.452193796046221,
+   "bbPct": 0.8070175438596491,
+   "funding": 0.0000043391227689,
+   "oiChg6h": -0.005958447185137664
+  },
+  "plan": {
+   "entry": 59.73,
+   "stop": 60.524780596607144,
+   "takeProfit": 57.743048508482126,
+   "stopDist": 0.7947805966071488,
+   "tpDist": 1.986951491517872,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.436566559396223,
+   "unit": "SOL",
+   "notional": 563.6461205927363,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-26T16:03:38.006Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08807462122103177,
+   "mae": 0.3019701299006816
+  }
+ },
+ {
+  "uid": "XLM-SHORT-1798257818388",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1798257818388,
+  "factors": [
+   "Volume 6.3x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0010200650613241121,
+   "rsi": 31.83054826872076,
+   "rvol": 6.328147420073348,
+   "bbPct": 0.7192982456140351,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11582,
+   "stop": 0.11735009759198617,
+   "takeProfit": 0.11199475602003459,
+   "stopDist": 0.0015300975919861682,
+   "tpDist": 0.0038252439799654203,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4901.6481296885795,
+   "unit": "XLM",
+   "notional": 567.7088863805313,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-26T16:03:38.388Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.25488570274380706,
+   "mae": 0.1960659251875397
+  }
+ },
+ {
+  "uid": "HBAR-SHORT-1798257819039",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1798257819039,
+  "factors": [
+   "Range tight (bottom 26% of 5 days)",
+   "Volume 4.3x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0004106552478452399,
+   "rsi": 37.01162009316063,
+   "rvol": 4.296619602041793,
+   "bbPct": 0.2631578947368421,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04676,
+   "stop": 0.04737598287176786,
+   "takeProfit": 0.045220042820580356,
+   "stopDist": 0.0006159828717678599,
+   "tpDist": 0.0015399571794196497,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 12175.663226600982,
+   "unit": "HBAR",
+   "notional": 569.334012475862,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-26T16:03:39.039Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.22727904689655368,
+   "mae": 0.30845013507388463
+  }
+ },
+ {
+  "uid": "ETH-SHORT-1798257817976",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 46,
+  "at": 1798257817976,
+  "factors": [
+   "Range moderately tight (47th percentile)",
+   "Volume 3.4x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 14.322144625982864,
+   "rsi": 39.16862305720242,
+   "rvol": 3.420404385724449,
+   "bbPct": 0.47368421052631576,
+   "funding": 0.0000611073871112,
+   "oiChg6h": -0.019610796380062773
+  },
+  "plan": {
+   "entry": 1558.67,
+   "stop": 1580.1532169389743,
+   "takeProfit": 1504.9619576525643,
+   "stopDist": 21.483216938974294,
+   "tpDist": 53.708042347435736,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.3491097269698792,
+   "unit": "ETH",
+   "notional": 544.1468581361416,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-26T16:03:37.976Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07773509920529649,
+   "mae": 0.23832557361143245
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1798257817984",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 46,
+  "at": 1798257817984,
+  "factors": [
+   "Range moderately tight (44th percentile)",
+   "Volume 3.2x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 433.0370238948626,
+   "rsi": 38.79002278588609,
+   "rvol": 3.2172116453690496,
+   "bbPct": 0.43859649122807015,
+   "funding": 0.0000119226342489,
+   "oiChg6h": -0.00115599276611827
+  },
+  "plan": {
+   "entry": 48938.3,
+   "stop": 49587.8555358423,
+   "takeProfit": 47314.411160394266,
+   "stopDist": 649.5555358422939,
+   "tpDist": 1623.8888396057348,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.011546356833483951,
+   "unit": "BTC",
+   "notional": 565.0590746240877,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-26T16:03:37.984Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.04341430169390638,
+   "mae": 0.19628806616922717
+  }
+ },
+ {
+  "uid": "UNI-SHORT-1798257818762",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 46,
+  "at": 1798257818762,
+  "factors": [
+   "Range moderately tight (60th percentile)",
+   "Volatility below average",
+   "Volume 2.2x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.04676531153242864,
+   "rsi": 38.77985040777515,
+   "rvol": 2.2097401248347674,
+   "bbPct": 0.5964912280701754,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.39,
+   "stop": 4.460147967298643,
+   "takeProfit": 4.214630081753392,
+   "stopDist": 0.07014796729864296,
+   "tpDist": 0.17536991824660741,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 106.91685431268498,
+   "unit": "UNI",
+   "notional": 469.364990432687,
+   "note": "Spot OK",
+   "timeStop": "2026-12-26T16:03:38.762Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1425558057502436,
+   "mae": 0.15681138632527303
+  }
+ },
+ {
+  "uid": "ZEC-SHORT-1798257818349",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798257818349,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 19% of 5 days)",
+   "Volatility below average",
+   "Volume 3.0x normal"
+  ],
+  "stats": {
+   "atr1h": 14.118004938006148,
+   "rsi": 46.94869795665678,
+   "rvol": 2.9904014788886393,
+   "bbPct": 0.19298245614035087,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 798.22,
+   "stop": 820.2618004938006,
+   "takeProfit": 743.1154987654985,
+   "stopDist": 22.04180049380061,
+   "tpDist": 55.10450123450153,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.34026258436144635,
+   "unit": "ZEC",
+   "notional": 271.6044000889937,
+   "note": "Spot OK",
+   "timeStop": "2026-12-26T16:03:38.349Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.11160612767055605,
+   "mae": 0.13338293306968427
   }
  }
 ]
