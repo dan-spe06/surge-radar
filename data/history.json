@@ -74370,7 +74370,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.3656669172672516,
-   "mae": 0.6000687873103662
+   "mae": 0.6938295353276098
   }
  },
  {
@@ -74454,7 +74454,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.9019032558627026,
-   "mae": 0.43788056625217325
+   "mae": 0.44441609709176455
   }
  },
  {
@@ -74585,7 +74585,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.41813206879657444,
-   "mae": 0.8311837405863891
+   "mae": 0.9594252771502887
   }
  },
  {
@@ -74763,6 +74763,92 @@
    "exit": 69.63981033794511,
    "mfe": 0.18623803098319458,
    "mae": 1.06265229443351
+  }
+ },
+ {
+  "uid": "ZEC-LONG-1798293877023",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798293877023,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 11.023874820963414,
+   "rsi": 57.33732865663751,
+   "rvol": 0.04317709583052196,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 812.74,
+   "stop": 796.2041877685549,
+   "takeProfit": 854.0795305786128,
+   "stopDist": 16.53581223144512,
+   "tpDist": 41.3395305786128,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.45356102833205364,
+   "unit": "ZEC",
+   "notional": 368.62719016659327,
+   "note": "Spot OK",
+   "timeStop": "2026-12-27T02:04:37.023Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1669104584261952,
+   "mae": 0.0006047480377755215
+  }
+ },
+ {
+  "uid": "BNB-LONG-1798293876542",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1798293876542,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 11% of 5 days)",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.5565123187695344,
+   "rsi": 55.75779750426825,
+   "rvol": 0.3026450387389634,
+   "bbPct": 0.10526315789473684,
+   "funding": -0.0000388595361825,
+   "oiChg6h": 0.018819563447224796
+  },
+  "plan": {
+   "entry": 466.97,
+   "stop": 463.13523152184575,
+   "takeProfit": 476.55692119538577,
+   "stopDist": 3.8347684781543014,
+   "tpDist": 9.586921195385754,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.955789519686935,
+   "unit": "BNB",
+   "notional": 913.2950320082081,
+   "note": "Needs ~1.8x leverage",
+   "timeStop": "2026-12-27T02:04:36.542Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09648561630454182,
+   "mae": 0.08083930014706057
   }
  }
 ]
