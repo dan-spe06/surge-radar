@@ -74911,7 +74911,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.333156734167997,
+   "mfe": 0.41644591770999917,
    "mae": 0.7496026518779962
   }
  },
@@ -75139,7 +75139,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.1020591275113436,
+   "mfe": 1.3061441511245615,
    "mae": 0.36735304250378115
   }
  },
@@ -75183,7 +75183,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6834776555642832,
+   "mfe": 0.8787569857255146,
    "mae": 0.5663100574675524
   }
  },
@@ -75269,7 +75269,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.747175306385371,
+   "mfe": 0.8621253535215856,
    "mae": 0.6465940151411812
   }
  },
@@ -75360,7 +75360,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.05887504014092305,
-   "mae": 0.8242505619730142
+   "mae": 0.9714381623253349
   }
  },
  {
@@ -75404,7 +75404,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.12840750305813128,
-   "mae": 0.5042343412770256
+   "mae": 0.7579174570747824
   }
  },
  {
@@ -75451,6 +75451,96 @@
    "r": null,
    "mfe": 0,
    "mae": 0.6587070033536627
+  }
+ },
+ {
+  "uid": "ETC-SHORT-1798338328137",
+  "id": "ETC",
+  "name": "Ethereum Classic",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 76,
+  "at": 1798338328137,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 11% of 5 days)",
+   "Volume 2.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.03048021929074543,
+   "rsi": 35.93333088138375,
+   "rvol": 2.756782495835158,
+   "bbPct": 0.10526315789473684,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.853,
+   "stop": 4.898720328936118,
+   "takeProfit": 4.738699177659704,
+   "stopDist": 0.045720328936118146,
+   "tpDist": 0.11430082234029537,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 164.04081454617773,
+   "unit": "ETC",
+   "notional": 796.0900729926004,
+   "note": "Needs ~1.6x leverage",
+   "timeStop": "2026-12-27T14:25:28.137Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2843374118800392,
+   "mae": 0.021872108606164335
+  }
+ },
+ {
+  "uid": "HBAR-SHORT-1798338327581",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 64,
+  "at": 1798338327581,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Volume 3.2x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.00040116392401816353,
+   "rsi": 44.11282033614702,
+   "rvol": 3.180961778643063,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04642,
+   "stop": 0.04702174588602725,
+   "takeProfit": 0.04491563528493189,
+   "stopDist": 0.0006017458860272453,
+   "tpDist": 0.0015043647150681132,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 12463.73290479035,
+   "unit": "HBAR",
+   "notional": 578.5664814403681,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-27T14:25:27.581Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.3656028318738584,
+   "mae": 0
   }
  }
 ]
