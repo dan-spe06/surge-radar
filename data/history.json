@@ -76063,5 +76063,225 @@
    "mfe": 0.4188075939718496,
    "mae": 1.200581769385963
   }
+ },
+ {
+  "uid": "ARB-SHORT-1798379203597",
+  "id": "ARB",
+  "name": "Arbitrum",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 74,
+  "at": 1798379203597,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 16% of 5 days)",
+   "Volatility below average",
+   "Volume 2.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0010226982697303874,
+   "rsi": 34.52789409150162,
+   "rvol": 2.0041975750218577,
+   "bbPct": 0.16071428571428573,
+   "funding": -0.0001159774489779,
+   "oiChg6h": -0.020175516441932197
+  },
+  "plan": {
+   "entry": 0.10299,
+   "stop": 0.10452404740459557,
+   "takeProfit": 0.09915488148851105,
+   "stopDist": 0.0015340474045955812,
+   "tpDist": 0.003835118511488953,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4889.027534307008,
+   "unit": "ARB",
+   "notional": 503.52094575827874,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-28T01:46:43.597Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07822444054890895,
+   "mae": 0.026074813516302982
+  }
+ },
+ {
+  "uid": "ALGO-SHORT-1798379203240",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1798379203240,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 26.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0017413237167627686,
+   "rsi": 37.82408694419704,
+   "rvol": 26.766752969233284,
+   "bbPct": 0.7321428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.10407,
+   "stop": 0.10668198557514415,
+   "takeProfit": 0.09754003606213961,
+   "stopDist": 0.002611985575144153,
+   "tpDist": 0.006529963937860383,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2871.3787975594323,
+   "unit": "ALGO",
+   "notional": 298.8243914620101,
+   "note": "Spot OK",
+   "timeStop": "2026-12-28T01:46:43.240Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08805561645848699,
+   "mae": 0.0880556164584923
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1798379201368",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 70,
+  "at": 1798379201368,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 30% of 5 days)",
+   "Volatility below average",
+   "Volume 3.7x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.005508290609146655,
+   "rsi": 39.84369194875152,
+   "rvol": 3.656445732952599,
+   "bbPct": 0.30357142857142855,
+   "funding": -0.0000110003821801,
+   "oiChg6h": -0.03479723470990879
+  },
+  "plan": {
+   "entry": 0.798,
+   "stop": 0.80626243591372,
+   "takeProfit": 0.7773439102157,
+   "stopDist": 0.008262435913719982,
+   "tpDist": 0.020656089784299954,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 907.7226230034731,
+   "unit": "XRP",
+   "notional": 724.3626531567716,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-28T01:46:41.368Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.060514841533571645,
+   "mae": 0.08472077814698149
+  }
+ },
+ {
+  "uid": "WLD-SHORT-1798379203213",
+  "id": "WLD",
+  "name": "Worldcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 70,
+  "at": 1798379203213,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 9% of 5 days)",
+   "Volatility below average",
+   "Volume 3.8x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.002946872488584182,
+   "rsi": 37.10419755081421,
+   "rvol": 3.8278512357763077,
+   "bbPct": 0.08928571428571429,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.2507,
+   "stop": 0.2551203087328763,
+   "takeProfit": 0.2396492281678093,
+   "stopDist": 0.004420308732876273,
+   "tpDist": 0.011050771832190682,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1696.714065291043,
+   "unit": "WLD",
+   "notional": 425.36621616846446,
+   "note": "Spot OK",
+   "timeStop": "2026-12-28T01:46:43.213Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.0678685626116468
+  }
+ },
+ {
+  "uid": "HBAR-SHORT-1798379202472",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798379202472,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 38% of 5 days)",
+   "Volume 4.6x normal"
+  ],
+  "stats": {
+   "atr1h": 0.00041726033971793,
+   "rsi": 48.81084421703819,
+   "rvol": 4.600107597896545,
+   "bbPct": 0.375,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04663,
+   "stop": 0.04725589050957689,
+   "takeProfit": 0.04506527372605776,
+   "stopDist": 0.0006258905095768949,
+   "tpDist": 0.0015647262739422374,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11982.92654264727,
+   "unit": "HBAR",
+   "notional": 558.7638646836422,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-28T01:46:42.472Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.03195447078039142,
+   "mae": 0.04793170617059267
+  }
  }
 ]
