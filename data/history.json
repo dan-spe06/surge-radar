@@ -75544,5 +75544,49 @@
    "mfe": 0.7312056637477052,
    "mae": 0
   }
+ },
+ {
+  "uid": "MORPHO-SHORT-1798352150695",
+  "id": "MORPHO",
+  "name": "Morpho",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1798352150695,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 32% of 5 days)",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.012381055424769862,
+   "rsi": 37.744087823684936,
+   "rvol": 0.03258508158804015,
+   "bbPct": 0.3157894736842105,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1.552,
+   "stop": 1.570571583137155,
+   "takeProfit": 1.5055710421571131,
+   "stopDist": 0.018571583137154794,
+   "tpDist": 0.04642895784288698,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 403.84279275552467,
+   "unit": "MORPHO",
+   "notional": 626.7640143565743,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-27T18:15:50.695Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
+  }
  }
 ]
