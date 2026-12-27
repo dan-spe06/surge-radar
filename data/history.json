@@ -76338,7 +76338,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 2.2595159208859985,
-   "mae": 0.5523261139943626
+   "mae": 0.6471699921550188
   }
  },
  {
@@ -76743,7 +76743,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.46261034305164694,
+   "mfe": 0.5204366359331037,
    "mae": 0.6360892216960015
   }
  },
@@ -76828,8 +76828,138 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5349470173055065,
+   "mfe": 0.5523909417828531,
    "mae": 0.4419127534262841
+  }
+ },
+ {
+  "uid": "SUI-SHORT-1798411625658",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798411625658,
+  "factors": [
+   "Range tight (bottom 27% of 5 days)",
+   "Volume 5.9x normal",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.00547639210563067,
+   "rsi": 36.286086053730386,
+   "rvol": 5.889734601509748,
+   "bbPct": 0.26785714285714285,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.5651,
+   "stop": 0.5734476392105631,
+   "takeProfit": 0.5442309019735926,
+   "stopDist": 0.008347639210562986,
+   "tpDist": 0.020869098026407466,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 898.4576130829427,
+   "unit": "SUI",
+   "notional": 507.71839715317094,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-28T10:47:05.658Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09583547872884995,
+   "mae": 0.08385604388773207
+  }
+ },
+ {
+  "uid": "XLM-SHORT-1798411625284",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 72,
+  "at": 1798411625284,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (46th percentile)",
+   "Volume 2.5x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0008650606701616643,
+   "rsi": 33.87585368040793,
+   "rvol": 2.461973704252735,
+   "bbPct": 0.4642857142857143,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11359,
+   "stop": 0.1148875910052425,
+   "takeProfit": 0.11034602248689375,
+   "stopDist": 0.0012975910052424964,
+   "tpDist": 0.003243977513106241,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 5779.941421987882,
+   "unit": "XLM",
+   "notional": 656.5435461236035,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-28T10:47:05.284Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09247906275180234,
+   "mae": 0.08477247418915483
+  }
+ },
+ {
+  "uid": "LINK-SHORT-1798411625195",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 50,
+  "at": 1798411625195,
+  "factors": [
+   "Range moderately tight (59th percentile)",
+   "Volume 2.4x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.06755798248344104,
+   "rsi": 36.38936868216215,
+   "rvol": 2.4419430824060453,
+   "bbPct": 0.5892857142857143,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 7.722,
+   "stop": 7.823336973725162,
+   "takeProfit": 7.468657565687097,
+   "stopDist": 0.10133697372516157,
+   "tpDist": 0.25334243431290393,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 74.010499073526,
+   "unit": "LINK",
+   "notional": 571.5090738457678,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-28T10:47:05.195Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.16775713123332905,
+   "mae": 0.04934033271568296
   }
  }
 ]
