@@ -75267,10 +75267,12 @@
    "timeStop": "2026-12-27T10:35:27.304Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798355700000,
+   "exit": 0.5744595447755844,
    "mfe": 0.8621253535215856,
-   "mae": 0.9627066447657754
+   "mae": 1.0201816683338747
   }
  },
  {
@@ -75588,7 +75590,51 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0,
-   "mae": 0.7323015975300211
+   "mae": 0.7699935915205326
+  }
+ },
+ {
+  "uid": "BTC-LONG-1798356349241",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798356349241,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 270.4667687457216,
+   "rsi": 55.69395502099648,
+   "rvol": 0.7814262247534668,
+   "bbPct": 0.05263157894736842,
+   "funding": 0.0000355563450169,
+   "oiChg6h": 0.008542019422243561
+  },
+  "plan": {
+   "entry": 49505,
+   "stop": 49099.29984688142,
+   "takeProfit": 50519.250382796454,
+   "stopDist": 405.7001531185824,
+   "tpDist": 1014.250382796456,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.01848655945123052,
+   "unit": "BTC",
+   "notional": 915.177125633167,
+   "note": "Needs ~1.8x leverage",
+   "timeStop": "2026-12-27T19:25:49.241Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.38008366231729235,
+   "mae": 0.07789003715451435
   }
  }
 ]
