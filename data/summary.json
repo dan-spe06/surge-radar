@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-27T13:26:59.876Z",
- "total": 1672,
- "open": 9,
- "closed": 1663,
+ "generated": "2026-12-27T13:36:45.829Z",
+ "total": 1673,
+ "open": 3,
+ "closed": 1670,
  "wins": 243,
- "losses": 854,
+ "losses": 861,
  "timeouts": 566,
  "winRate": 0.146,
- "netR": 67.95,
- "avgR": 0.041,
+ "netR": 60.95,
+ "avgR": 0.036,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1663,
+   "n": 1670,
    "wins": 243,
-   "R": 67.95,
+   "R": 60.95,
    "winRate": 0.146
   }
  },
  "bySymbol": {
   "ETH": {
-   "n": 76,
+   "n": 77,
    "wins": 15,
-   "R": 9.15,
-   "winRate": 0.197
+   "R": 8.15,
+   "winRate": 0.195
   },
   "HYPE": {
    "n": 72,
@@ -50,22 +50,22 @@
    "winRate": 0.235
   },
   "BNB": {
-   "n": 67,
+   "n": 68,
    "wins": 15,
-   "R": 15.23,
-   "winRate": 0.224
+   "R": 14.23,
+   "winRate": 0.221
   },
   "BTC": {
-   "n": 77,
+   "n": 78,
    "wins": 12,
-   "R": 3.4,
-   "winRate": 0.156
+   "R": 2.4,
+   "winRate": 0.154
   },
   "LINK": {
-   "n": 55,
+   "n": 56,
    "wins": 10,
-   "R": 4.31,
-   "winRate": 0.182
+   "R": 3.31,
+   "winRate": 0.179
   },
   "ADA": {
    "n": 53,
@@ -80,10 +80,10 @@
    "winRate": 0.155
   },
   "AVAX": {
-   "n": 54,
+   "n": 55,
    "wins": 7,
-   "R": 2.11,
-   "winRate": 0.13
+   "R": 1.11,
+   "winRate": 0.127
   },
   "SUI": {
    "n": 51,
@@ -194,10 +194,10 @@
    "winRate": 0.056
   },
   "NEAR": {
-   "n": 54,
+   "n": 55,
    "wins": 4,
-   "R": -4.97,
-   "winRate": 0.074
+   "R": -5.97,
+   "winRate": 0.073
   },
   "ASTER": {
    "n": 26,
@@ -242,10 +242,10 @@
    "winRate": 0.313
   },
   "ENA": {
-   "n": 21,
+   "n": 22,
    "wins": 4,
-   "R": 6.16,
-   "winRate": 0.19
+   "R": 5.16,
+   "winRate": 0.182
   },
   "ETC": {
    "n": 11,
@@ -286,16 +286,16 @@
  },
  "byDirection": {
   "SHORT": {
-   "n": 974,
+   "n": 975,
    "wins": 158,
-   "R": 187.46,
+   "R": 186.46,
    "winRate": 0.162
   },
   "LONG": {
-   "n": 689,
+   "n": 695,
    "wins": 85,
-   "R": -119.51,
-   "winRate": 0.123
+   "R": -125.51,
+   "winRate": 0.122
   }
  },
  "config": {
