@@ -76337,10 +76337,12 @@
    "timeStop": "2026-12-28T02:26:42.322Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798413300000,
+   "exit": 184.56758067577064,
    "mfe": 2.2595159208859985,
-   "mae": 0.8256996451632922
+   "mae": 1.193917054492862
   }
  },
  {
@@ -76702,7 +76704,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9683536385403508,
+   "mfe": 1.4126570726941572,
    "mae": 0.5810121831242054
   }
  },
@@ -76745,7 +76747,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8095681003403721,
+   "mfe": 1.1565258576291053,
    "mae": 0.6360892216960015
   }
  },
@@ -76787,7 +76789,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8407690581785215,
+   "mfe": 1.2107074437770673,
    "mae": 0.5717229595613942
   }
  },
@@ -76830,7 +76832,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7500887525261957,
+   "mfe": 1.1164111665506202,
    "mae": 0.4419127534262841
   }
  },
@@ -76873,7 +76875,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.44323908912092275,
+   "mfe": 0.7307455253074593,
    "mae": 0.4432390891209095
   }
  },
@@ -76917,7 +76919,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3082635425060185,
+   "mfe": 0.670473204950591,
    "mae": 0.4546887251963856
   }
  },
@@ -76960,7 +76962,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6414243253038959,
+   "mfe": 0.8683898557960393,
    "mae": 0.4934033271568383
   }
  },
@@ -77003,8 +77005,53 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.40987826639595765,
+   "mfe": 0.6909376490674708,
    "mae": 0.4567214968412185
+  }
+ },
+ {
+  "uid": "WLD-SHORT-1798414026566",
+  "id": "WLD",
+  "name": "Worldcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 70,
+  "at": 1798414026566,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (40th percentile)",
+   "Volume 3.3x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.003580298768859053,
+   "rsi": 32.0140678128855,
+   "rvol": 3.2781920633944286,
+   "bbPct": 0.40350877192982454,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.2469,
+   "stop": 0.2522704481532886,
+   "takeProfit": 0.23347387961677857,
+   "stopDist": 0.00537044815328858,
+   "tpDist": 0.013426120383221449,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1396.531497172614,
+   "unit": "WLD",
+   "notional": 344.8036266519184,
+   "note": "Spot OK",
+   "timeStop": "2026-12-28T11:27:06.566Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.4655104990575384,
+   "mae": 0.2234450395476143
   }
  }
 ]
