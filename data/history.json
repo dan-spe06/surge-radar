@@ -76519,5 +76519,132 @@
    "mfe": 1.3482686091999596,
    "mae": 0.2184941224395172
   }
+ },
+ {
+  "uid": "TAO-LONG-1798403225669",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 46,
+  "at": 1798403225669,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 33% of 5 days)",
+   "Volume 1.8x normal"
+  ],
+  "stats": {
+   "atr1h": 2.549834157650452,
+   "rsi": 59.42496328993979,
+   "rvol": 1.8082754528829599,
+   "bbPct": 0.3333333333333333,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 186.41,
+   "stop": 182.5852487635243,
+   "takeProfit": 195.97187809118918,
+   "stopDist": 3.824751236475678,
+   "tpDist": 9.561878091189195,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.9609118440107713,
+   "unit": "TAO",
+   "notional": 365.53357684204786,
+   "note": "Spot OK",
+   "timeStop": "2026-12-28T08:27:05.669Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.15425839839551492,
+   "mae": 0.03921823688021692
+  }
+ },
+ {
+  "uid": "BNB-LONG-1798403224556",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798403224556,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 26% of 5 days)",
+   "Volatility below average",
+   "Volume 1.6x normal"
+  ],
+  "stats": {
+   "atr1h": 2.3190576387682005,
+   "rsi": 59.03403323090146,
+   "rvol": 1.6138263704686695,
+   "bbPct": 0.2631578947368421,
+   "funding": 0.0000813493448081,
+   "oiChg6h": -0.00003526809641051023
+  },
+  "plan": {
+   "entry": 471.04,
+   "stop": 467.56141354184774,
+   "takeProfit": 479.73646614538075,
+   "stopDist": 3.478586458152301,
+   "tpDist": 8.696466145380752,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.1560481794043804,
+   "unit": "BNB",
+   "notional": 1015.5849344266394,
+   "note": "Needs ~2.0x leverage",
+   "timeStop": "2026-12-28T08:27:04.556Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.008624192717609678,
+   "mae": 0.17823331616409674
+  }
+ },
+ {
+  "uid": "NEAR-LONG-1798403225331",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798403225331,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 37% of 5 days)",
+   "Volume 3.3x normal"
+  ],
+  "stats": {
+   "atr1h": 0.024230850356197892,
+   "rsi": 52.78742945902745,
+   "rvol": 3.3396656958963744,
+   "bbPct": 0.3684210526315789,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.235,
+   "stop": 2.198653724465703,
+   "takeProfit": 2.325865688835742,
+   "stopDist": 0.03634627553429684,
+   "tpDist": 0.0908656888357421,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 206.34851548745064,
+   "unit": "NEAR",
+   "notional": 461.18893211445214,
+   "note": "Spot OK",
+   "timeStop": "2026-12-28T08:27:05.331Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1100525415933071,
+   "mae": 0.16507881238995456
+  }
  }
 ]
