@@ -77465,5 +77465,47 @@
    "mfe": 0.03192512118246703,
    "mae": 0.6704275448319437
   }
+ },
+ {
+  "uid": "ADA-SHORT-1798471716666",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 41,
+  "at": 1798471716666,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (46th percentile)",
+   "Volume 2.1x normal"
+  ],
+  "stats": {
+   "atr1h": 0.001101742182296566,
+   "rsi": 40.44338855997105,
+   "rvol": 2.092519153575197,
+   "bbPct": 0.45614035087719296,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1231,
+   "stop": 0.12475261327344485,
+   "takeProfit": 0.11896846681638788,
+   "stopDist": 0.001652613273444849,
+   "tpDist": 0.004131533183612123,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4538.266828975878,
+   "unit": "ADA",
+   "notional": 558.6606466469306,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-29T03:28:36.666Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.30255112193172545,
+   "mae": 0
+  }
  }
 ]
