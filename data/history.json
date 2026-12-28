@@ -77555,8 +77555,93 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3958650562781771,
+   "mfe": 0.8577076219360428,
    "mae": 0.26391003751878167
+  }
+ },
+ {
+  "uid": "HYPE-SHORT-1798491430518",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 41,
+  "at": 1798491430518,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (41th percentile)",
+   "Volume 2.0x normal",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.6187958168460985,
+   "rsi": 39.6779262996038,
+   "rvol": 2.0151109757710866,
+   "bbPct": 0.4107142857142857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 67.928,
+   "stop": 68.85619372526915,
+   "takeProfit": 65.60751568682713,
+   "stopDist": 0.9281937252691478,
+   "tpDist": 2.3204843131728694,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 8.080209762057192,
+   "unit": "HYPE",
+   "notional": 548.8724887170209,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-29T08:57:10.518Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2154722603215282,
+   "mae": 0.14005696920900176
+  }
+ },
+ {
+  "uid": "TAO-SHORT-1798491431277",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 43,
+  "at": 1798491431277,
+  "factors": [
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 3.2x normal"
+  ],
+  "stats": {
+   "atr1h": 2.1981893939823847,
+   "rsi": 38.10970959071473,
+   "rvol": 3.218183001501925,
+   "bbPct": 0.017857142857142856,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 175.5,
+   "stop": 178.7972840909736,
+   "takeProfit": 167.25678977256607,
+   "stopDist": 3.297284090973577,
+   "tpDist": 8.243210227433943,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.274599274151565,
+   "unit": "TAO",
+   "notional": 399.1921726135996,
+   "note": "Spot OK",
+   "timeStop": "2026-12-29T08:57:11.277Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.16073834870671092,
+   "mae": 0
   }
  }
 ]
