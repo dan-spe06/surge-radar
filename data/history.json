@@ -78629,5 +78629,48 @@
    "mfe": 0.34757523106129856,
    "mae": 0.7646655083348322
   }
+ },
+ {
+  "uid": "SOL-SHORT-1798557650573",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798557650573,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 23% of 5 days)",
+   "Volatility below average",
+   "Volume 1.9x normal"
+  ],
+  "stats": {
+   "atr1h": 0.44672868446175756,
+   "rsi": 48.762705325846206,
+   "rvol": 1.9415227092937124,
+   "bbPct": 0.22807017543859648,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 59.59,
+   "stop": 60.26009302669264,
+   "takeProfit": 57.91476743326841,
+   "stopDist": 0.6700930266926364,
+   "tpDist": 1.6752325667315908,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11.192475822375869,
+   "unit": "SOL",
+   "notional": 666.9596342553781,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-30T03:20:50.573Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.10446310767550852,
+   "mae": 0.16415631206151188
+  }
  }
 ]
