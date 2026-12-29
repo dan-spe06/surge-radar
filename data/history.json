@@ -77784,7 +77784,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 1.4596652144169708,
-   "mae": 0.3649163036042448
+   "mae": 0.5473744554063714
   }
  },
  {
@@ -77827,7 +77827,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 2.306871722955071,
-   "mae": 0.5520335056876859
+   "mae": 0.637306974045946
   }
  },
  {
@@ -78268,7 +78268,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5062926838159744,
+   "mfe": 0.5136166506812676,
    "mae": 0.6475137885005577
   }
  },
@@ -78355,8 +78355,95 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9955670998488605,
+   "mfe": 1.096811211697893,
    "mae": 0.6580867270187405
+  }
+ },
+ {
+  "uid": "HYPE-SHORT-1798542023287",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 56,
+  "at": 1798542023287,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 3.3x normal",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.5163784286230628,
+   "rsi": 40.58458778116946,
+   "rvol": 3.2825506099748103,
+   "bbPct": 0.6140350877192983,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 68.049,
+   "stop": 68.8235676429346,
+   "takeProfit": 66.11258089266352,
+   "stopDist": 0.7745676429345942,
+   "tpDist": 1.9364191073364856,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.68282120795138,
+   "unit": "HYPE",
+   "notional": 658.9063003798835,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2026-12-29T23:00:23.287Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0568058844199958,
+   "mae": 0.019365642415885145
+  }
+ },
+ {
+  "uid": "TAO-SHORT-1798542023973",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798542023973,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 23% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 2.0153594997184068,
+   "rsi": 41.3405824923884,
+   "rvol": 0.4228115445258615,
+   "bbPct": 0.22807017543859648,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 175.12,
+   "stop": 178.1430392495776,
+   "takeProfit": 167.562401876056,
+   "stopDist": 3.02303924957761,
+   "tpDist": 7.557598123944025,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.4809469480252124,
+   "unit": "TAO",
+   "notional": 434.4634295381752,
+   "note": "Spot OK",
+   "timeStop": "2026-12-29T23:00:23.973Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
   }
  }
 ]
