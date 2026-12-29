@@ -77776,7 +77776,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.3649163036042364,
-   "mae": 0.18245815180212663
+   "mae": 0.3040969196702026
   }
  },
  {
@@ -77818,7 +77818,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.6417950513279684,
+   "mfe": 0.7450208288142928,
    "mae": 0.06732115923019595
   }
  },
@@ -77907,6 +77907,91 @@
    "r": null,
    "mfe": 0.2851148721187103,
    "mae": 0.28087524576750056
+  }
+ },
+ {
+  "uid": "BTC-LONG-1798502971140",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 41,
+  "at": 1798502971140,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (40th percentile)",
+   "Volume 2.7x normal",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 360.72084084368214,
+   "rsi": 55.48579080816608,
+   "rvol": 2.6949452344830243,
+   "bbPct": 0.40350877192982454,
+   "funding": 0.0000410812676612,
+   "oiChg6h": -0.013334368487209744
+  },
+  "plan": {
+   "entry": 48957.8,
+   "stop": 48416.71873873448,
+   "takeProfit": 50310.50315316381,
+   "stopDist": 541.0812612655232,
+   "tpDist": 1352.7031531638079,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.013861134245267363,
+   "unit": "BTC",
+   "notional": 678.6106381529505,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-29T12:09:31.140Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.35521466692537956,
+   "mae": 0.02957041972323704
+  }
+ },
+ {
+  "uid": "UNI-LONG-1798502971756",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 55,
+  "at": 1798502971756,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (58th percentile)",
+   "Volume 3.3x normal"
+  ],
+  "stats": {
+   "atr1h": 0.06204779975654608,
+   "rsi": 61.55386497029958,
+   "rvol": 3.2797839093857806,
+   "bbPct": 0.5789473684210527,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.594,
+   "stop": 4.500928300365181,
+   "takeProfit": 4.826679249087048,
+   "stopDist": 0.09307169963481912,
+   "tpDist": 0.2326792490870478,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 80.58303468645553,
+   "unit": "UNI",
+   "notional": 370.19846134957675,
+   "note": "Spot OK",
+   "timeStop": "2026-12-29T12:09:31.756Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.64466427749164,
+   "mae": 0
   }
  }
 ]
