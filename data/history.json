@@ -78267,5 +78267,92 @@
    "mfe": 0.4375600716955588,
    "mae": 0.44094036409492915
   }
+ },
+ {
+  "uid": "XRP-SHORT-1798532394905",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 53,
+  "at": 1798532394905,
+  "factors": [
+   "Volatility squeeze active",
+   "Range moderately tight (53th percentile)",
+   "Volatility below average",
+   "Volume 3.4x normal",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.005612877954076749,
+   "rsi": 33.60600883498407,
+   "rvol": 3.420525978486231,
+   "bbPct": 0.5263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.7594,
+   "stop": 0.767819316931115,
+   "takeProfit": 0.7383517076722121,
+   "stopDist": 0.008419316931115122,
+   "tpDist": 0.021048292327787807,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 890.8086085086525,
+   "unit": "XRP",
+   "notional": 676.4800573014707,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-29T20:19:54.905Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14252937736138188,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1798532395089",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 51,
+  "at": 1798532395089,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 39% of 5 days)",
+   "Volatility below average",
+   "Volume 2.1x normal"
+  ],
+  "stats": {
+   "atr1h": 0.00039508470437908845,
+   "rsi": 37.641088200874634,
+   "rvol": 2.124133851527866,
+   "bbPct": 0.38596491228070173,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04684,
+   "stop": 0.04743262705656863,
+   "takeProfit": 0.04535843235857842,
+   "stopDist": 0.0005926270565686327,
+   "tpDist": 0.0014815676414215817,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 12655.513981129578,
+   "unit": "DOGE",
+   "notional": 592.7842748761094,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-29T20:19:55.089Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.050622055924522104,
+   "mae": 0.050622055924522104
+  }
  }
 ]
