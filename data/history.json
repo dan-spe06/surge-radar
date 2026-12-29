@@ -77781,7 +77781,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9122907590105993,
+   "mfe": 1.1555682947467683,
    "mae": 0.3649163036042448
   }
  },
@@ -77868,7 +77868,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.4328721512214189,
+   "mfe": 1.495358305184461,
    "mae": 0.5117400540076539
   }
  },
@@ -77996,7 +77996,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.5257054567302188,
+   "mfe": 1.697615930727991,
    "mae": 0.2256324971220745
   }
  },
@@ -78041,6 +78041,93 @@
    "r": null,
    "mfe": 1.6076360218434416,
    "mae": 0.20663702080249885
+  }
+ },
+ {
+  "uid": "LINK-LONG-1798514372292",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 68,
+  "at": 1798514372292,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (60th percentile)",
+   "Volume 3.4x normal",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.07239737250214422,
+   "rsi": 59.15695594435493,
+   "rvol": 3.4226873141105023,
+   "bbPct": 0.5964912280701754,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 7.642,
+   "stop": 7.533403941246784,
+   "takeProfit": 7.913490146883041,
+   "stopDist": 0.10859605875321632,
+   "tpDist": 0.2714901468830408,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 69.06327988425151,
+   "unit": "LINK",
+   "notional": 527.7815848754501,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-29T15:19:32.292Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.027625311953693475,
+   "mae": 0.174960309040105
+  }
+ },
+ {
+  "uid": "HBAR-LONG-1798514373042",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 59,
+  "at": 1798514373042,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 1.6x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00045760648720424537,
+   "rsi": 63.59866211850616,
+   "rvol": 1.6343395698472298,
+   "bbPct": 0.6491228070175439,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04614,
+   "stop": 0.045453590269193635,
+   "takeProfit": 0.04785602432701592,
+   "stopDist": 0.000686409730806368,
+   "tpDist": 0.00171602432701592,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10926.418527297516,
+   "unit": "HBAR",
+   "notional": 504.1449508495074,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2026-12-29T15:19:33.042Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07284279018198553,
+   "mae": 0.14568558036397106
   }
  }
 ]
