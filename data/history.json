@@ -78767,5 +78767,47 @@
    "mfe": 0.12783722945793294,
    "mae": 0.09942895624505559
   }
+ },
+ {
+  "uid": "TAO-SHORT-1798576280343",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 42,
+  "at": 1798576280343,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (42th percentile)",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.01977134587588,
+   "rsi": 38.045423694244604,
+   "rvol": 0.25035211798264567,
+   "bbPct": 0.42105263157894735,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 173.3,
+   "stop": 176.32965701881383,
+   "takeProfit": 165.72585745296547,
+   "stopDist": 3.02965701881382,
+   "tpDist": 7.57414254703455,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.4755277423899362,
+   "unit": "TAO",
+   "notional": 429.00895775617596,
+   "note": "Spot OK",
+   "timeStop": "2026-12-30T08:31:20.343Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.07591618409995467
+  }
  }
 ]
