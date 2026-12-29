@@ -78270,7 +78270,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5136166506812676,
+   "mfe": 0.5785933823579444,
    "mae": 0.6475137885005577
   }
  },
@@ -78446,6 +78446,50 @@
    "r": null,
    "mfe": 0.24147883627446004,
    "mae": 0.0727744438087392
+  }
+ },
+ {
+  "uid": "BNB-SHORT-1798543220410",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798543220410,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 37% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 2.5768583309860005,
+   "rsi": 43.016832814679695,
+   "rvol": 0.5263104958519284,
+   "bbPct": 0.3684210526315789,
+   "funding": 0.0000586309889806,
+   "oiChg6h": -0.03132143468097179
+  },
+  "plan": {
+   "entry": 459.31,
+   "stop": 463.17528749647903,
+   "takeProfit": 449.6467812588025,
+   "stopDist": 3.8652874964790005,
+   "tpDist": 9.6632187411975,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.9403472592483642,
+   "unit": "BNB",
+   "notional": 891.2208996453661,
+   "note": "Needs ~1.8x leverage",
+   "timeStop": "2026-12-29T23:20:20.410Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.08796240908591937,
+   "mae": 0.015522778073987503
   }
  }
 ]
