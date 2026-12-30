@@ -79718,5 +79718,49 @@
    "mfe": 1.1092791432703637,
    "mae": 0.2963722901867331
   }
+ },
+ {
+  "uid": "TRX-LONG-1798644778631",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 54,
+  "at": 1798644778631,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned",
+   "High-impact news ≤4h: FOMC Meeting Minutes"
+  ],
+  "stats": {
+   "atr1h": 0.0005792284425120583,
+   "rsi": 59.56761836106931,
+   "rvol": 0.5091164168778125,
+   "bbPct": 0.05263157894736842,
+   "funding": 0.0000407258055693,
+   "oiChg6h": 0.004974815403609055
+  },
+  "plan": {
+   "entry": 0.28676,
+   "stop": 0.28589115733623194,
+   "takeProfit": 0.2889321066594202,
+   "stopDist": 0.0008688426637680875,
+   "tpDist": 0.0021721066594202186,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 8632.172788883569,
+   "unit": "TRX",
+   "notional": 2475.3618689402524,
+   "note": "Needs ~5.0x leverage",
+   "timeStop": "2026-12-31T03:32:58.631Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1266052009036245,
+   "mae": 0.05754781859255079
+  }
  }
 ]
