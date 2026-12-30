@@ -78951,5 +78951,91 @@
    "mfe": 0.05204177759851995,
    "mae": 0.7632794047782566
   }
+ },
+ {
+  "uid": "HBAR-SHORT-1798596719661",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 46,
+  "at": 1798596719661,
+  "factors": [
+   "Range tight (bottom 7% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0003845774854760041,
+   "rsi": 35.92560423254699,
+   "rvol": 0.8103594312829775,
+   "bbPct": 0.07017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04457,
+   "stop": 0.045146866228214004,
+   "takeProfit": 0.04312783442946498,
+   "stopDist": 0.0005768662282140062,
+   "tpDist": 0.0014421655705350155,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 13001.281117149478,
+   "unit": "HBAR",
+   "notional": 579.4670993913522,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-30T14:11:59.661Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.15601537340579338
+  }
+ },
+ {
+  "uid": "SUI-SHORT-1798596719476",
+  "id": "SUI",
+  "name": "Sui",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798596719476,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.005134055109480296,
+   "rsi": 42.8361085381169,
+   "rvol": 0.3307780668004896,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.548,
+   "stop": 0.5557010826642205,
+   "takeProfit": 0.5287472933394489,
+   "stopDist": 0.007701082664220444,
+   "tpDist": 0.019252706660551108,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 973.8890396340397,
+   "unit": "SUI",
+   "notional": 533.6911937194538,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-30T14:11:59.476Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.025970374390252616,
+   "mae": 0.18179262073168181
+  }
  }
 ]
