@@ -79782,5 +79782,133 @@
    "mfe": 0.1266052009036245,
    "mae": 1.001332043510537
   }
+ },
+ {
+  "uid": "HBAR-SHORT-1798661615721",
+  "id": "HBAR",
+  "name": "Hedera",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 66,
+  "at": 1798661615721,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 39% of 5 days)",
+   "Volume 6.1x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0004586382446047539,
+   "rsi": 39.62188694871935,
+   "rvol": 6.121901394760695,
+   "bbPct": 0.38596491228070173,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04416,
+   "stop": 0.04484795736690713,
+   "takeProfit": 0.04244010658273217,
+   "stopDist": 0.0006879573669071309,
+   "tpDist": 0.0017198934172678272,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10901.838341695444,
+   "unit": "HBAR",
+   "notional": 481.4251811692708,
+   "note": "Spot OK",
+   "timeStop": "2026-12-31T08:13:35.721Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.058143137822373334,
+   "mae": 0.5232882404013802
+  }
+ },
+ {
+  "uid": "XLM-SHORT-1798661615385",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 56,
+  "at": 1798661615385,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 2.8x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00098383812462262,
+   "rsi": 29.035302417128605,
+   "rvol": 2.829494748805501,
+   "bbPct": 0.8947368421052632,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.10642,
+   "stop": 0.10789575718693394,
+   "takeProfit": 0.10273060703266518,
+   "stopDist": 0.00147575718693393,
+   "tpDist": 0.0036893929673348248,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 5082.136862624527,
+   "unit": "XLM",
+   "notional": 540.8410049205021,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-31T08:13:35.385Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.033880912417493116,
+   "mae": 0.26427111685647636
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1798661615010",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 42,
+  "at": 1798661615010,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (54th percentile)",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00519313097735027,
+   "rsi": 35.27183800489941,
+   "rvol": 0.8455671237131909,
+   "bbPct": 0.543859649122807,
+   "funding": -0.0000058794450898,
+   "oiChg6h": -0.0257090956010539
+  },
+  "plan": {
+   "entry": 0.744,
+   "stop": 0.7517896964660254,
+   "takeProfit": 0.7245257588349365,
+   "stopDist": 0.0077896964660254045,
+   "tpDist": 0.01947424116506351,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 962.8103011087903,
+   "unit": "XRP",
+   "notional": 716.33086402494,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-31T08:13:35.010Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0513498827257965,
+   "mae": 0.16688711885885288
+  }
  }
 ]
