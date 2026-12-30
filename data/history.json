@@ -79820,10 +79820,12 @@
    "timeStop": "2026-12-31T08:13:35.721Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798668000000,
+   "exit": 0.04484795736690713,
    "mfe": 0.3197872580230634,
-   "mae": 0.683181869412922
+   "mae": 2.0931529616055307
   }
  },
  {
@@ -79863,10 +79865,12 @@
    "timeStop": "2026-12-31T08:13:35.385Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798668000000,
+   "exit": 0.10789575718693394,
    "mfe": 0.31170439424097235,
-   "mae": 0.7928133505694291
+   "mae": 1.7482550807428365
   }
  },
  {
@@ -79905,10 +79909,12 @@
    "timeStop": "2026-12-31T08:13:35.010Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798668000000,
+   "exit": 0.7517896964660254,
    "mfe": 0.5648487099838185,
-   "mae": 0.7959231822499312
+   "mae": 2.1566950744836952
   }
  },
  {
@@ -79992,10 +79998,12 @@
    "timeStop": "2026-12-31T09:03:35.742Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798668000000,
+   "exit": 39.74909849330143,
    "mfe": 0.17053987838880594,
-   "mae": 0.9592868159370447
+   "mae": 1.6627638142908956
   }
  },
  {
@@ -80037,7 +80045,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4427505011929674,
+   "mfe": 0.8191818344857248,
    "mae": 0.20175972206261084
   }
  },
@@ -80079,8 +80087,182 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.35185335778261967,
+   "mfe": 0.7388920513434973,
    "mae": 0.6597250458424129
+  }
+ },
+ {
+  "uid": "HYPE-LONG-1798668838664",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 68,
+  "at": 1798668838664,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 39% of 5 days)",
+   "Volume 2.5x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.757924611030624,
+   "rsi": 56.560917777635865,
+   "rvol": 2.4967344659293844,
+   "bbPct": 0.38596491228070173,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 66.139,
+   "stop": 65.00211308345406,
+   "takeProfit": 68.98121729136484,
+   "stopDist": 1.136886916545936,
+   "tpDist": 2.8422172913648405,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 6.5969621875729985,
+   "unit": "HYPE",
+   "notional": 436.3164821238905,
+   "note": "Spot OK",
+   "timeStop": "2026-12-31T10:13:58.664Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09587585045940206,
+   "mae": 0.7239066507163379
+  }
+ },
+ {
+  "uid": "BTC-LONG-1798668838299",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1798668838299,
+  "factors": [
+   "Volume 7.6x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 443.6912287480844,
+   "rsi": 68.34945226471363,
+   "rvol": 7.615902805791521,
+   "bbPct": 0.8947368421052632,
+   "funding": 0.000046327023978,
+   "oiChg6h": -0.007950064975702255
+  },
+  "plan": {
+   "entry": 49783.7,
+   "stop": 49118.16315687787,
+   "takeProfit": 51447.54210780531,
+   "stopDist": 665.5368431221266,
+   "tpDist": 1663.8421078053166,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.011269098138604092,
+   "unit": "BTC",
+   "notional": 561.0174010028245,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-31T10:13:58.299Z"
+  },
+  "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798668000000,
+   "exit": 49118.16315687787,
+   "mfe": 0.32500079031734636,
+   "mae": 1.4715939622598375
+  }
+ },
+ {
+  "uid": "BNB-LONG-1798668838320",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1798668838320,
+  "factors": [
+   "Volume 5.3x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 3.110737031774488,
+   "rsi": 63.20136425649175,
+   "rvol": 5.310986281858374,
+   "bbPct": 0.9122807017543859,
+   "funding": -0.0001008704585622,
+   "oiChg6h": 0.013596777552495753
+  },
+  "plan": {
+   "entry": 464.26,
+   "stop": 459.59389445233825,
+   "takeProfit": 475.9252638691543,
+   "stopDist": 4.666105547661732,
+   "tpDist": 11.66526386915433,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.6073361228955445,
+   "unit": "BNB",
+   "notional": 746.2218684154855,
+   "note": "Needs ~1.5x leverage",
+   "timeStop": "2026-12-31T10:13:58.320Z"
+  },
+  "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798668000000,
+   "exit": 459.59389445233825,
+   "mfe": 0.31289476525700716,
+   "mae": 1.260151520350106
+  }
+ },
+ {
+  "uid": "ZEC-LONG-1798668838673",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1798668838673,
+  "factors": [
+   "Volume 4.3x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 21.350105838451324,
+   "rsi": 73.60055580076008,
+   "rvol": 4.322654885148032,
+   "bbPct": 0.7017543859649122,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 981.76,
+   "stop": 949.734841242323,
+   "takeProfit": 1061.8228968941924,
+   "stopDist": 32.025158757676984,
+   "tpDist": 80.06289689419246,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.23419087651523726,
+   "unit": "ZEC",
+   "notional": 229.91923492759932,
+   "note": "Spot OK",
+   "timeStop": "2026-12-31T10:13:58.673Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.30850744799607244,
+   "mae": 0.6466790736840763
   }
  }
 ]
