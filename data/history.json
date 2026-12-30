@@ -80264,5 +80264,49 @@
    "mfe": 0.3906303820274155,
    "mae": 0.6466790736840763
   }
+ },
+ {
+  "uid": "PI-LONG-1798672440533",
+  "id": "PI",
+  "name": "Pi Network",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 74,
+  "at": 1798672440533,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 25% of 5 days)",
+   "Volume 3.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0005223433024645852,
+   "rsi": 76.95066771680916,
+   "rvol": 3.3643479573082864,
+   "bbPct": 0.24561403508771928,
+   "funding": 0.00005,
+   "oiChg6h": 0.037538740632375854
+  },
+  "plan": {
+   "entry": 0.05647,
+   "stop": 0.05568648504630312,
+   "takeProfit": 0.058428787384242196,
+   "stopDist": 0.0007835149536968777,
+   "tpDist": 0.001958787384242194,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9572.248703885698,
+   "unit": "PI",
+   "notional": 540.5448843084254,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-31T11:14:00.533Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.6764389084079261,
+   "mae": 0.9316988738448765
+  }
  }
 ]
