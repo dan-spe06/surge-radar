@@ -79275,7 +79275,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3209542803604872,
+   "mfe": 0.40310329259561195,
    "mae": 0.301849858910441
   }
  },
@@ -79319,6 +79319,220 @@
    "r": null,
    "mfe": 0.21687636292672613,
    "mae": 0.4960915837961677
+  }
+ },
+ {
+  "uid": "SOL-LONG-1798608719654",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 51,
+  "at": 1798608719654,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 14% of 5 days)",
+   "Volume 9.4x normal",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.513484214362009,
+   "rsi": 62.24420146527288,
+   "rvol": 9.354820513197737,
+   "bbPct": 0.14035087719298245,
+   "funding": 0.0001,
+   "oiChg6h": 0.03308727992889568
+  },
+  "plan": {
+   "entry": 60.24,
+   "stop": 59.46977367845699,
+   "takeProfit": 62.16556580385753,
+   "stopDist": 0.7702263215430134,
+   "tpDist": 1.9255658038575336,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9.737397684585831,
+   "unit": "SOL",
+   "notional": 586.5808365194505,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-30T17:31:59.654Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.06491598456390185,
+   "mae": 0.038949590738344794
+  }
+ },
+ {
+  "uid": "BCH-LONG-1798608720124",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 51,
+  "at": 1798608720124,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volume 3.6x normal",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 1.5731828288199148,
+   "rsi": 59.6226099482286,
+   "rvol": 3.5775923224458865,
+   "bbPct": 0.17543859649122806,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 182.82,
+   "stop": 180.46022575677011,
+   "takeProfit": 188.71943560807466,
+   "stopDist": 2.359774243229872,
+   "tpDist": 5.89943560807468,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3.178270133898315,
+   "unit": "BCH",
+   "notional": 581.0513458792899,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-30T17:32:00.124Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.008475387023733176,
+   "mae": 0
+  }
+ },
+ {
+  "uid": "XRP-LONG-1798608719634",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 57,
+  "at": 1798608719634,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Volume 3.2x normal"
+  ],
+  "stats": {
+   "atr1h": 0.005554823278536361,
+   "rsi": 56.691082992920556,
+   "rvol": 3.1737460805981565,
+   "bbPct": 0.05263157894736842,
+   "funding": 0.0000631603167084,
+   "oiChg6h": 0.013392261170420427
+  },
+  "plan": {
+   "entry": 0.7596,
+   "stop": 0.7512677650821955,
+   "takeProfit": 0.7804305872945114,
+   "stopDist": 0.008332234917804542,
+   "tpDist": 0.020830587294511354,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 900.1186445156269,
+   "unit": "XRP",
+   "notional": 683.7301223740702,
+   "note": "Needs ~1.4x leverage",
+   "timeStop": "2026-12-30T17:31:59.634Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13201740119562408,
+   "mae": 0.012001581926887028
+  }
+ },
+ {
+  "uid": "DOGE-LONG-1798608719878",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 57,
+  "at": 1798608719878,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Volume 3.6x normal"
+  ],
+  "stats": {
+   "atr1h": 0.000419574604384386,
+   "rsi": 55.31986584380887,
+   "rvol": 3.599591607613661,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04673,
+   "stop": 0.04610063809342342,
+   "takeProfit": 0.048303404766441446,
+   "stopDist": 0.0006293619065765789,
+   "tpDist": 0.0015734047664414472,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 11916.831828599752,
+   "unit": "DOGE",
+   "notional": 556.8735513504664,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2026-12-30T17:31:59.878Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.07944554552400063,
+   "mae": 0.015889109104804535
+  }
+ },
+ {
+  "uid": "ETH-LONG-1798608719631",
+  "id": "ETH",
+  "name": "Ethereum",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 51,
+  "at": 1798608719631,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 9% of 5 days)",
+   "Volume 5.6x normal"
+  ],
+  "stats": {
+   "atr1h": 13.142940296876926,
+   "rsi": 66.57940041387295,
+   "rvol": 5.561253115144229,
+   "bbPct": 0.08771929824561403,
+   "funding": 0.000028580894197,
+   "oiChg6h": -0.0007928088143832245
+  },
+  "plan": {
+   "entry": 1573.82,
+   "stop": 1554.1055895546845,
+   "takeProfit": 1623.1060261132884,
+   "stopDist": 19.714410445315387,
+   "tpDist": 49.28602611328847,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.3804323756372932,
+   "unit": "ETH",
+   "notional": 598.7320814254848,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2026-12-30T17:31:59.631Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2637664471085256,
+   "mae": 0.0010144863350318592
   }
  }
 ]
