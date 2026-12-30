@@ -80308,5 +80308,49 @@
    "mfe": 0.6764389084079261,
    "mae": 0.9316988738448765
   }
+ },
+ {
+  "uid": "WLD-LONG-1798673040071",
+  "id": "WLD",
+  "name": "Worldcoin",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 60,
+  "at": 1798673040071,
+  "factors": [
+   "Range tight (bottom 39% of 5 days)",
+   "Volume 4.4x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.004359112126581463,
+   "rsi": 66.26531754671802,
+   "rvol": 4.408913146340123,
+   "bbPct": 0.38596491228070173,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.2581,
+   "stop": 0.2515613318101278,
+   "takeProfit": 0.27444667047468047,
+   "stopDist": 0.006538668189872195,
+   "tpDist": 0.01634667047468049,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1147.022571296219,
+   "unit": "WLD",
+   "notional": 296.04652565155413,
+   "note": "Spot OK",
+   "timeStop": "2026-12-31T11:24:00.071Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.4435153942345401,
+   "mae": 0.2599917828271398
+  }
  }
 ]
