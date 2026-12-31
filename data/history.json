@@ -80712,5 +80712,90 @@
    "mfe": 0.3036526250514602,
    "mae": 0.6832184063656932
   }
+ },
+ {
+  "uid": "TRX-LONG-1798708485488",
+  "id": "TRX",
+  "name": "TRON",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1798708485488,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volatility below average",
+   "Volume 4.9x normal"
+  ],
+  "stats": {
+   "atr1h": 0.0006643493538358967,
+   "rsi": 51.68856312022625,
+   "rvol": 4.8887134114385535,
+   "bbPct": 0.17543859649122806,
+   "funding": 0.0000432902555251,
+   "oiChg6h": 0.0012118957195541096
+  },
+  "plan": {
+   "entry": 0.28649,
+   "stop": 0.2854934759692462,
+   "takeProfit": 0.28898131007688466,
+   "stopDist": 0.0009965240307538452,
+   "tpDist": 0.002491310076884613,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7526.160703145753,
+   "unit": "TRX",
+   "notional": 2156.169779844227,
+   "note": "Needs ~4.3x leverage",
+   "timeStop": "2026-12-31T21:14:45.488Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1505232140628985,
+   "mae": 0.31108130906339043
+  }
+ },
+ {
+  "uid": "VVV-LONG-1798708486491",
+  "id": "VVV",
+  "name": "Venice Token",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 49,
+  "at": 1798708486491,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (44th percentile)",
+   "Volume 2.1x normal"
+  ],
+  "stats": {
+   "atr1h": 0.6618075513374302,
+   "rsi": 55.02232623426697,
+   "rvol": 2.0793029813456565,
+   "bbPct": 0.43859649122807015,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 36.72,
+   "stop": 35.72728867299385,
+   "takeProfit": 39.20177831751536,
+   "stopDist": 0.9927113270061453,
+   "tpDist": 2.481778317515363,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7.555066408498401,
+   "unit": "VVV",
+   "notional": 277.4220385200613,
+   "note": "Spot OK",
+   "timeStop": "2026-12-31T21:14:46.491Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.0604405312679895,
+   "mae": 0.17124817192596548
+  }
  }
 ]
