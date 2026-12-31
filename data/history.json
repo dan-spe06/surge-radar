@@ -80045,7 +80045,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2796797186378956,
+   "mfe": 1.5178682794062581,
    "mae": 0.20175972206261084
   }
  },
@@ -80087,7 +80087,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7388920513434973,
+   "mfe": 1.090745409126117,
    "mae": 0.6597250458424129
   }
  },
@@ -80131,7 +80131,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5295161649225294,
+   "mfe": 0.7538128793000074,
    "mae": 0.7239066507163379
   }
  },
@@ -80349,7 +80349,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4435153942345401,
+   "mfe": 0.5658644685061318,
    "mae": 0.2752854171110962
   }
  },
@@ -80436,7 +80436,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5018305861870884,
+   "mfe": 1.0445999833525896,
    "mae": 0.07043236297362189
   }
  },
@@ -80480,8 +80480,51 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.08960291148561089,
+   "mfe": 0.6107368259278905,
    "mae": 0.4408294182995167
+  }
+ },
+ {
+  "uid": "SOL-LONG-1798677238455",
+  "id": "SOL",
+  "name": "Solana",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1798677238455,
+  "factors": [
+   "Volume 8.6x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.6196595708167928,
+   "rsi": 64.60232706492751,
+   "rvol": 8.639914788557743,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 61,
+   "stop": 60.07051064377481,
+   "takeProfit": 63.323723390562975,
+   "stopDist": 0.9294893562251891,
+   "tpDist": 2.323723390562973,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 8.068946620818497,
+   "unit": "SOL",
+   "notional": 492.20574386992837,
+   "note": "Spot OK",
+   "timeStop": "2026-12-31T12:33:58.455Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1291031459330932,
+   "mae": 0.10758595494424815
   }
  }
 ]
