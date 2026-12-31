@@ -80618,5 +80618,49 @@
    "mfe": 0.2064023161081224,
    "mae": 0.9505369820769017
   }
+ },
+ {
+  "uid": "ALGO-LONG-1798686239981",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 82,
+  "at": 1798686239981,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 23% of 5 days)",
+   "Volume 3.5x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.002383220951128451,
+   "rsi": 66.09427305032253,
+   "rvol": 3.5443781933468284,
+   "bbPct": 0.22807017543859648,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.12251,
+   "stop": 0.11893516857330731,
+   "takeProfit": 0.13144707856673168,
+   "stopDist": 0.0035748314266926765,
+   "tpDist": 0.00893707856673169,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2098.0010257263425,
+   "unit": "ALGO",
+   "notional": 257.0261056617342,
+   "note": "Spot OK",
+   "timeStop": "2026-12-31T15:03:59.981Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.06433869812227673,
+   "mae": 0.15944807795519844
+  }
  }
 ]
