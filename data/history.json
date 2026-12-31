@@ -80990,5 +80990,50 @@
    "mfe": 0.1998829123140549,
    "mae": 0.9994145615704496
   }
+ },
+ {
+  "uid": "PI-LONG-1798755944922",
+  "id": "PI",
+  "name": "Pi Network",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 72,
+  "at": 1798755944922,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 3.6x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00063744543374493,
+   "rsi": 76.19380294325616,
+   "rvol": 3.6266091014429596,
+   "bbPct": 0.7894736842105263,
+   "funding": 0.00005,
+   "oiChg6h": 0.035526521064210115
+  },
+  "plan": {
+   "entry": 0.05884,
+   "stop": 0.05788383184938261,
+   "takeProfit": 0.06123042037654349,
+   "stopDist": 0.0009561681506173949,
+   "tpDist": 0.0023904203765434872,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7843.808638843777,
+   "unit": "PI",
+   "notional": 461.52970030956783,
+   "note": "Spot OK",
+   "timeStop": "2027-01-01T10:25:44.922Z"
+  },
+  "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798755300000,
+   "exit": 0.05788383184938261,
+   "mfe": 0.0313752345553702,
+   "mae": 1.1713420900673404
+  }
  }
 ]
