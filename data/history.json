@@ -80089,7 +80089,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.5129694384652606,
+   "mfe": 1.5569511081880871,
    "mae": 0.6597250458424129
   }
  },
@@ -80133,7 +80133,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 2.0758441016896363,
+   "mfe": 2.425043300151839,
    "mae": 0.7239066507163379
   }
  },
@@ -80529,6 +80529,92 @@
    "r": null,
    "mfe": 1.2372384818588347,
    "mae": 0.10758595494424815
+  }
+ },
+ {
+  "uid": "LINK-LONG-1798680238504",
+  "id": "LINK",
+  "name": "Chainlink",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 50,
+  "at": 1798680238504,
+  "factors": [
+   "Volume 6.6x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.09664755077897788,
+   "rsi": 75.99767469417276,
+   "rvol": 6.627265193364955,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 7.919,
+   "stop": 7.774028673831533,
+   "takeProfit": 8.281428315421167,
+   "stopDist": 0.1449713261684668,
+   "tpDist": 0.36242831542116705,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 51.73436843148193,
+   "unit": "LINK",
+   "notional": 409.6844636089054,
+   "note": "Spot OK",
+   "timeStop": "2026-12-31T13:23:58.504Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.20693747372592944,
+   "mae": 0.12416248423555522
+  }
+ },
+ {
+  "uid": "XLM-LONG-1798680238557",
+  "id": "XLM",
+  "name": "Stellar",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798680238557,
+  "factors": [
+   "Volume 2.1x normal",
+   "Broke 24h high",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0012273764079305232,
+   "rsi": 64.81586408578406,
+   "rvol": 2.0662064858874274,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.11157,
+   "stop": 0.10972893538810422,
+   "takeProfit": 0.11617266152973946,
+   "stopDist": 0.0018410646118957848,
+   "tpDist": 0.004602661529739462,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 4073.7299231867178,
+   "unit": "XLM",
+   "notional": 454.5060475299421,
+   "note": "Spot OK",
+   "timeStop": "2026-12-31T13:23:58.557Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.2064023161081224,
+   "mae": 0.1303593575419772
   }
  }
 ]
