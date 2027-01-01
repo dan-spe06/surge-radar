@@ -81487,9 +81487,11 @@
    "timeStop": "2027-01-01T22:56:30.398Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.2899486668436433,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1798838100000,
+   "exit": 144.2389315924432,
+   "mfe": 2.5830161248336734,
    "mae": 0.9251737399293012
   }
  },
@@ -81533,7 +81535,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 2.1625724044840173,
-   "mae": 0.4550044009434334
+   "mae": 0.47166360097798127
   }
  },
  {
@@ -81846,9 +81848,11 @@
    "timeStop": "2027-01-02T03:56:49.135Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 1.4702991693535616,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1798838100000,
+   "exit": 47812.97487870708,
+   "mfe": 2.766584201946974,
    "mae": 0.683626965843419
   }
  },
@@ -81934,9 +81938,11 @@
    "timeStop": "2027-01-02T08:17:10.891Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 1.607459976806637,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1798838100000,
+   "exit": 47931.596092181935,
+   "mfe": 3.0684996464765377,
    "mae": 0.07795525611446284
   }
  },
@@ -81979,8 +81985,230 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2442904750561339,
+   "mfe": 1.9241605284373167,
    "mae": 0.1924160528437271
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1798838830593",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 82,
+  "at": 1798838830593,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 32% of 5 days)",
+   "Volume 10.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 379.36507642887983,
+   "rsi": 26.621795111072828,
+   "rvol": 10.058214783185962,
+   "bbPct": 0.3157894736842105,
+   "funding": 0.0000312707499595,
+   "oiChg6h": -0.04262812341091676
+  },
+  "plan": {
+   "entry": 47945.2,
+   "stop": 48514.24761464332,
+   "takeProfit": 46522.580963391694,
+   "stopDist": 569.0476146433198,
+   "tpDist": 1422.6190366082994,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.01317991642000119,
+   "unit": "BTC",
+   "notional": 631.913728740241,
+   "note": "Needs ~1.3x leverage",
+   "timeStop": "2027-01-02T09:27:10.593Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.466041844611237,
+   "mae": 0.9394644424176951
+  }
+ },
+ {
+  "uid": "UNI-SHORT-1798838831373",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 82,
+  "at": 1798838831373,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 23% of 5 days)",
+   "Volume 10.8x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.06054921810904552,
+   "rsi": 32.8157514402934,
+   "rvol": 10.764185873130902,
+   "bbPct": 0.22807017543859648,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.681,
+   "stop": 4.771823827163568,
+   "takeProfit": 4.45394043209108,
+   "stopDist": 0.09082382716356828,
+   "tpDist": 0.2270595679089207,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 82.57744948903054,
+   "unit": "UNI",
+   "notional": 386.545041058152,
+   "note": "Spot OK",
+   "timeStop": "2027-01-02T09:27:11.373Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.38536143094881076,
+   "mae": 0.5064750235327236
+  }
+ },
+ {
+  "uid": "DOGE-SHORT-1798838830973",
+  "id": "DOGE",
+  "name": "Dogecoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 78,
+  "at": 1798838830973,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (42th percentile)",
+   "Volume 23.2x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.00046449416088919105,
+   "rsi": 24.723441872098874,
+   "rvol": 23.2290615129272,
+   "bbPct": 0.42105263157894735,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.04453,
+   "stop": 0.04522674124133379,
+   "takeProfit": 0.04278814689666553,
+   "stopDist": 0.0006967412413337866,
+   "tpDist": 0.0017418531033344664,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 10764.397964504858,
+   "unit": "DOGE",
+   "notional": 479.3386413594013,
+   "note": "Spot OK",
+   "timeStop": "2027-01-02T09:27:10.973Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.40187085734151823,
+   "mae": 0.5884537553929331
+  }
+ },
+ {
+  "uid": "PEPE-SHORT-1798838832099",
+  "id": "PEPE",
+  "name": "Pepe",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 78,
+  "at": 1798838832099,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range moderately tight (44th percentile)",
+   "Volume 9.1x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 4.722592022331282e-8,
+   "rsi": 27.840853567890136,
+   "rvol": 9.115252770941145,
+   "bbPct": 0.43859649122807015,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0000035668,
+   "stop": 0.000003637638880334969,
+   "takeProfit": 0.000003389702799162577,
+   "stopDist": 7.083888033496923e-8,
+   "tpDist": 1.7709720083742307e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 105874061.87866673,
+   "unit": "PEPE",
+   "notional": 377.6316039088285,
+   "note": "Spot OK",
+   "timeStop": "2027-01-02T09:27:12.099Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.4658458722661327,
+   "mae": 0.39102820187187826
+  }
+ },
+ {
+  "uid": "BNB-SHORT-1798838830584",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 74,
+  "at": 1798838830584,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 28% of 5 days)",
+   "Volume 9.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.947618354402555,
+   "rsi": 30.49999418909303,
+   "rvol": 9.023974150992235,
+   "bbPct": 0.2807017543859649,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 454.82,
+   "stop": 459.24142753160385,
+   "takeProfit": 443.7664311709904,
+   "stopDist": 4.4214275316038325,
+   "tpDist": 11.053568829009581,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.6962847284934337,
+   "unit": "BNB",
+   "notional": 771.5042202133835,
+   "note": "Needs ~1.5x leverage",
+   "timeStop": "2027-01-02T09:27:10.584Z"
+  },
+  "outcome": {
+   "result": "LOSS",
+   "r": -1,
+   "closedAt": 1798838100000,
+   "exit": 459.24142753160385,
+   "mfe": 0.3663975013545827,
+   "mae": 1.1150244948630186
   }
  }
 ]
