@@ -81613,5 +81613,50 @@
    "mfe": 0.5676309702595905,
    "mae": 0.3681930617900014
   }
+ },
+ {
+  "uid": "PEPE-SHORT-1798806411198",
+  "id": "PEPE",
+  "name": "Pepe",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 64,
+  "at": 1798806411198,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Volume 2.6x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 3.592270552970849e-8,
+   "rsi": 36.1430788001663,
+   "rvol": 2.6006060973541465,
+   "bbPct": 0.03508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.0000037026,
+   "stop": 0.000003756484058294563,
+   "takeProfit": 0.0000035678898542635933,
+   "stopDist": 5.3884058294562735e-8,
+   "tpDist": 1.3471014573640683e-7,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 139187734.50582507,
+   "unit": "PEPE",
+   "notional": 515.3565057812679,
+   "note": "Needs ~1.0x leverage",
+   "timeStop": "2027-01-02T00:26:51.198Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.419419039977553,
+   "mae": 0.24868208565041044
+  }
  }
 ]
