@@ -1,21 +1,21 @@
 {
- "generated": "2027-01-01T21:07:15.858Z",
+ "generated": "2027-01-01T21:17:14.759Z",
  "total": 1804,
- "open": 10,
- "closed": 1794,
- "wins": 257,
- "losses": 935,
+ "open": 5,
+ "closed": 1799,
+ "wins": 260,
+ "losses": 937,
  "timeouts": 602,
- "winRate": 0.143,
- "netR": 34.12,
- "avgR": 0.019,
+ "winRate": 0.145,
+ "netR": 39.62,
+ "avgR": 0.022,
  "breakevenWinRate": 0.286,
  "byClass": {
   "crypto": {
-   "n": 1794,
-   "wins": 257,
-   "R": 34.12,
-   "winRate": 0.143
+   "n": 1799,
+   "wins": 260,
+   "R": 39.62,
+   "winRate": 0.145
   }
  },
  "bySymbol": {
@@ -86,16 +86,16 @@
    "winRate": 0.117
   },
   "SUI": {
-   "n": 55,
+   "n": 56,
    "wins": 10,
-   "R": 7.31,
-   "winRate": 0.182
+   "R": 6.31,
+   "winRate": 0.179
   },
   "TAO": {
-   "n": 38,
-   "wins": 7,
-   "R": 2.95,
-   "winRate": 0.184
+   "n": 39,
+   "wins": 8,
+   "R": 5.45,
+   "winRate": 0.205
   },
   "SOL": {
    "n": 55,
@@ -110,10 +110,10 @@
    "winRate": 0.112
   },
   "DOGE": {
-   "n": 61,
-   "wins": 7,
-   "R": -0.13,
-   "winRate": 0.115
+   "n": 62,
+   "wins": 8,
+   "R": 2.37,
+   "winRate": 0.129
   },
   "XRP": {
    "n": 77,
@@ -194,10 +194,10 @@
    "winRate": 0.056
   },
   "NEAR": {
-   "n": 57,
+   "n": 58,
    "wins": 4,
-   "R": -7.97,
-   "winRate": 0.07
+   "R": -8.97,
+   "winRate": 0.069
   },
   "ASTER": {
    "n": 27,
@@ -230,10 +230,10 @@
    "winRate": 0.143
   },
   "PEPE": {
-   "n": 25,
-   "wins": 5,
-   "R": 5.58,
-   "winRate": 0.2
+   "n": 26,
+   "wins": 6,
+   "R": 8.08,
+   "winRate": 0.231
   },
   "PUMP": {
    "n": 17,
@@ -286,16 +286,16 @@
  },
  "byDirection": {
   "SHORT": {
-   "n": 1040,
-   "wins": 166,
-   "R": 175.17,
-   "winRate": 0.16
+   "n": 1043,
+   "wins": 169,
+   "R": 182.67,
+   "winRate": 0.162
   },
   "LONG": {
-   "n": 754,
+   "n": 756,
    "wins": 91,
-   "R": -141.05,
-   "winRate": 0.121
+   "R": -143.05,
+   "winRate": 0.12
   }
  },
  "config": {
