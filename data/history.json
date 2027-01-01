@@ -81304,7 +81304,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.1272754983692242,
-   "mae": 0.6618325915199799
+   "mae": 0.9927488872799699
   }
  },
  {
@@ -81390,7 +81390,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4797740808686327,
+   "mfe": 0.530276615696904,
    "mae": 0.07575380224242086
   }
  },
@@ -81435,7 +81435,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.3108081156228663,
-   "mae": 0.03961279904997137
+   "mae": 0.13102695070375814
   }
  },
  {
@@ -81480,7 +81480,136 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.09768915266334337,
-   "mae": 0.23273004016855164
+   "mae": 0.3189263513420923
+  }
+ },
+ {
+  "uid": "HYPE-LONG-1798801589869",
+  "id": "HYPE",
+  "name": "Hyperliquid",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 52,
+  "at": 1798801589869,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 35% of 5 days)",
+   "Pressing 24h high",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.640286847180519,
+   "rsi": 67.88433385621913,
+   "rvol": 0.12595066029267726,
+   "bbPct": 0.3508771929824561,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 71.822,
+   "stop": 70.86156972922923,
+   "takeProfit": 74.22307567692695,
+   "stopDist": 0.9604302707707785,
+   "tpDist": 2.401075676926946,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 7.809000016191692,
+   "unit": "HYPE",
+   "notional": 560.8579991629197,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2027-01-01T23:06:29.869Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.019782800041009838,
+   "mae": 0.09579040019861679
+  }
+ },
+ {
+  "uid": "ZEC-LONG-1798801589847",
+  "id": "ZEC",
+  "name": "Zcash",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798801589847,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 5% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 16.610672642953116,
+   "rsi": 58.509958490530146,
+   "rvol": 0.3552916485132072,
+   "bbPct": 0.05263157894736842,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 1030.57,
+   "stop": 1005.6539910355702,
+   "takeProfit": 1092.8600224110742,
+   "stopDist": 24.916008964429672,
+   "tpDist": 62.290022411074176,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.30101128999861376,
+   "unit": "ZEC",
+   "notional": 310.2132051338714,
+   "note": "Spot OK",
+   "timeStop": "2027-01-01T23:06:29.847Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13766249662603525,
+   "mae": 0.02287685803989209
+  }
+ },
+ {
+  "uid": "NEAR-LONG-1798801590109",
+  "id": "NEAR",
+  "name": "NEAR Protocol",
+  "cls": "crypto",
+  "dir": "LONG",
+  "score": 44,
+  "at": 1798801590109,
+  "factors": [
+   "Range tight (bottom 39% of 5 days)",
+   "Volatility below average",
+   "Volume 2.3x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.043455463072048874,
+   "rsi": 68.73561732516153,
+   "rvol": 2.256914691581864,
+   "bbPct": 0.38596491228070173,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 2.687,
+   "stop": 2.6218168053919264,
+   "takeProfit": 2.849957986520183,
+   "stopDist": 0.06518319460807331,
+   "tpDist": 0.16295798652018328,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 115.06033180937533,
+   "unit": "NEAR",
+   "notional": 309.1671115717915,
+   "note": "Spot OK",
+   "timeStop": "2027-01-01T23:06:30.109Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.12273102059666711,
+   "mae": 0.1380723981712488
   }
  }
 ]
