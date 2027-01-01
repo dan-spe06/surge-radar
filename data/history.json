@@ -81840,7 +81840,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.2203243505753453,
+   "mfe": 0.26162263648846384,
    "mae": 0.683626965843419
   }
  },
@@ -81883,7 +81883,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.27094023229420344,
+   "mfe": 0.5031747171178083,
    "mae": 0.05805862120589114
   }
  },
@@ -81926,8 +81926,51 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.073436110832465,
-   "mae": 0.06665739290946823
+   "mfe": 0.24516363154838317,
+   "mae": 0.07795525611446284
+  }
+ },
+ {
+  "uid": "UNI-SHORT-1798835231550",
+  "id": "UNI",
+  "name": "Uniswap",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 51,
+  "at": 1798835231550,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 16% of 5 days)",
+   "Volatility below average",
+   "Volume 2.4x normal"
+  ],
+  "stats": {
+   "atr1h": 0.05197071581195672,
+   "rsi": 43.419635120281804,
+   "rvol": 2.3764563992912615,
+   "bbPct": 0.15789473684210525,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 4.796,
+   "stop": 4.8739560737179355,
+   "takeProfit": 4.601109815705162,
+   "stopDist": 0.07795607371793507,
+   "tpDist": 0.19489018429483768,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 96.2080264218656,
+   "unit": "UNI",
+   "notional": 461.4136947192674,
+   "note": "Spot OK",
+   "timeStop": "2027-01-02T08:27:11.550Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.10262189484999007,
+   "mae": 0.1924160528437271
   }
  }
 ]
