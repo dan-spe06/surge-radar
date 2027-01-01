@@ -81535,7 +81535,7 @@
    "result": "OPEN",
    "r": null,
    "mfe": 2.1625724044840173,
-   "mae": 0.47166360097798127
+   "mae": 0.7413344015371347
   }
  },
  {
@@ -81985,7 +81985,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.9241605284373167,
+   "mfe": 1.975471475862306,
    "mae": 0.1924160528437271
   }
  },
@@ -82029,7 +82029,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.466041844611237,
+   "mfe": 0.9396401746366131,
    "mae": 0.9394644424176951
   }
  },
@@ -82073,7 +82073,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.38536143094881076,
+   "mfe": 0.42940273734295553,
    "mae": 0.5064750235327236
   }
  },
@@ -82117,7 +82117,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.40187085734151823,
+   "mfe": 0.7606841228250139,
    "mae": 0.5884537553929331
   }
  },
@@ -82161,7 +82161,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.4658458722661327,
+   "mfe": 0.5872481298870011,
    "mae": 0.39102820187187826
   }
  },
@@ -82209,6 +82209,51 @@
    "exit": 459.24142753160385,
    "mfe": 0.3663975013545827,
    "mae": 1.1150244948630186
+  }
+ },
+ {
+  "uid": "ALGO-SHORT-1798840032821",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1798840032821,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 18% of 5 days)",
+   "Volatility below average",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0015899767404081583,
+   "rsi": 38.54643431517394,
+   "rvol": 0.21559419524148063,
+   "bbPct": 0.17857142857142858,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.10902,
+   "stop": 0.11140496511061224,
+   "takeProfit": 0.10305758722346942,
+   "stopDist": 0.0023849651106122374,
+   "tpDist": 0.005962412776530594,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3144.7000908431305,
+   "unit": "ALGO",
+   "notional": 342.8352039037181,
+   "note": "Spot OK",
+   "timeStop": "2027-01-02T09:47:12.821Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0
   }
  }
 ]
