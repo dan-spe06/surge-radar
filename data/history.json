@@ -81987,7 +81987,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.975471475862306,
+   "mfe": 2.3603035815497715,
    "mae": 0.1924160528437271
   }
  },
@@ -82031,7 +82031,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9396401746366131,
+   "mfe": 1.4388954086262555,
    "mae": 0.9394644424176951
   }
  },
@@ -82075,7 +82075,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.42940273734295553,
+   "mfe": 0.7597125352990804,
    "mae": 0.5064750235327236
   }
  },
@@ -82119,7 +82119,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.7606841228250139,
+   "mfe": 1.478310653792005,
    "mae": 0.5884537553929331
   }
  },
@@ -82163,7 +82163,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.5985413631540597,
+   "mfe": 1.705278223325722,
    "mae": 0.39102820187187826
   }
  },
@@ -82254,7 +82254,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3228558759932309,
+   "mfe": 1.2788447036095445,
    "mae": 0.2641548076308195
   }
  },
@@ -82297,8 +82297,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.16106843314448308,
+   "mfe": 0.8985923112271168,
    "mae": 0.29670500842405856
+  }
+ },
+ {
+  "uid": "XRP-SHORT-1798843652633",
+  "id": "XRP",
+  "name": "XRP",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 56,
+  "at": 1798843652633,
+  "factors": [
+   "Range moderately tight (41th percentile)",
+   "Volume 3.9x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.006158194591460054,
+   "rsi": 32.00371563302906,
+   "rvol": 3.940918783889937,
+   "bbPct": 0.4107142857142857,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.7304,
+   "stop": 0.7396372918871902,
+   "takeProfit": 0.7073067702820248,
+   "stopDist": 0.009237291887190082,
+   "tpDist": 0.023093229717975203,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 811.9262757519559,
+   "unit": "XRP",
+   "notional": 593.0309518092287,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2027-01-02T10:47:32.633Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.10825683676692756,
+   "mae": 0.09743115309022399
   }
  }
 ]
