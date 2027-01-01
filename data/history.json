@@ -81349,7 +81349,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.996288653387541,
+   "mfe": 1.879362687071964,
    "mae": 0.7245735661000698
   }
  },
@@ -81702,6 +81702,50 @@
    "r": null,
    "mfe": 0.7668194867532235,
    "mae": 0.6089448865393096
+  }
+ },
+ {
+  "uid": "BNB-SHORT-1798815409872",
+  "id": "BNB",
+  "name": "BNB",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798815409872,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 2% of 5 days)",
+   "Volatility below average",
+   "Volume 1.7x normal",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 2.5962113795236683,
+   "rsi": 43.005828475739136,
+   "rvol": 1.6602145607399421,
+   "bbPct": 0.017857142857142856,
+   "funding": 0.0000296389644995,
+   "oiChg6h": -0.012109209996101463
+  },
+  "plan": {
+   "entry": 461.91,
+   "stop": 465.8043170692855,
+   "takeProfit": 452.17420732678625,
+   "stopDist": 3.8943170692855027,
+   "tpDist": 9.735792673213757,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 1.9258832464240099,
+   "unit": "BNB",
+   "notional": 889.5847303557144,
+   "note": "Needs ~1.8x leverage",
+   "timeStop": "2027-01-02T02:56:49.872Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.13096006075684494,
+   "mae": 0.07446748552838571
   }
  }
 ]
