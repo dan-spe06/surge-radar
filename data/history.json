@@ -81215,7 +81215,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.3942319686563927,
+   "mfe": 0.45853931106134144,
    "mae": 0.5480103961464706
   }
  },
@@ -81434,8 +81434,53 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.027424245496136028,
+   "mfe": 0.3108081156228663,
    "mae": 0.03961279904997137
+  }
+ },
+ {
+  "uid": "TAO-SHORT-1798800990398",
+  "id": "TAO",
+  "name": "Bittensor",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 70,
+  "at": 1798800990398,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 4% of 5 days)",
+   "Volatility below average",
+   "Volume 3.6x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 2.20427363022722,
+   "rsi": 39.88391890012231,
+   "rvol": 3.55047066322318,
+   "bbPct": 0.03571428571428571,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 152.94,
+   "stop": 156.42042736302272,
+   "takeProfit": 144.2389315924432,
+   "stopDist": 3.480427363022713,
+   "tpDist": 8.701068407556782,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2.1549077793384352,
+   "unit": "TAO",
+   "notional": 329.57159577202026,
+   "note": "Spot OK",
+   "timeStop": "2027-01-01T22:56:30.398Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.09768915266334337,
+   "mae": 0.23273004016855164
   }
  }
 ]
