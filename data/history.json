@@ -81883,8 +81883,51 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.058058621205904576,
+   "mfe": 0.27094023229420344,
    "mae": 0.05805862120589114
+  }
+ },
+ {
+  "uid": "BTC-SHORT-1798834630891",
+  "id": "BTC",
+  "name": "Bitcoin",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 44,
+  "at": 1798834630891,
+  "factors": [
+   "Volatility squeeze active",
+   "Range tight (bottom 19% of 5 days)",
+   "Volatility below average",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 295.041042084818,
+   "rsi": 41.71364461038002,
+   "rvol": 0.31646869174813125,
+   "bbPct": 0.19298245614035087,
+   "funding": 0.0000405735322089,
+   "oiChg6h": 0.009421919635567658
+  },
+  "plan": {
+   "entry": 49038,
+   "stop": 49480.56156312723,
+   "takeProfit": 47931.596092181935,
+   "stopDist": 442.56156312722703,
+   "tpDist": 1106.4039078180676,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 0.01694679480749192,
+   "unit": "BTC",
+   "notional": 831.0369237697888,
+   "note": "Needs ~1.7x leverage",
+   "timeStop": "2027-01-02T08:17:10.891Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.073436110832465,
+   "mae": 0.06665739290946823
   }
  }
 ]
