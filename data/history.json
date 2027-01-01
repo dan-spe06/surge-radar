@@ -82253,7 +82253,50 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.2935053418120281,
-   "mae": 0.06708693527131739
+   "mae": 0.15094560436046994
+  }
+ },
+ {
+  "uid": "BCH-SHORT-1798841231492",
+  "id": "BCH",
+  "name": "Bitcoin Cash",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 60,
+  "at": 1798841231492,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 25% of 5 days)",
+   "Volume 2.1x normal",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 1.5728304323050248,
+   "rsi": 37.04476962001093,
+   "rvol": 2.093039895329148,
+   "bbPct": 0.24561403508771928,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 180.92,
+   "stop": 183.27924564845753,
+   "takeProfit": 175.02188587885615,
+   "stopDist": 2.359245648457537,
+   "tpDist": 5.898114121143843,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3.178982233114836,
+   "unit": "BCH",
+   "notional": 575.1414656151361,
+   "note": "Needs ~1.2x leverage",
+   "timeStop": "2027-01-02T10:07:11.492Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0,
+   "mae": 0.19073893398689737
   }
  }
 ]
