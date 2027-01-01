@@ -82254,7 +82254,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.2788447036095445,
+   "mfe": 1.4214044410610966,
    "mae": 0.2641548076308195
   }
  },
@@ -82342,7 +82342,51 @@
    "result": "OPEN",
    "r": null,
    "mfe": 0.10825683676692756,
-   "mae": 0.09743115309022399
+   "mae": 0.18403662250376843
+  }
+ },
+ {
+  "uid": "ALGO-SHORT-1798844254266",
+  "id": "ALGO",
+  "name": "Algorand",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 82,
+  "at": 1798844254266,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Range tight (bottom 27% of 5 days)",
+   "Volume 12.0x normal",
+   "Broke 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.0017905894637669222,
+   "rsi": 31.09494118932487,
+   "rvol": 11.950130929973128,
+   "bbPct": 0.26785714285714285,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.10603,
+   "stop": 0.10871588419565038,
+   "takeProfit": 0.09931528951087404,
+   "stopDist": 0.0026858841956503834,
+   "tpDist": 0.006714710489125959,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 2792.376533636769,
+   "unit": "ALGO",
+   "notional": 296.07568386150666,
+   "note": "Spot OK",
+   "timeStop": "2027-01-02T10:57:34.266Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.14892674846062678,
+   "mae": 0.264344978517615
   }
  }
 ]
