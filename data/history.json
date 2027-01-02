@@ -82079,7 +82079,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 2.1690343399118697,
+   "mfe": 2.2020653197074833,
    "mae": 0.5064750235327236
   }
  },
@@ -82351,7 +82351,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6346782351806048,
+   "mfe": 1.753760755624236,
    "mae": 0.18403662250376843
   }
  },
@@ -82439,7 +82439,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.6697633598240094,
+   "mfe": 1.8415104482630413,
    "mae": 0.47707524566400117
   }
  },
@@ -82482,7 +82482,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.8203242800879578,
+   "mfe": 0.9375134629576699,
    "mae": 0.35156754860912554
   }
  },
@@ -82567,8 +82567,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.4726498532033148,
+   "mfe": 1.7274828566058682,
    "mae": 0.18487263849328048
+  }
+ },
+ {
+  "uid": "CRO-SHORT-1798876679384",
+  "id": "CRO",
+  "name": "Cronos",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 62,
+  "at": 1798876679384,
+  "factors": [
+   "Squeeze just fired (energy releasing)",
+   "Volume 3.2x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Doji pause before continuation (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0005039000094661943,
+   "rsi": 37.03786249620205,
+   "rvol": 3.194591906135856,
+   "bbPct": 0.8392857142857143,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.03043,
+   "stop": 0.03118585001419929,
+   "takeProfit": 0.02854037496450177,
+   "stopDist": 0.0007558500141992915,
+   "tpDist": 0.0018896250354982287,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 9922.603504803943,
+   "unit": "CRO",
+   "notional": 301.944824651184,
+   "note": "Spot OK",
+   "timeStop": "2027-01-02T19:57:59.384Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.1323013800640518,
+   "mae": 0.07938082803843291
   }
  }
 ]
