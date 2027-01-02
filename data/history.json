@@ -82760,5 +82760,48 @@
    "mfe": 0.16682492269168137,
    "mae": 1.1995506345925597
   }
+ },
+ {
+  "uid": "AVAX-SHORT-1798895907468",
+  "id": "AVAX",
+  "name": "Avalanche",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 46,
+  "at": 1798895907468,
+  "factors": [
+   "Volatility below average",
+   "Volume 3.2x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned"
+  ],
+  "stats": {
+   "atr1h": 0.04994877668317866,
+   "rsi": 26.693743486482504,
+   "rvol": 3.2323222155927316,
+   "bbPct": 0.8421052631578947,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 5.262,
+   "stop": 5.336923165024768,
+   "takeProfit": 5.07469208743808,
+   "stopDist": 0.074923165024768,
+   "tpDist": 0.18730791256191998,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 100.10255169440133,
+   "unit": "AVAX",
+   "notional": 526.7396270159397,
+   "note": "Needs ~1.1x leverage",
+   "timeStop": "2027-01-03T01:18:27.468Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.04004102067775019,
+   "mae": 0.04004102067776205
+  }
  }
 ]
