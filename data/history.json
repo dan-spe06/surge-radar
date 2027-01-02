@@ -82077,9 +82077,11 @@
    "timeStop": "2027-01-02T09:27:11.373Z"
   },
   "outcome": {
-   "result": "OPEN",
-   "r": null,
-   "mfe": 2.2020653197074833,
+   "result": "WIN",
+   "r": 2.5,
+   "closedAt": 1798875900000,
+   "exit": 4.45394043209108,
+   "mfe": 2.7085403432402066,
    "mae": 0.5064750235327236
   }
  },
@@ -82482,7 +82484,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.9375134629576699,
+   "mfe": 1.2890810115667954,
    "mae": 0.35156754860912554
   }
  },
@@ -82525,7 +82527,7 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 1.642313500503513,
+   "mfe": 1.7352746420414462,
    "mae": 0.27888342461380783
   }
  },
@@ -82611,8 +82613,52 @@
   "outcome": {
    "result": "OPEN",
    "r": null,
-   "mfe": 0.1323013800640518,
+   "mfe": 0.23814248411529412,
    "mae": 0.07938082803843291
+  }
+ },
+ {
+  "uid": "ADA-SHORT-1798877279379",
+  "id": "ADA",
+  "name": "Cardano",
+  "cls": "crypto",
+  "dir": "SHORT",
+  "score": 46,
+  "at": 1798877279379,
+  "factors": [
+   "Volatility below average",
+   "Volume 9.8x normal",
+   "Pressing 24h low",
+   "Trend, momentum, VWAP aligned",
+   "Shakeout wick against the move (strong pattern)"
+  ],
+  "stats": {
+   "atr1h": 0.0015439732078462263,
+   "rsi": 26.198555334896795,
+   "rvol": 9.757472725723375,
+   "bbPct": 1,
+   "funding": null,
+   "oiChg6h": null
+  },
+  "plan": {
+   "entry": 0.1182,
+   "stop": 0.12051595981176934,
+   "takeProfit": 0.11241010047057665,
+   "stopDist": 0.0023159598117693395,
+   "tpDist": 0.005789899529423348,
+   "rr": 2.5,
+   "risk$": 7.5,
+   "qty": 3238.3981629932405,
+   "unit": "ADA",
+   "notional": 382.77866286580104,
+   "note": "Spot OK",
+   "timeStop": "2027-01-02T20:07:59.379Z"
+  },
+  "outcome": {
+   "result": "OPEN",
+   "r": null,
+   "mfe": 0.4317864217324324,
+   "mae": 0.12953592651972734
   }
  }
 ]
